@@ -1,0 +1,189 @@
+Package: luci-app-istorex
+Version: 0.6.6-r1
+Depends: luci-lib-taskd (>=1.0.15), libc, luci-app-quickstart, luci-app-store, luci-lib-taskd, luci-lua-runtime
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-istorex
+SourceName: luci-app-istorex
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 4976640
+Filename: luci-app-istorex_0.6.6-r1_all.ipk
+Size: 1750120
+SHA256sum: 190eae8093185e9347168a10c5eaa0e014dd4971c18855d97bf29c834fb067e4
+Description:  IstoreX
+
+Package: luci-app-quickstart
+Version: 0.18.0-r1-r53
+Depends: libc, quickstart, luci-app-ttyd, luci-lua-runtime
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-quickstart
+SourceName: luci-app-quickstart
+Section: luci
+SourceDateEpoch: 1796137933
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 2508800
+Filename: luci-app-quickstart_0.18.0-r1-r53_all.ipk
+Size: 820729
+SHA256sum: 5a4cc9f283cc00621823f30e697f7381fba36c46b5aa64a4eef8ba1d54c77c52
+Description:  LuCI support for quickstart 
+
+Package: luci-app-store
+Version: 0.2.1-r1
+Depends: luci-lib-taskd (>=1.0.19), libc, curl, tar, libuci-lua, mount-utils, luci-lib-taskd, luci-lua-runtime
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-store
+SourceName: luci-app-store
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 409600
+Filename: luci-app-store_0.2.1-r1_all.ipk
+Size: 117502
+SHA256sum: 07074ae3e76834c84d77f291be45894709aae7efa64e206eb128bf7365a883c3
+Description:  luci-app-store is a ipk/apk store developed by LinkEase team
+
+Package: luci-app-wrtbwmon
+Version: 2.0.13-r1
+Depends: libc, wrtbwmon
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-wrtbwmon
+SourceName: luci-app-wrtbwmon
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 40960
+Filename: luci-app-wrtbwmon_2.0.13-r1_all.ipk
+Size: 8782
+SHA256sum: c6391ffac8efa8eba277dfa205da09f32779766fc93c22908717c972f19908b1
+Description:  A Luci module that uses wrtbwmon to track bandwidth usage
+
+Package: luci-i18n-quickstart-zh-cn
+Version: 26.329.67496~594d27a
+Depends: libc, luci-app-quickstart
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-quickstart
+SourceName: luci-app-quickstart
+Section: luci
+SourceDateEpoch: 1796137933
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-quickstart-zh-cn_26.329.67496~594d27a_all.ipk
+Size: 1287
+SHA256sum: 74e3596c556a34d70e659390a230476e629ec10d4bd8d796eed16674cfa16adc
+Description:  Translation for luci-app-quickstart - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-wrtbwmon-zh-cn
+Version: 26.315.46675~86de425
+Depends: libc, luci-app-wrtbwmon
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-app-wrtbwmon
+SourceName: luci-app-wrtbwmon
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1794401875
+Architecture: all
+Installed-Size: 10240
+Filename: luci-i18n-wrtbwmon-zh-cn_26.315.46675~86de425_all.ipk
+Size: 2333
+SHA256sum: 5f20701f9fda5ddb20b7ab5d541eeb0e78d8c13c436c307875da80e2de1085fe
+Description:  Translation for luci-app-wrtbwmon - 简体中文 (Simplified Chinese)
+
+Package: luci-lib-taskd
+Version: 1.0.26-r2
+Depends: taskd (>=1.0.3), libc, luci-lib-xterm, taskd, luci-lua-runtime
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-lib-taskd
+SourceName: luci-lib-taskd
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 30720
+Filename: luci-lib-taskd_1.0.26-r2_all.ipk
+Size: 7489
+SHA256sum: d24a3d70ebdc99cd60ed6ee45f70de44a23928faf8873b5dc7ecc701f73b1e7b
+Description:  Task library
+
+Package: luci-lib-xterm
+Version: 4.18.0-r1
+Depends: libc, luci-lua-runtime
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-lib-xterm
+SourceName: luci-lib-xterm
+License: MIT
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 368640
+Filename: luci-lib-xterm_4.18.0-r1_all.ipk
+Size: 78151
+SHA256sum: 999decea9bbc50b4702ca273289fd1bc29478790aace7b8f80ab8b0d69620982
+Description:  Xterm.js library
+
+Package: luci-theme-shadcn
+Version: 0.6.3-r11
+Depends: libc, luci-base
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/luci-theme-shadcn
+SourceName: luci-theme-shadcn
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1794401875
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 768000
+Filename: luci-theme-shadcn_0.6.3-r11_all.ipk
+Size: 523163
+SHA256sum: 6c45630fcfba81f9452d8f83e9160b5de28438192c9ff4b841e9cba587df2bb3
+Description:  A modern sidebar LuCI theme for OpenWrt, built with shadcn/ui design language.
+
+Package: quickstart
+Version: 0.18.0-r9
+Depends: libc, shadow-utils, shadow-useradd, mount-utils, block-mount, lsblk, e2fsprogs, parted, smartmontools, smartd, smartmontools-drivedb, mdadm, ip-full, ubus, uci, bash
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/quickstart
+SourceName: quickstart
+Section: net
+SourceDateEpoch: 1795791464
+URL: https://easepi.linkease.com/
+Architecture: aarch64_generic
+Installed-Size: 14888960
+Filename: quickstart_0.18.0-r9_aarch64_generic.ipk
+Size: 5466424
+SHA256sum: 42b670c21927b205e7dab2004fa6fa0e90172950fa95072640415d68fa24eaa9
+Description:  Quickstart is a dashboard & user guide
+
+Package: taskd
+Version: 1.0.3-r1
+Depends: libc, procd, script-utils, coreutils, coreutils-stty
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/taskd
+SourceName: taskd
+Section: utils
+SourceDateEpoch: 1794401875
+Maintainer: jjm2473 <jjm2473@gmail.com>
+Architecture: all
+Installed-Size: 10240
+Filename: taskd_1.0.3-r1_all.ipk
+Size: 2417
+SHA256sum: ba08bdac5b4c53b7d2c9effec2f6b4a206d82e49b6caba67cdf5cbed3d31b60f
+Description:  Simple Task Manager based on procd
+
+Package: wrtbwmon
+Version: 1.2.1-r2
+Depends: libc, iptables
+Source: /home/hatch/workspace/kwrt-build/appbuild/kiddin9-feed-src/wrtbwmon
+SourceName: wrtbwmon
+Section: net
+SourceDateEpoch: 1794401875
+Architecture: all
+Installed-Size: 30720
+Filename: wrtbwmon_1.2.1-r2_all.ipk
+Size: 7977
+SHA256sum: 53a2e2fa2a30afeb26523b6d2778ec55e9e6bf940074573fe7693e3ac1f7e87a
+Description:  An CERNET client daemon,
+ Most usually used in China collages.
+

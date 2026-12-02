@@ -1,0 +1,3527 @@
+Package: kmod-act-connmark
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-act-connmark_6.6.83-1_aarch64_generic.ipk
+Size: 4325
+MD5Sum: 794f2535bd7313fe418a68d6373f672b
+SHA256sum: 8fc0e4635f486fc12a15112c4d26ea14f054a5cf893c4be28f1fe0e4fc6bac52
+Description: Kernel module(s) act_connmark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-act-gact
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-act-gact_6.6.83-1_aarch64_generic.ipk
+Size: 4444
+MD5Sum: 55d1165e797e57b4ecee9999e897de8e
+SHA256sum: 42248b982c8af83e4acf9e265d8bc1402e4d513a12f79745fa756291454fb0e8
+Description: Kernel module(s) act_gact for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-act-mirred
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-act-mirred_6.6.83-1_aarch64_generic.ipk
+Size: 6561
+MD5Sum: 5828e074f51c14bb4e547b2d2c642837
+SHA256sum: 0f9bad5c1a83ff8d4cc6c0491234b442e4a0cbe9582e6e447c0e578f539f58e2
+Description: Kernel module(s) act_mirred for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-act-skbedit
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-act-skbedit_6.6.83-1_aarch64_generic.ipk
+Size: 5651
+MD5Sum: 9c872bee88fd8145af2644ee22fdc0b1
+SHA256sum: 37b6b040ef687b7498ff7701a304764a2ddf04999eacc5f7050165d05f6878cb
+Description: Kernel module(s) act_skbedit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-af-alg
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-af-alg_6.6.83-1_aarch64_generic.ipk
+Size: 9460
+MD5Sum: e4008dbf7d1f3049fa47e28f6bfa87a8
+SHA256sum: 2f5e6a9a3a7c47568baeec01ebcdfee86b12b11363c937b4d60977b22afa05c1
+Description: Kernel module(s) af_alg for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-af-key
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xfrm-algo
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-af-key_6.6.83-1_aarch64_generic.ipk
+Size: 17233
+MD5Sum: 3a586b576605dc5ce3a91f5861bc47c6
+SHA256sum: f3a547fa4d544eca127a9d9a05186786c006c83724b976c2b845aa67bdc8c697
+Description: Kernel module(s) af_key for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-af9013
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-af9013_6.6.83-1_aarch64_generic.ipk
+Size: 8900
+MD5Sum: edeac9b2d3480c548373dbc9ee87dc30
+SHA256sum: 329390ade80c69817a4a46d981201ebc4ffbe76e283d654bffea9eceedf36a07
+Description: Kernel module(s) af9013 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-algif-aead
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-algif-aead_6.6.83-1_aarch64_generic.ipk
+Size: 4605
+MD5Sum: 9433a64d30890005f8d4b90a10366c56
+SHA256sum: 9d23388457fd322cee207df6f3249d5eb394dda71082e83202bdea08a6b1db59
+Description: Kernel module(s) algif_aead for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-algif-hash
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-algif-hash_6.6.83-1_aarch64_generic.ipk
+Size: 4407
+MD5Sum: 3095d37d13c6cdf819668031174338a6
+SHA256sum: cb2db91e2fbb190332499d92d0ce56856f818dddfe15b4825cd4ef92c64a3206
+Description: Kernel module(s) algif_hash for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-algif-rng
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-algif-rng_6.6.83-1_aarch64_generic.ipk
+Size: 2774
+MD5Sum: 3c737eb4830fe831a2f6de73eff0ae80
+SHA256sum: b1b781ba77251484a22f578979ee0b1ac4079828dffe66097347bed850e743f7
+Description: Kernel module(s) algif_rng for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-algif-skcipher
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-algif-skcipher_6.6.83-1_aarch64_generic.ipk
+Size: 3757
+MD5Sum: 2034096e3c36d86024b910e5aa5539f3
+SHA256sum: 2fd9b5f91537f3727a0b31ab712afe6d589c5bb4df1e4ebce9d98c5b6ec4455c
+Description: Kernel module(s) algif_skcipher for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-arc4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libarc4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-arc4_6.6.83-1_aarch64_generic.ipk
+Size: 2062
+MD5Sum: 2bef5501616b8dff9ae9685a6e437d63
+SHA256sum: f30a49206ce012243230a6ed0d1669908ca5c19c76aa849dec3ee9f76ff8aab0
+Description: Kernel module(s) arc4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-auth-rpcgss
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-auth-rpcgss_6.6.83-1_aarch64_generic.ipk
+Size: 29124
+MD5Sum: 9bb2cc8657e36d119749f9020caffaee
+SHA256sum: bb90d4e51a475bea46563dc7f80942ab8a4c29e085ba339d54710367c05047ea
+Description: Kernel module(s) auth_rpcgss for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-authenc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-authenc_6.6.83-1_aarch64_generic.ipk
+Size: 3938
+MD5Sum: d680486a887090792658ed65b9664f6e
+SHA256sum: 43fc8704ae3ab5e8b49492866694df4b07e77d6d70efe55a6ed892f491455fa5
+Description: Kernel module(s) authenc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-authencesn
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-authenc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-authencesn_6.6.83-1_aarch64_generic.ipk
+Size: 4243
+MD5Sum: 89830a56140853c018c8c1dc122c2f89
+SHA256sum: df012f89fde55ebef60c1a1b3aedd9e3df21946646c945bd65b74444f3471e11
+Description: Kernel module(s) authencesn for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-autofs4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-autofs4_6.6.83-1_aarch64_generic.ipk
+Size: 15713
+MD5Sum: 4a9efca7b61318f5014e086c482ecd1d
+SHA256sum: 5af10a97a797b675397fa3c7734ebbb0057c99d6ca3d84cd69e2d0a1d2ea469e
+Description: Kernel module(s) autofs4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-blake2b-generic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-blake2b-generic_6.6.83-1_aarch64_generic.ipk
+Size: 5162
+MD5Sum: 712d41c19c8e14bad632a4241e08c5f7
+SHA256sum: 58b03039373d1f158f4da9984b2f25f775656e43a1fbfd117e40076bc83cd173
+Description: Kernel module(s) blake2b_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-bluetooth
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-bluetooth_6.6.83-1_aarch64_generic.ipk
+Size: 619
+MD5Sum: 5062db6513b6e0fc52f6d425e5608960
+SHA256sum: 4cad532dd52ea9f1d513833e4ec390081d2f3d02926cf7587475177ed556f708
+Description: Built-in stub for kmod-bluetooth: Bluetooth core (CONFIG_BT=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-bonding
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-bonding_6.6.83-1_aarch64_generic.ipk
+Size: 69076
+MD5Sum: bdcfe821c0986346967702c4e303e53c
+SHA256sum: bf7bba4abb330bac1336adfb13c1f6227eedb88193a4857c6db5ab2757f8b25a
+Description: Kernel module(s) bonding for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-btrfs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xor, kmod-xor-neon, kmod-zlib-deflate, kmod-raid6-pq
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-btrfs_6.6.83-1_aarch64_generic.ipk
+Size: 560888
+MD5Sum: 378e09d1192afd75266befcd5c6cc481
+SHA256sum: f1b71387b2f002d0b2b376617dfaa2dc91786d1c02d4346bc8fffe7015272770
+Description: Kernel module(s) btrfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-chacha-neon
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libchacha
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-chacha-neon_6.6.83-1_aarch64_generic.ipk
+Size: 5753
+MD5Sum: 3506d85a9c67b9b21ca4252b239e4c11
+SHA256sum: bd30b9026d17947a288d373c5d3a961674bb808f0cbbaa278e24b1d7847d199e
+Description: Kernel module(s) chacha-neon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cifs-arc4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cifs-arc4_6.6.83-1_aarch64_generic.ipk
+Size: 1713
+MD5Sum: 0894a7d718380d9b4d26012522b3742d
+SHA256sum: b74f87a117d07b0743adcc476447a80c75910d684eb308e819ab9e283f1687b6
+Description: Kernel module(s) cifs_arc4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cifs-md4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cifs-md4_6.6.83-1_aarch64_generic.ipk
+Size: 3197
+MD5Sum: 6dab36df7430835b89878c27fd94f078
+SHA256sum: f5b1ef43798c0fdfb2c84d0e6b0ae1f36359f6d1eb7fade295cfd6249b9d1d5c
+Description: Kernel module(s) cifs_md4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-basic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-basic_6.6.83-1_aarch64_generic.ipk
+Size: 4890
+MD5Sum: 920e4676755c1740ae0d03e98d815feb
+SHA256sum: 6c516fec75531c890d6c6a63dc9f49190a2c45bc94b7323fd4eda0c6d4e86289
+Description: Kernel module(s) cls_basic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-flow
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-flow_6.6.83-1_aarch64_generic.ipk
+Size: 6675
+MD5Sum: 3c9065bf9231566c8439cf0e546509a4
+SHA256sum: 11afc6674b6f7e92123841e593019d90de0a721e7e06007d4e5c34c563240855
+Description: Kernel module(s) cls_flow for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-fw
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-fw_6.6.83-1_aarch64_generic.ipk
+Size: 4987
+MD5Sum: 72a98fb168c885af32f9fd841860b0e6
+SHA256sum: 02b8e4737b7ab8f00728081026d613870ae0361a6bb8bb318cf6e3de1b82cdf3
+Description: Kernel module(s) cls_fw for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-matchall
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-matchall_6.6.83-1_aarch64_generic.ipk
+Size: 5120
+MD5Sum: 055703afb8cb80ac7329884a0c29a0b4
+SHA256sum: 86a37df1e96cc2ba95c2a3739cc3175b0a878e3e3c77092b28bea7bc45b6ccfc
+Description: Kernel module(s) cls_matchall for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-route
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-route_6.6.83-1_aarch64_generic.ipk
+Size: 5730
+MD5Sum: 2c1f0503dea861db21fd56e5648cf1e1
+SHA256sum: d048a3de7e14215d4796212be04ecbae600381173ffc36c6fb2fa9e580fdd9cd
+Description: Kernel module(s) cls_route for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-cls-u32
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-cls-u32_6.6.83-1_aarch64_generic.ipk
+Size: 10232
+MD5Sum: 3f752b454667395a2cd36e2b4474f1e1
+SHA256sum: 56f334967b6bcfc82d46ef749b3638d1a96d7404fe83ea6bf5610bce75d143a0
+Description: Kernel module(s) cls_u32 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-crc-ccitt
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-crc-ccitt_6.6.83-1_aarch64_generic.ipk
+Size: 2841
+MD5Sum: e394cbb1c1337e985e7a8609045d83a9
+SHA256sum: 1c37d02012de6b50dd918ce206fc62605384b839d6ce6c566ebc9549679d50c7
+Description: Kernel module(s) crc-ccitt for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-crypto-cbc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-crypto-cbc_6.6.83-1_aarch64_generic.ipk
+Size: 2443
+MD5Sum: 19aba2fba40a68f160a9882c27c1a77c
+SHA256sum: 70848766f46a495df4518a354a025f9201a6cf4ebab0ff8bee778a7a7fa59753
+Description: Kernel module(s) cbc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-crypto-ecdh
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-crypto-ecdh_6.6.83-1_aarch64_generic.ipk
+Size: 629
+MD5Sum: 1e75f7c50a8bde9921dd1d9e742cf7de
+SHA256sum: d7d639dc0277f7d89cf45c3aedfe5910f103c263560f84a9de82d3960353281d
+Description: Built-in stub for kmod-crypto-ecdh: ECDH crypto (CONFIG_CRYPTO_ECDH=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-crypto-echainiv
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-geniv
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-crypto-echainiv_6.6.83-1_aarch64_generic.ipk
+Size: 2487
+MD5Sum: d4280e590a4e207c32afcefdc4bf73a9
+SHA256sum: 09ec0557515fac85ab191d276e94ef1411be5a41dbb83996837e3ec5a3813d3e
+Description: Kernel module(s) echainiv for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-crypto-user
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-crypto-user_6.6.83-1_aarch64_generic.ipk
+Size: 4690
+MD5Sum: 350e8cdddc2edfcff3188aab24357bb3
+SHA256sum: 0146d886b052e4724e46fe4b3cde74f3f92308b167f2f659c25160c3f39ebf72
+Description: Kernel module(s) crypto_user for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-deflate
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-zlib-deflate
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-deflate_6.6.83-1_aarch64_generic.ipk
+Size: 2900
+MD5Sum: 1d9158e549cf11c753b21ce4320fb810
+SHA256sum: c39c412d1f1b0a96df28e4ddff54d2b7aa53a6ab4c88b8ab72471782d7e8c228
+Description: Kernel module(s) deflate for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-des-generic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libdes
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-des-generic_6.6.83-1_aarch64_generic.ipk
+Size: 2028
+MD5Sum: 48426a1b863f11c158690b42c98868fc
+SHA256sum: ef661247aacc575ba21bf5f1db4096b76449b33fd0936d19c7f31d77d64c52fb
+Description: Kernel module(s) des_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-dns-resolver
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-dns-resolver_6.6.83-1_aarch64_generic.ipk
+Size: 5370
+MD5Sum: 4915f326a6e94a24764459295303818f
+SHA256sum: 0778d29fd384fcfdff1d6a9c2beb8a5d6296e4771ce5305be0cc86c8538b02a2
+Description: Kernel module(s) dns_resolver for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-dummy
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-dummy_6.6.83-1_aarch64_generic.ipk
+Size: 3069
+MD5Sum: 6df6c4ab81eda42af4668266fe30729c
+SHA256sum: ea507f4e181399a9d1122a8776b74ccc6c70b5bfd9378e3508893a298545e96f
+Description: Kernel module(s) dummy for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-dvb-core
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-dvb-core_6.6.83-1_aarch64_generic.ipk
+Size: 41799
+MD5Sum: 66811f8176a2b54e663ec042939e9015
+SHA256sum: 89c7fc8fa8534102848b28a10cb45b5d4e79390168ae2cbf83b9bc7bda030151
+Description: Kernel module(s) dvb-core for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-em-ipset
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-em-ipset_6.6.83-1_aarch64_generic.ipk
+Size: 2718
+MD5Sum: 3edd4fae971dbe965a135fec1d52ed2e
+SHA256sum: 69c80e591b62416e7c01e3e7f5615e93662281eddd125e4bfe5e3018f39e2f1b
+Description: Kernel module(s) em_ipset for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-em-u32
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-em-u32_6.6.83-1_aarch64_generic.ipk
+Size: 1727
+MD5Sum: 3a867ba10a7fbe905804f69108012e7f
+SHA256sum: f36a176fbdecc7761740cb8fe6b2da42f361cf0e70f9063c3eb4445f53bb07ea
+Description: Kernel module(s) em_u32 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-fs-cifs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-cifs-arc4, kmod-dns-resolver, kmod-netfs, kmod-nls-ucs2-utils, kmod-cifs-md4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-fs-cifs_6.6.83-1_aarch64_generic.ipk
+Size: 286184
+MD5Sum: eec3308b14bebeae401e058cc4883671
+SHA256sum: e8757017a6d2d1174b1ea79ad195b410187d7573f64d8e8ddb8acb967e1d351f
+Description: Kernel module(s) cifs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-fs-nfs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-lockd, kmod-grace, kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-fs-nfs_6.6.83-1_aarch64_generic.ipk
+Size: 86979
+MD5Sum: 8dab0bfee99e9aeb18ae9d8fd856b187
+SHA256sum: 51b3fcaa0a5a787b013b3ffb62dc9d270cc2f76f94a15b287f4cc8032be4f609
+Description: Kernel module(s) nfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-fuse
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-fuse_6.6.83-1_aarch64_generic.ipk
+Size: 61369
+MD5Sum: 440d92d800bee34b35d8ed479b6efe13
+SHA256sum: b0672d5d35b16947c32d6362ab7358a2976dfa8f7a39af763c1943fb42a76f4c
+Description: Kernel module(s) fuse for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-geniv
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-geniv_6.6.83-1_aarch64_generic.ipk
+Size: 2493
+MD5Sum: a226e750392073a0f7ee3cb7726d2246
+SHA256sum: 6442ab87c23c54516ffaa182aceb20cc7877563c98657422f2474cab2d0113d6
+Description: Kernel module(s) geniv for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-gpio-pca953x
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-gpio-pca953x_6.6.83-1_aarch64_generic.ipk
+Size: 6253
+MD5Sum: 62106bb483bd8a8f40ab22d3f204780b
+SHA256sum: 3d57c5b00490cdaf6ed6ed99980da41eed49ca01b4aac090d3d72e49ad553460
+Description: Kernel module(s) gpio-pca953x for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-grace
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-grace_6.6.83-1_aarch64_generic.ipk
+Size: 2874
+MD5Sum: cca0f71dbd69000f56901260290a0995
+SHA256sum: d22a58897e260237bd9303f1466023b613de2ffe69b983831606d148b632f033
+Description: Kernel module(s) grace for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-hwmon
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-hwmon_6.6.83-1_aarch64_generic.ipk
+Size: 8301
+MD5Sum: a013c0e6775bf20c530b1113bb7bdf5b
+SHA256sum: 9c3f388fc774e06dc67c9d6074be96e7cce93e91b69d7c4d5e0364f83b7553ab
+Description: Kernel module(s) hwmon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-i2c-mux
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-i2c-mux_6.6.83-1_aarch64_generic.ipk
+Size: 4319
+MD5Sum: cd765c93938553f062f2e9961eca8e4f
+SHA256sum: ce13052d2aab743f060e413d26a7bc1cd2657d3f20adbac3d7b0adcb7b2bc5ee
+Description: Kernel module(s) i2c-mux for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-i2c-mux-pca954x
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-i2c-mux-pca954x_6.6.83-1_aarch64_generic.ipk
+Size: 5132
+MD5Sum: 698bc873b57424e84a84cd6ea7b2fa18
+SHA256sum: 84a11dc15b1bfcaeee7f4a3b209de3e630ca9f646ee434c341cd39b819555f00
+Description: Kernel module(s) i2c-mux-pca954x for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ifb
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ifb_6.6.83-1_aarch64_generic.ipk
+Size: 4482
+MD5Sum: b580952ff24a667099c46544ada724fe
+SHA256sum: e64a0faa38d879adb155d8d58470af5263632f8778eebe48f4da556d782605fa
+Description: Kernel module(s) ifb for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-inet-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-inet-diag_6.6.83-1_aarch64_generic.ipk
+Size: 9407
+MD5Sum: 30c00323bd077183e6af7e85e143e24d
+SHA256sum: 5c0ee9fd3e44f16416f8d1152f3ba0b4e948a851be118d7f1812b6514437cf21
+Description: Kernel module(s) inet_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-input-evdev
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-input-evdev_6.6.83-1_aarch64_generic.ipk
+Size: 630
+MD5Sum: 92537ce305c0da01dab387da9e54a293
+SHA256sum: d56100b4ad4ee145988e7a4606f174ada8a37b20a15c46c20782fedab73fdcac
+Description: Built-in stub for kmod-input-evdev: evdev input (CONFIG_INPUT_EVDEV=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-ip-set-bitmap-ip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-bitmap-ip_6.6.83-1_aarch64_generic.ipk
+Size: 5752
+MD5Sum: c568c30f3aafbae3b82f51fe6a442278
+SHA256sum: 9b842b18148493656ed3782ddc7da83b666358c2609417890ea101889517b624
+Description: Kernel module(s) ip_set_bitmap_ip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-bitmap-ipmac
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-bitmap-ipmac_6.6.83-1_aarch64_generic.ipk
+Size: 5796
+MD5Sum: 96f097591fe54558f57371f6f4f8b945
+SHA256sum: 2f5d7629f1a14111096606e3d549cffda965128dd8d0e8c4c70848bde3eec339
+Description: Kernel module(s) ip_set_bitmap_ipmac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-bitmap-port
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-bitmap-port_6.6.83-1_aarch64_generic.ipk
+Size: 5181
+MD5Sum: f86de0281c4cc95d431e9037e22f9796
+SHA256sum: f4785f54fe0c217a061c11fa74aabf1e0d030933b8a2df7ddfbf675f35f88ea0
+Description: Kernel module(s) ip_set_bitmap_port for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ip_6.6.83-1_aarch64_generic.ipk
+Size: 15361
+MD5Sum: 5ac333c4a3a55bba6b5ce95172aa01ea
+SHA256sum: da1817aac1a64782402bc9b200eb2705f9b0e5ec596b7badc17e6729bf5c27c5
+Description: Kernel module(s) ip_set_hash_ip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ipmac
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ipmac_6.6.83-1_aarch64_generic.ipk
+Size: 14492
+MD5Sum: bd936bb68f5be0346665585100b4f954
+SHA256sum: a2fd9eb1c120ef1cb202b06452fd29fc6f780407fdd13d8a7a08be0e7266af89
+Description: Kernel module(s) ip_set_hash_ipmac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ipmark
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ipmark_6.6.83-1_aarch64_generic.ipk
+Size: 14896
+MD5Sum: ba0b89736ea1b8af30f538764d781f15
+SHA256sum: c7b9baabb6e472a438ce04eb97ab45b230873a4087ded7bd0b326ec1b425b714
+Description: Kernel module(s) ip_set_hash_ipmark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ipport
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ipport_6.6.83-1_aarch64_generic.ipk
+Size: 16102
+MD5Sum: 825c7501376f7a58fbab19d7bdd63587
+SHA256sum: f981140f2d58484076242153186784f1edd162eda7b28a995b67913450dd358f
+Description: Kernel module(s) ip_set_hash_ipport for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ipportip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ipportip_6.6.83-1_aarch64_generic.ipk
+Size: 16509
+MD5Sum: 9f2816df56b2056973a196c663e3ad7f
+SHA256sum: 1d54c3273824dd57db7a773804fd19e65d07cb8cab54b025c8e604ca3b0cd705
+Description: Kernel module(s) ip_set_hash_ipportip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-ipportnet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-ipportnet_6.6.83-1_aarch64_generic.ipk
+Size: 18691
+MD5Sum: 87dcae5008d9ca864ec900cdf3c67337
+SHA256sum: cebf19a266a68349b255697e1daa5c0eb059b5990c077aa775f59804b7c92759
+Description: Kernel module(s) ip_set_hash_ipportnet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-mac
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-mac_6.6.83-1_aarch64_generic.ipk
+Size: 10367
+MD5Sum: b627b725fa18ee2c86d344565d5d65d1
+SHA256sum: dbf5c98011df509a7f8673a1326643172f6f5b675a62799d6708d5c3053ee289
+Description: Kernel module(s) ip_set_hash_mac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-net
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-net_6.6.83-1_aarch64_generic.ipk
+Size: 17225
+MD5Sum: 31dac498b850e940d396a1ef6224ba20
+SHA256sum: 61c6ef5dfc145a73df9ed0041b30fe7dcc42fe4b0b821302c6078b61eb0b551d
+Description: Kernel module(s) ip_set_hash_net for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-netiface
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-netiface_6.6.83-1_aarch64_generic.ipk
+Size: 17133
+MD5Sum: 8b5c3c7b4ef745d707560d48b9912ac7
+SHA256sum: 9ffc87e64e178fc85a102451d30ec9f7efdf6e5916fbae60cbeadba0975c50f5
+Description: Kernel module(s) ip_set_hash_netiface for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-netnet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-netnet_6.6.83-1_aarch64_generic.ipk
+Size: 19340
+MD5Sum: e5e739da5022b2d02c1ed67257b7360b
+SHA256sum: 4dd875674a9c6c71d84a55cf2b284f0c9b1e1c4fe774ddbee90404fc2080a938
+Description: Kernel module(s) ip_set_hash_netnet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-netport
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-netport_6.6.83-1_aarch64_generic.ipk
+Size: 18207
+MD5Sum: 31d812955e3306dc1fae41b3069c97ed
+SHA256sum: 4c6b141b23502105140c5b67ba9396ec98cfb65a396ab112cc4cdc63e3de751e
+Description: Kernel module(s) ip_set_hash_netport for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-hash-netportnet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-hash-netportnet_6.6.83-1_aarch64_generic.ipk
+Size: 19375
+MD5Sum: b5899bfe27b818570dbb70020ab5029f
+SHA256sum: 54872e57b57247b977c0f3635cc734830300b5a0b8417c71bd11557148c80e3c
+Description: Kernel module(s) ip_set_hash_netportnet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-set-list-set
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-set-list-set_6.6.83-1_aarch64_generic.ipk
+Size: 6238
+MD5Sum: 21206f8b7ce79791351e0aed01b40417
+SHA256sum: 6ecafaaa101b7f1711fa78f0569790504be3d9cc82df243e14c155004a0c738c
+Description: Kernel module(s) ip_set_list_set for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-tables
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-tables_6.6.83-1_aarch64_generic.ipk
+Size: 9302
+MD5Sum: 011ce0b9c0310ffa4b12dc68e4f300b4
+SHA256sum: 4f7723b2d83d8ef97883b1b6d92f4c538bcf6c4c343cc4338a5196b836d29619
+Description: Kernel module(s) ip_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-tunnel
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-tunnel_6.6.83-1_aarch64_generic.ipk
+Size: 12486
+MD5Sum: 82cdd74917547d3f366b5476679f4667
+SHA256sum: 751825f39f87d139829e714b42614e981c679504b085d11dc8568ab882a501a8
+Description: Kernel module(s) ip_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs_6.6.83-1_aarch64_generic.ipk
+Size: 76088
+MD5Sum: 5bbbbb5d1d1c0d272036f51316054f85
+SHA256sum: 4d489dc9d7542eb95e44de360ca02bc4d9026b983c108d320d7b355ddb16b862
+Description: Kernel module(s) ip_vs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-dh
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-dh_6.6.83-1_aarch64_generic.ipk
+Size: 2371
+MD5Sum: a1626d6a166c9dc0408b70a91e8b8a93
+SHA256sum: f7544ac1e5e2ee38a09fd2eef2363e95f8f4a7fa6136eac9a2299761b6bcafc7
+Description: Kernel module(s) ip_vs_dh for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-fo
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-fo_6.6.83-1_aarch64_generic.ipk
+Size: 1833
+MD5Sum: be5a79fecdd2cf71603e38a1f7fd33cd
+SHA256sum: 03b6e0db8bf85fe3bf6ad47551d3caabd037084ac4ff8935e6f6d5c7e4d87d06
+Description: Kernel module(s) ip_vs_fo for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-lblc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-lblc_6.6.83-1_aarch64_generic.ipk
+Size: 4293
+MD5Sum: db9d8c9970320771ac6bcc22b93273ca
+SHA256sum: 8d68e5ae65668e1b99e033745bbf51216ce4566b9f07053f2e4bd09d18c26a7c
+Description: Kernel module(s) ip_vs_lblc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-lblcr
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-lblcr_6.6.83-1_aarch64_generic.ipk
+Size: 5249
+MD5Sum: db5e7c0b2ecffd6adda666698182a074
+SHA256sum: c099877f1d44bf63bbe2ef5415d6f6d237a044be3c7528613f790e6b84e5c006
+Description: Kernel module(s) ip_vs_lblcr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-lc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-lc_6.6.83-1_aarch64_generic.ipk
+Size: 1871
+MD5Sum: 5bcd08a6660d4a876cc17a0babe2d912
+SHA256sum: ce8b511b86a2881ad1645498b85de97105e19e69cebc886882f56f623cedf8d7
+Description: Kernel module(s) ip_vs_lc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-nq
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-nq_6.6.83-1_aarch64_generic.ipk
+Size: 1896
+MD5Sum: e7095e60461eb4b95cb4538797888bac
+SHA256sum: 1fd50f0d89435cfa1df452103331496c4138820ad4b1d152f5e6099b4ceb8832
+Description: Kernel module(s) ip_vs_nq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-ovf
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-ovf_6.6.83-1_aarch64_generic.ipk
+Size: 1866
+MD5Sum: c12aaac23a2dcdb36c4bc86f3a51af68
+SHA256sum: 36cef17ffce65fb2809f89075b1716a16b5f23961e412d1033043c8c6538a8ae
+Description: Kernel module(s) ip_vs_ovf for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-rr
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-rr_6.6.83-1_aarch64_generic.ipk
+Size: 2043
+MD5Sum: ae1ff436eb265e15d9d06bbc9c6dce68
+SHA256sum: da149d66ad06475bc1f99331d9300157bee982997a6dc8f84d7f7ed75e9103b7
+Description: Kernel module(s) ip_vs_rr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-sed
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-sed_6.6.83-1_aarch64_generic.ipk
+Size: 1890
+MD5Sum: ae6965ac86bd55e48989725a6387a7cb
+SHA256sum: 57854e1f4015a32be1e8dca4a4cd5e5dba3777e1277b22b14084c6eb7e19fe88
+Description: Kernel module(s) ip_vs_sed for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-sh
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-sh_6.6.83-1_aarch64_generic.ipk
+Size: 2677
+MD5Sum: 04411a1f59321dfcbabac64519c1ffff
+SHA256sum: 7b8275c017295443bdac6258d14088b88ad477505362b6cd06950982cbaf36ec
+Description: Kernel module(s) ip_vs_sh for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-wlc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-wlc_6.6.83-1_aarch64_generic.ipk
+Size: 1913
+MD5Sum: 01b17f22d02c053f82e3fccf190ffe11
+SHA256sum: 4f3275f8bee09a66682a760064d9c904e51fccff432216a6069bab1e1b34f160
+Description: Kernel module(s) ip_vs_wlc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip-vs-wrr
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip-vs-wrr_6.6.83-1_aarch64_generic.ipk
+Size: 2571
+MD5Sum: c31ce5f181eaa798e865c5eb74bf4462
+SHA256sum: b6543fd150eda96573c533a1823eb638437e83dc27e049cba7e7f2b71e2fa1da
+Description: Kernel module(s) ip_vs_wrr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6-tables
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6-tables_6.6.83-1_aarch64_generic.ipk
+Size: 9342
+MD5Sum: c303a5bca55fa0ea05165c547cd479f2
+SHA256sum: 87308c5b09a3ca4ba9f8adea885c0cadbb8d72aff8a97cdb2d8d3c31e31b36d9
+Description: Kernel module(s) ip6_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6-udp-tunnel
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6-udp-tunnel_6.6.83-1_aarch64_generic.ipk
+Size: 2722
+MD5Sum: 58fe6503428a9f3c20d1188d39fe27e1
+SHA256sum: 648d8befd820007e47214ccda3dc910bc65176cd2edc8d2b5a40b752716df4a5
+Description: Kernel module(s) ip6_udp_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6t-npt
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6t-npt_6.6.83-1_aarch64_generic.ipk
+Size: 2894
+MD5Sum: 03a3b62bd4e5636c21735f27c9ce4546
+SHA256sum: cbe0cb6cef2eb9cfad83a736c0a1a60ad1120bfb3ddc7eacf08413df69b25c3e
+Description: Kernel module(s) ip6t_NPT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6t-reject
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv6, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6t-reject_6.6.83-1_aarch64_generic.ipk
+Size: 2289
+MD5Sum: b76d056f6c32d6892ee1ccc1bcc0d6ff
+SHA256sum: ecdf8dad46b66a2c38d67050724e1b8974ee3716849d9924b5a307207cde9294
+Description: Kernel module(s) ip6t_REJECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6table-filter
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6table-filter_6.6.83-1_aarch64_generic.ipk
+Size: 2374
+MD5Sum: afb0e6f3a3feced5240ae2d91f6f709c
+SHA256sum: abe4802ab3f4a5b077fd5464e9cda6f59b39237942283564fadba19350b71971
+Description: Kernel module(s) ip6table_filter for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6table-mangle
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6table-mangle_6.6.83-1_aarch64_generic.ipk
+Size: 2494
+MD5Sum: 665a394e5b489778faeea1219de52f26
+SHA256sum: 3abd22b360efbe2c6ce56df0469cba2824beaa693f9d9a4f9d35c0feabad3b1a
+Description: Kernel module(s) ip6table_mangle for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ip6table-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ip6table-nat_6.6.83-1_aarch64_generic.ipk
+Size: 2623
+MD5Sum: b053ebc4f4c067cd72f29f388522a137
+SHA256sum: 75eb1f2d96ff6ffc4d6c9ce0b82b55eef58aa190e3020e7b1ce15deca171b3fc
+Description: Kernel module(s) ip6table_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ipcomp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xfrm-ipcomp, kmod-xfrm-algo
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ipcomp_6.6.83-1_aarch64_generic.ipk
+Size: 3054
+MD5Sum: decd757f1e8e908681d5a8b97476a137
+SHA256sum: 6a081521dbc30511db633ea30f27f16f03878825ec4eb316385507d36a18cb4f
+Description: Kernel module(s) ipcomp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ipip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-tunnel4, kmod-ip-tunnel
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ipip_6.6.83-1_aarch64_generic.ipk
+Size: 4973
+MD5Sum: e71a8415f9dcf594111d5bbefd86efbc
+SHA256sum: d365821c151c090ce28bae9a82331b3485497a3b17d757c455a3c066039bd584
+Description: Kernel module(s) ipip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ipt-ecn
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ipt-ecn_6.6.83-1_aarch64_generic.ipk
+Size: 2513
+MD5Sum: 4e282d79990c312190a9d82258e697a0
+SHA256sum: 818978baf32b51972cc51207875a899b9bb3f243d3535fa6754df4179be460d3
+Description: Kernel module(s) ipt_ECN for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ipt-ipset
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ipt-ipset_6.6.83-1_aarch64_generic.ipk
+Size: 4927
+MD5Sum: ee1abd9fce747d30e45c4371214de1e2
+SHA256sum: 232f798a7264a2783c4e6950bb03e5ea936482e121a773cc406a9c20dd2f338a
+Description: Kernel module(s) xt_set for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ipt-reject
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ipt-reject_6.6.83-1_aarch64_generic.ipk
+Size: 2258
+MD5Sum: 84f9247d8559049d9cb144d74f7fbba8
+SHA256sum: 52be7fcfe224efe50b6fca86bf6a7477460e8dcf122a3de43b518cb3b4874b94
+Description: Kernel module(s) ipt_REJECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-iptable-filter
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-iptable-filter_6.6.83-1_aarch64_generic.ipk
+Size: 2364
+MD5Sum: 3e4e85842c51c08dfac76772317b4b88
+SHA256sum: 96f5becc26e0c33c59ae6f5fdf1e9b12345b74631ca290cb88a8ad67e186891f
+Description: Kernel module(s) iptable_filter for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-iptable-mangle
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-iptable-mangle_6.6.83-1_aarch64_generic.ipk
+Size: 2453
+MD5Sum: ec3f94818c35031ac7025d2221fc2410
+SHA256sum: 45e297dc38a32fb6ab9b05a35e6a4dc317d702c731da9a223537dc43baeff320
+Description: Kernel module(s) iptable_mangle for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-iptable-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-iptable-nat_6.6.83-1_aarch64_generic.ipk
+Size: 2624
+MD5Sum: 498ea3ec3756c5ee56aa4342db11fe2f
+SHA256sum: 5c44953dd8d9dd302270819b97e94c3141590a074ec281d5531b71d91f769ab1
+Description: Kernel module(s) iptable_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-iptunnel6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-tunnel6
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-iptunnel6_6.6.83-1_aarch64_generic.ipk
+Size: 16778
+MD5Sum: c453ff300f6c2931662b1445d21d5248
+SHA256sum: fb1e461ece52b736307bb965ca7ec1331c83a78efab290cc3aa36fbe9d27e5f5
+Description: Kernel module(s) ip6_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ksmbd
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-cifs-arc4, kmod-nls-ucs2-utils
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ksmbd_6.6.83-1_aarch64_generic.ipk
+Size: 115383
+MD5Sum: ff34628a495340719e2d8075dfe71c46
+SHA256sum: c87db9210ae99be65758b5546ae72f6b8e9f4134cb902f24d154c750eea027e9
+Description: Kernel module(s) ksmbd for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-leds-gpio
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-leds-gpio_6.6.83-1_aarch64_generic.ipk
+Size: 3862
+MD5Sum: 12fb72bff3478427992564e408af3a32
+SHA256sum: 0a88f96b08fb3faac3d290e2b27e4f99276cce837cea38f934fbd50c27db38ea
+Description: Kernel module(s) leds-gpio for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-lgdt3306a
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-lgdt3306a_6.6.83-1_aarch64_generic.ipk
+Size: 11881
+MD5Sum: 9d545a939589236911d6d8c928bcd706
+SHA256sum: 3e7efd596e27ebdbf22061468a243aeec6a92768be87b375e92ac6b8b7cb3e94
+Description: Kernel module(s) lgdt3306a for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libarc4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libarc4_6.6.83-1_aarch64_generic.ipk
+Size: 1683
+MD5Sum: b6f4f57d706166e5d6d44024bf7cc58a
+SHA256sum: e3e5eadf62438fed727bf0bbfce39929ff7728323333b9f72e3e03913f5ec894
+Description: Kernel module(s) libarc4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libchacha
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libchacha_6.6.83-1_aarch64_generic.ipk
+Size: 1781
+MD5Sum: 84a7556cde45bb339b44e408a39aa25f
+SHA256sum: c05d08a5ccbd88dfc2711cef22ca1cf05eb26f03540080f4869926f089d8fa28
+Description: Kernel module(s) libchacha for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libchacha20poly1305
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-chacha-neon, kmod-libchacha, kmod-poly1305-neon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libchacha20poly1305_6.6.83-1_aarch64_generic.ipk
+Size: 4270
+MD5Sum: ef417c8ea9d17c845f7a750a326b4cdb
+SHA256sum: c8b9b315d4cf57fdd35d56ec87529b5dda3c0e4e6a7ecc2249aa13368e6ac063
+Description: Kernel module(s) libchacha20poly1305 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libcurve25519
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libcurve25519_6.6.83-1_aarch64_generic.ipk
+Size: 1496
+MD5Sum: 2d7362f1057753f01e741789fcac9025
+SHA256sum: 9bc539be89de8af1f28ae2362251dbba13dc36e5c43f0c340e0a76bd1546a958
+Description: Kernel module(s) libcurve25519 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libcurve25519-generic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libcurve25519-generic_6.6.83-1_aarch64_generic.ipk
+Size: 19156
+MD5Sum: 07c7978122f261417e6d06cd57ee40b7
+SHA256sum: fc4b39d55b22289d71f4e991b6db7b35a0d7684c3e0862fc5a0b39d8ae1f813f
+Description: Kernel module(s) libcurve25519-generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-libdes
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-libdes_6.6.83-1_aarch64_generic.ipk
+Size: 8830
+MD5Sum: 6d1fde2303926577ac55cda194bc25ef
+SHA256sum: e2640487323eac4837231f5bb2f2596811c59e490a4f4ac8d404022c04531ddf
+Description: Kernel module(s) libdes for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-lockd
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-grace, kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-lockd_6.6.83-1_aarch64_generic.ipk
+Size: 33303
+MD5Sum: f4549561463704421c8eafff4476940f
+SHA256sum: 3c8bc3caeb9aa5a1cbba087a043ed3f0a285ec2a7f2b39834707e1683b7d4c10
+Description: Kernel module(s) lockd for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-m88ds3103
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-m88ds3103_6.6.83-1_aarch64_generic.ipk
+Size: 10226
+MD5Sum: 985b9c092912c57eaea7d49be895df67
+SHA256sum: 87dd9113d995793065849928a7541a3b3aeb5db64a031f8d265a62c2e67a375f
+Description: Kernel module(s) m88ds3103 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-macsec
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-macsec_6.6.83-1_aarch64_generic.ipk
+Size: 22506
+MD5Sum: 99b76557827c10b6cfd531c047c9ccbe
+SHA256sum: 80979e9803da6d5249f54f0c11ca79c3254475b95fce52e1b34efac14897d0eb
+Description: Kernel module(s) macsec for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-macvlan
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-macvlan_6.6.83-1_aarch64_generic.ipk
+Size: 11529
+MD5Sum: a0a57842cb712285e299b3f149cb50bd
+SHA256sum: e53f360cc5a06c6e89f9fa29e5374508791f1e187c0b68f5821561c8fb707093
+Description: Kernel module(s) macvlan for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-md-mod
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-md-mod_6.6.83-1_aarch64_generic.ipk
+Size: 71220
+MD5Sum: a61db96ba0bfe0c35df9a194d55bf524
+SHA256sum: 7360caf701ae0c279e3ab3827840d2e23988584610d8a6c12b8d3b90cf16a33b
+Description: Kernel module(s) md-mod for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-md-raid0
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-md-mod
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-md-raid0_6.6.83-1_aarch64_generic.ipk
+Size: 6616
+MD5Sum: 30a29c0c594cf8284ab3cef021643956
+SHA256sum: ccd8b35a5bc761e92deb5c04b0776f61557eb76a02815ae1bb823c394383ff68
+Description: Kernel module(s) raid0 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-md-raid1
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-md-mod
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-md-raid1_6.6.83-1_aarch64_generic.ipk
+Size: 22475
+MD5Sum: 134eb6f42324a05a5e4c555790e74b1d
+SHA256sum: 7db90c12a9cda90ee6af699fe5e1b39468bf6a671e7d29e226b5aee9eddeb612
+Description: Kernel module(s) raid1 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-md-raid10
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-md-mod
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-md-raid10_6.6.83-1_aarch64_generic.ipk
+Size: 29249
+MD5Sum: 6bc1b8c83ea481f6859457d1c32bc71c
+SHA256sum: 0754a723101f6eae203955383fdb1577c0f32b32f01927a0ca1c6aa49451f3fe
+Description: Kernel module(s) raid10 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-md5
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-md5_6.6.83-1_aarch64_generic.ipk
+Size: 4325
+MD5Sum: bd2bd1ef50ba9859444036c3868fd0d8
+SHA256sum: 0875959369742909d83a1db66515d3df7d9cc9f31c4908274904a395ede3cf05
+Description: Kernel module(s) md5 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mdio-bitbang
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mdio-bitbang_6.6.83-1_aarch64_generic.ipk
+Size: 2536
+MD5Sum: 3d2e3e61407f6d77169e328113d5fbb1
+SHA256sum: 48a1cb236239036e2ffa6ebdb300f8bf0114178b865c6fd5a64dc5e792722d60
+Description: Kernel module(s) mdio-bitbang for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mdio-gpio
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-mdio-bitbang
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mdio-gpio_6.6.83-1_aarch64_generic.ipk
+Size: 2808
+MD5Sum: 1c60c4eed3b5421c299765921f680a57
+SHA256sum: e6510b16552bc16bd3eefc9bb979d11eec061498f64a815400fe119998636fbd
+Description: Kernel module(s) mdio-gpio for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mdio-i2c
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mdio-i2c_6.6.83-1_aarch64_generic.ipk
+Size: 2990
+MD5Sum: baecd737049a2d255bca09c880ea8765
+SHA256sum: 917a4b5178d021d92e03c566cc4d5c83bafc710f683ca7a3c06e9f8bdcdc0343
+Description: Kernel module(s) mdio-i2c for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mdio-mux
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mdio-mux_6.6.83-1_aarch64_generic.ipk
+Size: 2952
+MD5Sum: 426a820ec03c5f6eab11d5261df05b20
+SHA256sum: afa44a3675d2b729f10544e5ea8b87b6129c82d83e9c7cee9b2d71f919f1f8f7
+Description: Kernel module(s) mdio-mux for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mdio-mux-mmioreg
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-mdio-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mdio-mux-mmioreg_6.6.83-1_aarch64_generic.ipk
+Size: 2994
+MD5Sum: 357bb15a4f04fd39083e08e9d1f27353
+SHA256sum: cc8290e9c2c33dced5607042bfdf921160290dcbc8dcb5382876a58d0b374650
+Description: Kernel module(s) mdio-mux-mmioreg for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mii
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mii_6.6.83-1_aarch64_generic.ipk
+Size: 4470
+MD5Sum: 9ffbf29e8069ed3ebae92e7c7e85d414
+SHA256sum: fb10b2e87d33d99f3a5aa8dde790b29ea5c2cffd868cd87b774ee331105ceb6a
+Description: Kernel module(s) mii for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-mptcp-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-mptcp-diag_6.6.83-1_aarch64_generic.ipk
+Size: 3129
+MD5Sum: 29448beab0c71d7eff58f1dd1d028c0d
+SHA256sum: 48d45d47f15d3c066a93b2fc92f83cd226651a7dcb78c746b54a867d3d70f68f
+Description: Kernel module(s) mptcp_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-netfs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-netfs_6.6.83-1_aarch64_generic.ipk
+Size: 8409
+MD5Sum: be7ab3dbeb0b063a63ecaf176563d8d6
+SHA256sum: 51b8cb3f99075625a1f7e1a0e156e9be484d9ad8ff21ed901400ed81faf83baf
+Description: Kernel module(s) netfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-netlink-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-netlink-diag_6.6.83-1_aarch64_generic.ipk
+Size: 3243
+MD5Sum: 75d49bc05b57cdadb9527e1ca1f78d07
+SHA256sum: d516dd67511938ab148cd5c9519a8cf8d15931aef268aff55789902d30a7bf71
+Description: Kernel module(s) netlink_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conncount
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conncount_6.6.83-1_aarch64_generic.ipk
+Size: 6404
+MD5Sum: fd2f6478a04905a1bae6a8ecfd2c1ab7
+SHA256sum: 69628fac7f514e6a86e93303418487ffeb569f8c399cb8e672f5bd3d62c9e089
+Description: Kernel module(s) nf_conncount for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack_6.6.83-1_aarch64_generic.ipk
+Size: 51924
+MD5Sum: 551f0b114d7c1f42443a6088403d5d6e
+SHA256sum: 2ea96f861282e9094b736984befe66ed21463700190f03ef6a2a0d3ede219251
+Description: Kernel module(s) nf_conntrack for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-amanda
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-amanda_6.6.83-1_aarch64_generic.ipk
+Size: 3351
+MD5Sum: 5e23ceac9d7ec323dd1037ae05cee15b
+SHA256sum: 92fc345803fdbdfe65f83b0f347cafa8b92551fc0645d57a03fb7e13fe47cb1b
+Description: Kernel module(s) nf_conntrack_amanda for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-broadcast
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-broadcast_6.6.83-1_aarch64_generic.ipk
+Size: 1967
+MD5Sum: 968902c82472da5db82ca5c2cc24b3b5
+SHA256sum: 1811a93a499faa0e0f0ec5a9b8773660d75491a525ef1f2da252f1725f0bdf30
+Description: Kernel module(s) nf_conntrack_broadcast for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-ftp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-ftp_6.6.83-1_aarch64_generic.ipk
+Size: 4982
+MD5Sum: fb4859d802bcf2896ba269ef56fdd645
+SHA256sum: 820eca6bfa4198df397f1c6da519412edceeb7a96a5fe42a171a66d90ce096ca
+Description: Kernel module(s) nf_conntrack_ftp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-h323
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-h323_6.6.83-1_aarch64_generic.ipk
+Size: 16243
+MD5Sum: 9aafc354348d3fdac882b822c98f82f3
+SHA256sum: fa2d9d646b3906e55aa9f5f222bea70e7848ca4616ac597fa9510d9f89bb723c
+Description: Kernel module(s) nf_conntrack_h323 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-irc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-irc_6.6.83-1_aarch64_generic.ipk
+Size: 4086
+MD5Sum: 55803f97f444c305fdac7744bfd891c2
+SHA256sum: 46eba7440c222912d0a9e35a570620c4ad578c6aa134c72035f37dc688de0ca2
+Description: Kernel module(s) nf_conntrack_irc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-netbios-ns
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-broadcast, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-netbios-ns_6.6.83-1_aarch64_generic.ipk
+Size: 2034
+MD5Sum: 7c5ad6e8ab0e9e58e568eed29d4577fb
+SHA256sum: ec15b4bddbf0669741d6c88ef7ae341e7e78893e2a7c755169355dee4daaacc8
+Description: Kernel module(s) nf_conntrack_netbios_ns for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-netlink
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-netlink_6.6.83-1_aarch64_generic.ipk
+Size: 16959
+MD5Sum: cb4cbdd30e059f9ea84a6b38eadec249
+SHA256sum: b372f7e7a3074333ada43774aca94cfda0fc19dea4e1def55b0f9650e16d1124
+Description: Kernel module(s) nf_conntrack_netlink for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-pptp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-pptp_6.6.83-1_aarch64_generic.ipk
+Size: 4224
+MD5Sum: 658e012787e043089f61d151be19013c
+SHA256sum: cb307cf7c2d4038c58a25fb8b2262ba473bbca1fbac4ed8f4ed6b983aac46170
+Description: Kernel module(s) nf_conntrack_pptp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-sane
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-sane_6.6.83-1_aarch64_generic.ipk
+Size: 2982
+MD5Sum: 3bc97e8fbd03ae076b4f171f7f5ec2bb
+SHA256sum: 98659eaf426e0afa10ea1f7872c7afe9a63a56ba9f89e00b2b1a62a18e8913d9
+Description: Kernel module(s) nf_conntrack_sane for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-sip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-sip_6.6.83-1_aarch64_generic.ipk
+Size: 12586
+MD5Sum: 795c81fd49957fbd43f75a5f9120ba92
+SHA256sum: b47264bbdce1ccc601e96977a99bab21f8c3ffbb034469ec3ca135d8e051763a
+Description: Kernel module(s) nf_conntrack_sip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-snmp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-broadcast, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-snmp_6.6.83-1_aarch64_generic.ipk
+Size: 2246
+MD5Sum: f01b4a4a9070d803294c502741022ae5
+SHA256sum: ebdd9f562e48819dbd33b53a88a5f8fcaba5c9e1736139ab24243393df43f6d5
+Description: Kernel module(s) nf_conntrack_snmp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-conntrack-tftp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-conntrack-tftp_6.6.83-1_aarch64_generic.ipk
+Size: 2918
+MD5Sum: 1ac1603214bda22bca75b01fa87e284f
+SHA256sum: 41a08f1730323547c7e63fb3aeed016fbd870d0714e4e4f04c60b3c119a7d370
+Description: Kernel module(s) nf_conntrack_tftp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-defrag-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-defrag-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 2581
+MD5Sum: ae969c19bf98621f2c9e60bad6f65323
+SHA256sum: bf2d2f780ab8235181336fcee30485ad02bbd704c9d4c7e33bb328abfbf02ef5
+Description: Kernel module(s) nf_defrag_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-defrag-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-defrag-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 6405
+MD5Sum: f0e6ce690b97b5a888f741e9c4855a4e
+SHA256sum: eb3b28658b8c8740bf325648fde62fa4442aabb613e3d727077db984f96cfeec
+Description: Kernel module(s) nf_defrag_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-flow-table
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-flow-table_6.6.83-1_aarch64_generic.ipk
+Size: 16669
+MD5Sum: c21b38b99fcc33c10a4b9e5a6db559f3
+SHA256sum: d24da94180becbe82b4965c3119cd9b2af4406b4e257277516100f4a5ef12671
+Description: Kernel module(s) nf_flow_table for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-flow-table-inet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-flow-table, kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-flow-table-inet_6.6.83-1_aarch64_generic.ipk
+Size: 2327
+MD5Sum: 82b02b6aef7204e9e07228c8ba24a3d9
+SHA256sum: 4ee19d60996efeec59eeb99c1f9f1188eaeae328780d48351919671029d1696a
+Description: Kernel module(s) nf_flow_table_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-log-syslog
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-log-syslog_6.6.83-1_aarch64_generic.ipk
+Size: 8386
+MD5Sum: e51ef737f4781f5580b69390f193e3b4
+SHA256sum: 3358b48e92cc240e1575371ea664bf702d71c98d364a72921ae040c42b47de85
+Description: Kernel module(s) nf_log_syslog for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat_6.6.83-1_aarch64_generic.ipk
+Size: 17050
+MD5Sum: 9830429c343ce9a1e46a7f0d8d7beb2e
+SHA256sum: 6300fb182c9afd99cfae26dd0f6472935654f8824a17acb1f0b700693547114d
+Description: Kernel module(s) nf_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-amanda
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-amanda, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-amanda_6.6.83-1_aarch64_generic.ipk
+Size: 2368
+MD5Sum: 0965eeb02d05eda85259313200d7e95a
+SHA256sum: 47ee7c5562bc8b6f7da7242f1bd30f645a56b2855f758fdb8c6bb8cce5c97970
+Description: Kernel module(s) nf_nat_amanda for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-ftp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-ftp, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-ftp_6.6.83-1_aarch64_generic.ipk
+Size: 2819
+MD5Sum: 493e765e9a32bd359c861526e573c32c
+SHA256sum: 5e75d11be8e94d20733bc101efb53cf358a44da7a82fa23da97afc27cf4f449f
+Description: Kernel module(s) nf_nat_ftp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-h323
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-h323, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-h323_6.6.83-1_aarch64_generic.ipk
+Size: 5183
+MD5Sum: 715e1c49c22df6bb94718b3a389297ad
+SHA256sum: 98ff8a6280d864e85236f3a46d51e2d00d131e3dfc2c6dfa55d8d9a20d42c7dc
+Description: Kernel module(s) nf_nat_h323 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-irc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-irc, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-irc_6.6.83-1_aarch64_generic.ipk
+Size: 2642
+MD5Sum: dad9598a91da5fcf391cebe36a0c8510
+SHA256sum: ec0b4db2a83290103fdfdf07d2af0b927f1cf2115008d1c87be4b94c9cf79d1e
+Description: Kernel module(s) nf_nat_irc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-pptp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-pptp, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-pptp_6.6.83-1_aarch64_generic.ipk
+Size: 3163
+MD5Sum: 8a6ca21efb7d929eead529e4737df4cc
+SHA256sum: 0d09c6fc22c53b5e8927ca678cafeaecd8ebab49dadde62c0da59cc001df5614
+Description: Kernel module(s) nf_nat_pptp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-sip
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-sip, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-sip_6.6.83-1_aarch64_generic.ipk
+Size: 6816
+MD5Sum: 1fcda3ff398962e684833f957cb97f8c
+SHA256sum: 4be100d4c8c54375f89beda7cfe708a27b84a356f059bfe938aa6f9e9f40b529
+Description: Kernel module(s) nf_nat_sip for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-snmp-basic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-snmp, kmod-nf-conntrack-broadcast, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-snmp-basic_6.6.83-1_aarch64_generic.ipk
+Size: 3048
+MD5Sum: 168ee13f7ce23462a3cb7678d812dfab
+SHA256sum: 7daf42b709b8cf1bd00c38c4d4280e7ba286357f798d289b3ed60ff23be2f8de
+Description: Kernel module(s) nf_nat_snmp_basic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-nat-tftp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack-tftp, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-nat-tftp_6.6.83-1_aarch64_generic.ipk
+Size: 2163
+MD5Sum: 01c3a4860ca8953820de964712a721e5
+SHA256sum: 189b30070778e3226122e565f9e8e46135197a9b3d52e4e526e851fb1f1a33a3
+Description: Kernel module(s) nf_nat_tftp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-reject-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-reject-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 4417
+MD5Sum: 3a62e8a6075889a1a1cbc7bc111fb617
+SHA256sum: fa65cb4303ff6f917d39f8ac0c27c74657c28f428fe3dfc88ebd4ca40cfe5b25
+Description: Kernel module(s) nf_reject_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-reject-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-reject-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 4779
+MD5Sum: a48ad7c2992e3ff06b0801d2fbf9c0d6
+SHA256sum: 49072892942f7a0c1ef6339f75f4d1c5ded750338f27535cf92253f0b51f9ab6
+Description: Kernel module(s) nf_reject_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-socket-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-socket-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 2494
+MD5Sum: c039a0037cda423c8df3d96a1cf67ff8
+SHA256sum: ff703d4513140a7edc9fc804841c0e6a8d8d66e697cb1b9a779b3cc5d5a6219d
+Description: Kernel module(s) nf_socket_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-socket-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-socket-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 2251
+MD5Sum: d6c4b6772b9853e46515d876c6654b81
+SHA256sum: 938d019d192a814edae1b984718109a1acfeb3e47e2995ef7cc6457699ac017a
+Description: Kernel module(s) nf_socket_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-tables
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-tables_6.6.83-1_aarch64_generic.ipk
+Size: 112051
+MD5Sum: beefafde8527cde19a799f07838601a6
+SHA256sum: bba38a5701956c5fc2c935d7928c76c0a8ab40f00af9274af33b92c79fc2246f
+Description: Kernel module(s) nf_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-tproxy-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-tproxy-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 2761
+MD5Sum: 556d2f710e4ef40a64bacef4c625f910
+SHA256sum: 907e9eb6026280636717535c4688080cd5667533d525d8fa53d21d93b8683d98
+Description: Kernel module(s) nf_tproxy_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nf-tproxy-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nf-tproxy-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 2998
+MD5Sum: 292a44f8c50d97e39f83a3a23d7e09c5
+SHA256sum: f87a8c24d221c597d4b13111385c6af0937377df0e7e7ff78349ff1891e1f040
+Description: Kernel module(s) nf_tproxy_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nfsv2
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-fs-nfs, kmod-lockd, kmod-grace, kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nfsv2_6.6.83-1_aarch64_generic.ipk
+Size: 8416
+MD5Sum: e729ea5a0a9903a9d97078011d87e7d2
+SHA256sum: 129b131a74bb511bedda5b8ed2e3a93493a7bdc1806b7158a56262325b42e4de
+Description: Kernel module(s) nfsv2 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nfsv3
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-fs-nfs, kmod-lockd, kmod-grace, kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nfsv3_6.6.83-1_aarch64_generic.ipk
+Size: 12398
+MD5Sum: a28f98f804303d769eeae95d330017c4
+SHA256sum: 2408949e2b09c2ba5bde095f2483505ad171e245c4e83f0774d962dd9ec527ba
+Description: Kernel module(s) nfsv3 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-bridge
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-meta-bridge, kmod-nft-reject-bridge
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-bridge_6.6.83-1_aarch64_generic.ipk
+Size: 541
+MD5Sum: 8b36ebea9d978e0bc47fa10a4b7d748a
+SHA256sum: 2e5478b19b6650ae430bff0cb729e0c30bba2271abbc0628c1e0a7998ef24889
+Description: Kernel module bundle kmod-nft-bridge for Linux 6.6.83 (meta-package: kmod-nft-meta-bridge, kmod-nft-reject-bridge)
+
+Package: kmod-nft-chain-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-chain-nat_6.6.83-1_aarch64_generic.ipk
+Size: 2167
+MD5Sum: 208adb0ecbfe270f96f4f750cc5fba90
+SHA256sum: c9b7bfed72dd13bbc7be3f9616e34deaaa1652dbb484d87e3874e97c570c1c08
+Description: Kernel module(s) nft_chain_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-compat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-compat_6.6.83-1_aarch64_generic.ipk
+Size: 5723
+MD5Sum: 9b3f91f154802259aaad1eab8b7d4c0d
+SHA256sum: 9854e0a47e7269925aa85ea76a56b70bd80497a646ecb36bf822cab7bd4736a8
+Description: Kernel module(s) nft_compat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-ct
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-ct_6.6.83-1_aarch64_generic.ipk
+Size: 7630
+MD5Sum: 26a85fc6061d66a0989743bf3e698701
+SHA256sum: 18df64b7f4228d87e38875052cd3e3024a1bd72d0aefc5c0e75e964d4bdf9632
+Description: Kernel module(s) nft_ct for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-fib
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-fib_6.6.83-1_aarch64_generic.ipk
+Size: 2674
+MD5Sum: ae7a9a83656a5ee3a595f139cfad4187
+SHA256sum: 206f112e73b960fc53cdff6297630fcec9c05ea299ae2de51de20b8d91031a91
+Description: Kernel module(s) nft_fib for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-fib-inet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib-ipv4, kmod-nft-fib-ipv6, kmod-nft-fib, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-fib-inet_6.6.83-1_aarch64_generic.ipk
+Size: 2028
+MD5Sum: 0c448a7faa09e1c6be10ec87bcfb256c
+SHA256sum: 34e37141f43e6e09c0d5d057a3488e52a222bdf2893089310bfb971147dff83f
+Description: Kernel module(s) nft_fib_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-fib-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-fib-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 3104
+MD5Sum: 8cba319c7aebcff9d9fb4f2775c0629d
+SHA256sum: bbacd0eea3bc353452018c21b79dd2ebd09554654218f1d42c13166fccda3ab5
+Description: Kernel module(s) nft_fib_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-fib-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-fib-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 3590
+MD5Sum: 56ee769747bf638af6b3749b995c9713
+SHA256sum: 0b583fd5cc3607d01c3e528d995e4c643ad1b1b087ef33b050fabeba494566c6
+Description: Kernel module(s) nft_fib_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-flow-offload
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-flow-table, kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-flow-offload_6.6.83-1_aarch64_generic.ipk
+Size: 4761
+MD5Sum: 97afe9bba92f42b4aa816f2963d9f191
+SHA256sum: db896d757ba4b6f8bf5253082575804615ac62bd3e47aeb7190cb41d24bd0a0b
+Description: Kernel module(s) nft_flow_offload for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-hash
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-hash_6.6.83-1_aarch64_generic.ipk
+Size: 3166
+MD5Sum: 855ad978e2a19927d150fcf1bf40075e
+SHA256sum: 6e4e2d39e4b90ecfed57a59a8597401ef5ceed834517eb710c7ea20cb9324238
+Description: Kernel module(s) nft_hash for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-limit
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-limit_6.6.83-1_aarch64_generic.ipk
+Size: 3359
+MD5Sum: ae9d4810cff8da54a07a43d97b102631
+SHA256sum: d7cb958b0596dc88ef55897ead11cee936d371ef085b5e796f655efd6e032370
+Description: Kernel module(s) nft_limit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-log
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-log_6.6.83-1_aarch64_generic.ipk
+Size: 2792
+MD5Sum: aca6506d3b5f58f6c9a4f6be7d95ccb3
+SHA256sum: da149e8d4a62d117e2560fbcedbb86ac67a974689d53323cf59e7f9ad7c8a42e
+Description: Kernel module(s) nft_log for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-masq
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-masq_6.6.83-1_aarch64_generic.ipk
+Size: 2852
+MD5Sum: 3c85384e74d65b5ace2eff138f924e98
+SHA256sum: b5bcce3deaeda8ad00819bb5db929dc8f46e1cc2e635f72fcfed8b1feb4b202e
+Description: Kernel module(s) nft_masq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-meta-bridge
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-meta-bridge_6.6.83-1_aarch64_generic.ipk
+Size: 2804
+MD5Sum: 5e8a9b2c44017919126b730f3fb43e3e
+SHA256sum: 340039b29eb99a8768dc43280c065d6e142b961610a70ca699ee5304dc1f5496
+Description: Kernel module(s) nft_meta_bridge for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-nat_6.6.83-1_aarch64_generic.ipk
+Size: 3252
+MD5Sum: dcdde871be384002a810fcd76f874836
+SHA256sum: 4e1d0d5e147d2e170c7b9d36c4655ec774f8f0b69be72980a81b9472badd4229
+Description: Kernel module(s) nft_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-netdev
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-netdev_6.6.83-1_aarch64_generic.ipk
+Size: 638
+MD5Sum: 68f471f0c88a8f75be0a8af74b8065ef
+SHA256sum: 647a118d7881cfecb93a156ac373ca54889132abcd1de770cc4ecd483f9f0b85
+Description: Built-in stub for kmod-nft-netdev: nftables netdev family (CONFIG_NF_TABLES_NETDEV=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-nft-numgen
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-numgen_6.6.83-1_aarch64_generic.ipk
+Size: 2651
+MD5Sum: c18842ce0e71d8b057ba415ef002f37b
+SHA256sum: 234e36e8d1e11235b6aa9d50a8c762f02bc30d26b56801b7499641a3daf6615f
+Description: Kernel module(s) nft_numgen for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-quota
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-quota_6.6.83-1_aarch64_generic.ipk
+Size: 2856
+MD5Sum: 611036688e7c9d4d1320bee131c4ffe2
+SHA256sum: 7141ffc9758c350f7f6c54ce137d354f0128b08e2f7a5be4f70bfb8fb2e88efc
+Description: Kernel module(s) nft_quota for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-redir
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-redir_6.6.83-1_aarch64_generic.ipk
+Size: 2816
+MD5Sum: 542ca3305f13e73794469d9a3b440c94
+SHA256sum: 4b3c74f82ad36edd458886331bc0c6240274f7f039ae1305b95dfdc011b9e910
+Description: Kernel module(s) nft_redir for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-reject
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-reject_6.6.83-1_aarch64_generic.ipk
+Size: 2274
+MD5Sum: fa8852171ada487911b17e902656a8e6
+SHA256sum: 8cec3f506a3f0b7ae1468f148ab4fb0ab7a9aa0a5a9159f68cc27e495b52234b
+Description: Kernel module(s) nft_reject for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-reject-bridge
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-nf-reject-ipv6, kmod-nft-reject, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-reject-bridge_6.6.83-1_aarch64_generic.ipk
+Size: 2571
+MD5Sum: 035572136df1a9ac44e996aa3f900b40
+SHA256sum: d1d916a7258dba126185c212c451d3a919275a34d4ede3947dd068a2e1fb53fa
+Description: Kernel module(s) nft_reject_bridge for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-reject-inet
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-nf-reject-ipv6, kmod-nft-reject, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-reject-inet_6.6.83-1_aarch64_generic.ipk
+Size: 2243
+MD5Sum: 73158dafffc8e270b7a59587d748b106
+SHA256sum: 840ef0d7c6c4befd0b063331c5c5b5a3b467d2006258ec427a1fc95c83cc9509
+Description: Kernel module(s) nft_reject_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-reject-ipv4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-nft-reject, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-reject-ipv4_6.6.83-1_aarch64_generic.ipk
+Size: 2001
+MD5Sum: cf8f81917b164f075056ef673a9aa563
+SHA256sum: f6b13c2ceff21b9f2dfa9d75c5129c52824ad03adcd4e75dbb5d9c47f23367f2
+Description: Kernel module(s) nft_reject_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-reject-ipv6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv6, kmod-nft-reject, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-reject-ipv6_6.6.83-1_aarch64_generic.ipk
+Size: 1999
+MD5Sum: 1faefa3c4bd4706aa116173e49ce8f30
+SHA256sum: a506b1f19286514980062654ec74e6f7225e6935ff43a72761ff8d691ca30f10
+Description: Kernel module(s) nft_reject_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-socket
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-socket-ipv4, kmod-nf-socket-ipv6, kmod-nf-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-socket_6.6.83-1_aarch64_generic.ipk
+Size: 3427
+MD5Sum: 6e9d8cb59df85de0c676053419929435
+SHA256sum: 912e22a8ee61fd247d2e670094a908ee1c5bc670035712f125a58f4d1118a780
+Description: Kernel module(s) nft_socket for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nft-tproxy
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tproxy-ipv6, kmod-nf-tproxy-ipv4, kmod-nf-tables, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nft-tproxy_6.6.83-1_aarch64_generic.ipk
+Size: 3549
+MD5Sum: 0ec9dbee825dfbc5cc8adf1d8236725b
+SHA256sum: 2d482b492e764b14893240b342794d1b8d5dd28fdae67b20a13e2c8bf3e828ab
+Description: Kernel module(s) nft_tproxy for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nls-ucs2-utils
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nls-ucs2-utils_6.6.83-1_aarch64_generic.ipk
+Size: 1720
+MD5Sum: e0d1a0aeba4441c084bfb7df61ba0f0e
+SHA256sum: 6e5b927595768cc24285f8e9726b8c57c099429c3c82af4b712bb4d08ba485c8
+Description: Kernel module(s) nls_ucs2_utils for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nvme
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nvme-core, kmod-hwmon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nvme_6.6.83-1_aarch64_generic.ipk
+Size: 19903
+MD5Sum: 165c228f7f068f7d920c94e865bb2405
+SHA256sum: a0ee4bd02d296587d982b3984f730e812c3517a2bce4b1dbb2e020510624039a
+Description: Kernel module(s) nvme for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-nvme-core
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-hwmon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-nvme-core_6.6.83-1_aarch64_generic.ipk
+Size: 40127
+MD5Sum: dcc331bcbc9f9fb7d82c58ac010add0e
+SHA256sum: e760652183d24bc722cb7eef690233e41ac9ff481f01cd840a32fa12eb1bc55e
+Description: Kernel module(s) nvme-core for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-pcs-xpcs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-phylink
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-pcs-xpcs_6.6.83-1_aarch64_generic.ipk
+Size: 7743
+MD5Sum: 3b60e8c336c950ddb836e62dc0fae474
+SHA256sum: a3c1988c2ce1e8d0f134228193a1f8e97ea95aa911c0c7ba6b8e06139cb1fabf
+Description: Kernel module(s) pcs_xpcs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-phylink
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-phylink_6.6.83-1_aarch64_generic.ipk
+Size: 19851
+MD5Sum: 221d47275b9372deaeddca7da658f926
+SHA256sum: 41f7d05211dc0d0ac4b768111771ca0428ba66fadf6dc5d26a82f0b53c066d6b
+Description: Kernel module(s) phylink for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-poly1305-neon
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-poly1305-neon_6.6.83-1_aarch64_generic.ipk
+Size: 5257
+MD5Sum: 3169ff5b42c6e9b580e15f9194a3b740
+SHA256sum: 20b37747dc157682681811773ad08b64e0f682afa90a18877ff0b0be0eca450a
+Description: Kernel module(s) poly1305-neon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ppp-async
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-crc-ccitt, kmod-ppp-generic, kmod-slhc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ppp-async_6.6.83-1_aarch64_generic.ipk
+Size: 7095
+MD5Sum: c46e6c6d8d31f5982318c62e6a8beedf
+SHA256sum: e9249ee1f6582c0b436814c7219466f77abed1e225b54c1be0d238dd79cbddc0
+Description: Kernel module(s) ppp_async for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ppp-generic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-slhc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ppp-generic_6.6.83-1_aarch64_generic.ipk
+Size: 20700
+MD5Sum: aa09adb5184775738ce3d3498f13f590
+SHA256sum: 50286cbf40991c34a1089a4599d70bd3b746709145aeaf2dacf105583ec094cf
+Description: Kernel module(s) ppp_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ppp-mppe
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ppp-generic, kmod-slhc, kmod-libarc4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ppp-mppe_6.6.83-1_aarch64_generic.ipk
+Size: 4515
+MD5Sum: 950b0c11967c602fc85466af280240c4
+SHA256sum: d1116a2509b9f8b0cbe64ce2ead537eea4b9717ed1478ca34839229598ba6748
+Description: Kernel module(s) ppp_mppe for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-pppoe
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-pppox, kmod-ppp-generic, kmod-slhc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-pppoe_6.6.83-1_aarch64_generic.ipk
+Size: 8541
+MD5Sum: 2ce8767ac72faf1557777a743e14c6b1
+SHA256sum: c90cb29c1dc4aee5fdbeddd6fbf016f7299b3591a340d16d4f81072836054224
+Description: Kernel module(s) pppoe for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-pppox
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ppp-generic, kmod-slhc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-pppox_6.6.83-1_aarch64_generic.ipk
+Size: 2803
+MD5Sum: a0cf05682603f6d7a8190aa68f89165f
+SHA256sum: 5a5cd9cd3593c40dcb53b59d804e657b4f7349c8d2563a7d35d49cdc8b7af329
+Description: Kernel module(s) pppox for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-pps-core
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-pps-core_6.6.83-1_aarch64_generic.ipk
+Size: 6355
+MD5Sum: 273c580f0f72f6a65c4138a32c850b83
+SHA256sum: f3ea28ee659a9a3d2f79808473b032a9356a3b63c1bf31981a306cdc8bdeb679
+Description: Kernel module(s) pps_core for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ptp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-pps-core
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ptp_6.6.83-1_aarch64_generic.ipk
+Size: 12769
+MD5Sum: 05aaba3bc22dc05aba9f9d698d45fe15
+SHA256sum: 9cee706ca129d9c528fca95bd60aca32a6ec9b670fabc0ae5e5ff002dae60bd4
+Description: Kernel module(s) ptp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ptp-kvm
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ptp, kmod-pps-core
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ptp-kvm_6.6.83-1_aarch64_generic.ipk
+Size: 2618
+MD5Sum: 42354bf5d2de08a4d264638f4b51b407
+SHA256sum: e6a65b7548329e0b419a262ccd866cb350cf755a8b8c6145b014274ab67ce491
+Description: Kernel module(s) ptp_kvm for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-pwm-fan
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-hwmon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-pwm-fan_6.6.83-1_aarch64_generic.ipk
+Size: 5214
+MD5Sum: 67bca6eee2638329bb22de5c1bfc27d7
+SHA256sum: 536ab9c765d2797e570704c443d42e0662a9218b90fe87502876d3dcf77f7d80
+Description: Kernel module(s) pwm-fan for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-raid6-pq
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-raid6-pq_6.6.83-1_aarch64_generic.ipk
+Size: 80650
+MD5Sum: 6932fe45913eaf991192bb17edab2467
+SHA256sum: dd9185c1f27338b1ca85615fd401e4e4791b353600d520ca84a8e62c0e6f8ebe
+Description: Kernel module(s) raid6_pq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-raw-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-raw-diag_6.6.83-1_aarch64_generic.ipk
+Size: 2812
+MD5Sum: abf08405a39548ae478b3b183412ac5a
+SHA256sum: fee11b703558e2242cc59c9f722fdc7c3995e36d94b637b7fdbb5ebab1c45d67
+Description: Kernel module(s) raw_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-realtek
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-realtek_6.6.83-1_aarch64_generic.ipk
+Size: 5888
+MD5Sum: d7c36389ca3d267ede7aeb87e692f0f5
+SHA256sum: 9084a28faa4910831d0c745a9b5ba25b6ece2afc0a3734077bd3e146481bf94e
+Description: Kernel module(s) realtek for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-rpcsec-gss-krb5
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-auth-rpcgss, kmod-sunrpc
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-rpcsec-gss-krb5_6.6.83-1_aarch64_generic.ipk
+Size: 9826
+MD5Sum: be253d6f41fb82e646027a78ab7b0332
+SHA256sum: 9b1caaed89e6df36c0a5c1adb607c748326d6aacb96ebb636c40efbe50adaa18
+Description: Kernel module(s) rpcsec_gss_krb5 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-rtc-rx8025
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-rtc-rx8025_6.6.83-1_aarch64_generic.ipk
+Size: 4493
+MD5Sum: 9f1ed84d5d6a1b914f0f30f47637956d
+SHA256sum: 9a2c01a08a5a80aa4d30b0439d5caa82af8ffc7bbf64352cbd3b4c87db0b743b
+Description: Kernel module(s) rtc-rx8025 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-rtl2830
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-rtl2830_6.6.83-1_aarch64_generic.ipk
+Size: 5343
+MD5Sum: cc01e7ca0cd9a98a48d76eea83faefc0
+SHA256sum: 7bdcc6fb3686e9d491c847079dafb276e8ca6661a784d8135f984fe9957a7e4b
+Description: Kernel module(s) rtl2830 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-rtl2832
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-rtl2832_6.6.83-1_aarch64_generic.ipk
+Size: 6155
+MD5Sum: fc3d10a932ba77a63571e4eab6f429f8
+SHA256sum: f499d0e8eb6137046eeb6eaa49833a01c8534de57c091f4578035673264d1e9a
+Description: Kernel module(s) rtl2832 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sch-hfsc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sch-hfsc_6.6.83-1_aarch64_generic.ipk
+Size: 10400
+MD5Sum: 710bc9fef731f517fd77da245ed8d5ed
+SHA256sum: 0dd52178b146ef85c816e61c329470c4172de5bc3b70ea6f67077baf2dad1c45
+Description: Kernel module(s) sch_hfsc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sch-htb
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sch-htb_6.6.83-1_aarch64_generic.ipk
+Size: 14906
+MD5Sum: 0b4dc9d7e06e80177f03fe8a8a5f538a
+SHA256sum: c8007fdb65293b51e787d4bb5bb5990d5ce0f5c7b87d5713db3073f82f0daff1
+Description: Kernel module(s) sch_htb for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sch-ingress
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sch-ingress_6.6.83-1_aarch64_generic.ipk
+Size: 4691
+MD5Sum: 4804e2ce830082418993856985e3672d
+SHA256sum: 809ddead0abd4e3f4373858829e272aad69418541493f90f1c188d2cbca942b3
+Description: Kernel module(s) sch_ingress for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sch-tbf
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sch-tbf_6.6.83-1_aarch64_generic.ipk
+Size: 6140
+MD5Sum: 83703a0e7f17e6d7ccbf84310794c278
+SHA256sum: e37093b0ced4fc8e99e8299d7db6ff729d2727988fb68c08947b0d749b705af7
+Description: Kernel module(s) sch_tbf for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sched-cake
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sched-cake_6.6.83-1_aarch64_generic.ipk
+Size: 16819
+MD5Sum: 1cab8bc1d938c5d7102c56d82903eb87
+SHA256sum: dbfcace5b7aa6f2b4396146143d5c25b2f5a895257479ed002592fb835b8b0ec
+Description: Kernel module(s) sch_cake for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-seqiv
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-geniv
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-seqiv_6.6.83-1_aarch64_generic.ipk
+Size: 2645
+MD5Sum: 8750af0da700e07752f22421632ab70a
+SHA256sum: 9b4c9150b0c8977901a7bc3ad39a6f1ea865c1b25dde7dfdd9e5febc1500fb48
+Description: Kernel module(s) seqiv for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sfp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-mdio-i2c, kmod-hwmon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sfp_6.6.83-1_aarch64_generic.ipk
+Size: 14377
+MD5Sum: a7369b5213d22f0a2e43e9d7025e6ff7
+SHA256sum: 4350445a80f5b170c073ce19ed6236176a13d99c546136c3aaedcd6a28f5505d
+Description: Kernel module(s) sfp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sha1-ce
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sha1-ce_6.6.83-1_aarch64_generic.ipk
+Size: 4015
+MD5Sum: 6d607676b044c8a6c99de80c369c819c
+SHA256sum: 64b326ef484a5adf1fa40236ed4e93e2389577445781c44b659cb4120e9bcc7d
+Description: Kernel module(s) sha1-ce for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sha2-ce
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-sha256-arm64
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sha2-ce_6.6.83-1_aarch64_generic.ipk
+Size: 5044
+MD5Sum: b7eb63c8f79261c1569acef6963315e5
+SHA256sum: cf0faba07a5fe593392f8d7fd96939e8db3e605ea86d8e8a5515376c74d3b24b
+Description: Kernel module(s) sha2-ce for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sha256-arm64
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sha256-arm64_6.6.83-1_aarch64_generic.ipk
+Size: 7693
+MD5Sum: 6f7c9ec5c757feb4d4689e8a587e7843
+SHA256sum: a11902471620c809bf04b178bd08e057646b84fb1652fa711b39160845116a98
+Description: Kernel module(s) sha256-arm64 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sha512-arm64
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sha512-arm64_6.6.83-1_aarch64_generic.ipk
+Size: 5801
+MD5Sum: 2d9172fbad514682cf79dbd1c8c230c4
+SHA256sum: c504676de53294397e8419eca7a939a857a71d925695985d1cd0fd24f1b38404
+Description: Kernel module(s) sha512-arm64 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-si2168
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-i2c-mux
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-si2168_6.6.83-1_aarch64_generic.ipk
+Size: 5923
+MD5Sum: f7007483a380a9f765b340f5ed950a7e
+SHA256sum: f5f15098b27188153ea5f0f34e99def06a714084f6df6a303b045f690c23aa29
+Description: Kernel module(s) si2168 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-slhc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-slhc_6.6.83-1_aarch64_generic.ipk
+Size: 4452
+MD5Sum: a542f7bd3252f56bb7a99e005ee09f11
+SHA256sum: 83f298883174cddaaf0409f5ad4b83e4b279204be2b0492edaedb646f74980a4
+Description: Kernel module(s) slhc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sound-core
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sound-core_6.6.83-1_aarch64_generic.ipk
+Size: 623
+MD5Sum: d9c96d2efe11ee050691191d2094a7a5
+SHA256sum: 01b62306c7705c5f5d1b35432363fd4658f47c82c40f8ab5b8333618a43cae08
+Description: Built-in stub for kmod-sound-core: ALSA sound core (CONFIG_SND=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-sp805-wdt
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sp805-wdt_6.6.83-1_aarch64_generic.ipk
+Size: 3516
+MD5Sum: 68fbd113c19b5ee3a6908c8cffc2017b
+SHA256sum: 8a19675fa7b231f3e328b5f67c456dc74ccd868363904cd46716c863129e9683
+Description: Kernel module(s) sp805_wdt for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-spi-dev
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-spi-dev_6.6.83-1_aarch64_generic.ipk
+Size: 621
+MD5Sum: 2cb190f92371434b0caa4a01c8093c95
+SHA256sum: 5338d29dec42fc3b961d927b3d976893080ebc00cb91c9fddca2765925a35365
+Description: Built-in stub for kmod-spi-dev: SPI device (CONFIG_SPI_SPIDEV=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-stmmac
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-pcs-xpcs, kmod-phylink, kmod-ptp, kmod-pps-core
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-stmmac_6.6.83-1_aarch64_generic.ipk
+Size: 105976
+MD5Sum: 344e56c56254e4dda499036eafeddc2e
+SHA256sum: 17b4a05024a3e0af0afc12cefc7b05709a013947ea16dfca81c0f274a6030b41
+Description: Kernel module(s) stmmac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-stmmac-platform
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-stmmac, kmod-pcs-xpcs, kmod-phylink, kmod-ptp, kmod-pps-core
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-stmmac-platform_6.6.83-1_aarch64_generic.ipk
+Size: 7869
+MD5Sum: 23d90d10f0017a98d1764277bcd4b45c
+SHA256sum: d10dc38aaff393b95aafc6a6edcfa65c3aa9aad9f3691d43215516345684d425
+Description: Kernel module(s) stmmac-platform for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-sunrpc
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-sunrpc_6.6.83-1_aarch64_generic.ipk
+Size: 122623
+MD5Sum: a1422c1d86d40d47488c0fa5231bca79
+SHA256sum: 53b48c40a0f00be1263d4a6e193ba09983e4580781e47d4549d408398d07cae5
+Description: Kernel module(s) sunrpc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tcp-bbr
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tcp-bbr_6.6.83-1_aarch64_generic.ipk
+Size: 5650
+MD5Sum: b931057317b201af4033176f1e1b4aa4
+SHA256sum: 15ab91f32021d982032b6e5a6405c7b650d64b4dc8f8a4467b9aa21c727d6132
+Description: Kernel module(s) tcp_bbr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tcp-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tcp-diag_6.6.83-1_aarch64_generic.ipk
+Size: 2309
+MD5Sum: 758ec576c1d0eb7a412eccde29c41c60
+SHA256sum: 5323a07d9ebe0b7dc91918748ff1910bf0e6ecefa2cd71aeb090126c2fd5a637
+Description: Kernel module(s) tcp_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tls
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tls_6.6.83-1_aarch64_generic.ipk
+Size: 27755
+MD5Sum: 477c99a2693ee9b8560a720f5ca174b7
+SHA256sum: 562785acdc5659a5891f2eb66b9c169135ed39beeaa993db2e10ec35a167ed9f
+Description: Kernel module(s) tls for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ts-bm
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ts-bm_6.6.83-1_aarch64_generic.ipk
+Size: 2533
+MD5Sum: a061f9d354a7473c11a2a3fb549ac3e7
+SHA256sum: ba0151280823da168a1dad20794ee4c44e8fc24f6e7dddbe85d36db3b4002687
+Description: Kernel module(s) ts_bm for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ts-fsm
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ts-fsm_6.6.83-1_aarch64_generic.ipk
+Size: 2683
+MD5Sum: 181fbc96c6070d3cb8f3575ddd584eb8
+SHA256sum: a64f52d6ead0e419c718fb6e73af3eb085c6bdad85dd679a1f71cd2737604b26
+Description: Kernel module(s) ts_fsm for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-ts-kmp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-ts-kmp_6.6.83-1_aarch64_generic.ipk
+Size: 2422
+MD5Sum: 7a3df768b70b78ee7401c476869cff59
+SHA256sum: 66295f6142769ba568fa629c14011fc2e32d39696834b17e729d816fa1458348
+Description: Kernel module(s) ts_kmp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tun
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tun_6.6.83-1_aarch64_generic.ipk
+Size: 26584
+MD5Sum: 2da6f096d4cff4c5a385edf203eada96
+SHA256sum: fc862ad55ceb74ac67f569b2f17ba6182f19eae10171c2053910c14fc90caf26
+Description: Kernel module(s) tun for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tunnel4
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tunnel4_6.6.83-1_aarch64_generic.ipk
+Size: 2915
+MD5Sum: 23b101d6b7c922cba801aa7ad17821bb
+SHA256sum: 37bbe4e91f954e6db4d6c94de823cef0b0c01cdbe739d78fed63d06dd9e5b3ab
+Description: Kernel module(s) tunnel4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-tunnel6
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-tunnel6_6.6.83-1_aarch64_generic.ipk
+Size: 2857
+MD5Sum: 9c52994c6a9b2428319ca1b2c00f211d
+SHA256sum: cacbe170ce1cddcdafc04b65c7076d1cfb34f3f63e59eac02b08b8ba50ee86ab
+Description: Kernel module(s) tunnel6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-udp-diag
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-udp-diag_6.6.83-1_aarch64_generic.ipk
+Size: 3068
+MD5Sum: 9a13ad11f621f59242a5af097bd8f271
+SHA256sum: 9a92f10c6f63b122d06384010ffd2d0126abd804e92e8ff7e2f8612d2debbaf1
+Description: Kernel module(s) udp_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-udp-tunnel
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-udp-tunnel_6.6.83-1_aarch64_generic.ipk
+Size: 9271
+MD5Sum: 192cf5245bb26660100e288621a94c81
+SHA256sum: 7504ae64d81e11179705ea73119e39d60f3e315d05d69d4469e5d25f1cb17fa4
+Description: Kernel module(s) udp_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-usb-acm
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-usb-acm_6.6.83-1_aarch64_generic.ipk
+Size: 621
+MD5Sum: f60eb4da01cbf2035c6907b60aaa107f
+SHA256sum: cf836fc216fda6982de98c81193e1dd7102a90dfc9be61c7b78d438aa0687fa6
+Description: Built-in stub for kmod-usb-acm: USB ACM (CONFIG_USB_ACM=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-usb-serial
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-usb-serial_6.6.83-1_aarch64_generic.ipk
+Size: 631
+MD5Sum: 4d930506856d033f04b39049666b546f
+SHA256sum: 714deddd1813175314ba354e7c515324b7e84b6256cff8a50f8ff4665b17d9ff
+Description: Built-in stub for kmod-usb-serial: USB serial core (CONFIG_USB_SERIAL=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-usb-serial-option
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-usb-serial-option_6.6.83-1_aarch64_generic.ipk
+Size: 644
+MD5Sum: 2ef4877db6819821ec2ef8e7901d040f
+SHA256sum: 1a687fbcde5ef5d4d48ebb4c710d7558d2cce1f94685baa979ed76ba9ea7fe88
+Description: Built-in stub for kmod-usb-serial-option: USB serial Option driver (CONFIG_USB_SERIAL_OPTION=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
+
+Package: kmod-veth
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-veth_6.6.83-1_aarch64_generic.ipk
+Size: 12958
+MD5Sum: 5fe81922bd3a9a3891082f8b12bd697d
+SHA256sum: 98b2d006f8ba11e9f02539562063e9ee2e4b5e948966056237748f76bfcfa299
+Description: Kernel module(s) veth for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-vxlan
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-udp-tunnel, kmod-udp-tunnel
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-vxlan_6.6.83-1_aarch64_generic.ipk
+Size: 51172
+MD5Sum: a30601b834889f4f753f7bd60c534da7
+SHA256sum: 76f8c5aa933ca137966c3df4c5e654366b5be9b6f63930070c363fda41e36d86
+Description: Kernel module(s) vxlan for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-wireguard
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libchacha20poly1305, kmod-chacha-neon, kmod-libchacha, kmod-poly1305-neon, kmod-ip6-udp-tunnel, kmod-udp-tunnel, kmod-libcurve25519-generic
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-wireguard_6.6.83-1_aarch64_generic.ipk
+Size: 35957
+MD5Sum: 15f472c727a3603c0581dc3f543be4ff
+SHA256sum: d484b3f88ffb9a2b592c997476c455c832844b7ab10cc119b2d27fbd3dc7cff6
+Description: Kernel module(s) wireguard for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-x-tables
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-x-tables_6.6.83-1_aarch64_generic.ipk
+Size: 13113
+MD5Sum: e1954d207a42592f1cc4a7c761ce381b
+SHA256sum: bbb6c751e7592ed3aabb57276ceaa129afc00a3c9b2f88d8d3ac28f89a580082
+Description: Kernel module(s) x_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfrm-algo
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfrm-algo_6.6.83-1_aarch64_generic.ipk
+Size: 3994
+MD5Sum: 4ea5c5e5bffd8dde66a551e0c499d8c5
+SHA256sum: c2f850a3013f564d369dac8563d6cb459487bd0b3090c8b6c5d2f8aa6a6fa646
+Description: Kernel module(s) xfrm_algo for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfrm-interface
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-tunnel4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfrm-interface_6.6.83-1_aarch64_generic.ipk
+Size: 8734
+MD5Sum: bf89e4b72a0bfe934da5dc715e962ca7
+SHA256sum: c340e68720ed2ffb676de2999d4bfc0f3183d9d50014b327f92d9a04db0e9c3f
+Description: Kernel module(s) xfrm_interface for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfrm-ipcomp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xfrm-algo
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfrm-ipcomp_6.6.83-1_aarch64_generic.ipk
+Size: 4674
+MD5Sum: b87dc30d9e366d7e3f9d890463933f76
+SHA256sum: 8f386a4bfb780908f37e314eb91d5c9d52ecb96989174d01b793aadac75aab87
+Description: Kernel module(s) xfrm_ipcomp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfrm-user
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xfrm-algo
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfrm-user_6.6.83-1_aarch64_generic.ipk
+Size: 18478
+MD5Sum: 93e5f862a47ddfa56ae8c9313e1404b9
+SHA256sum: 0b611719784a3973dfa845401ab33ffd4788ecf63bc70b9a5e081d810541e2ba
+Description: Kernel module(s) xfrm_user for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfrm4-tunnel
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-tunnel4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfrm4-tunnel_6.6.83-1_aarch64_generic.ipk
+Size: 2430
+MD5Sum: 6a9c31c970c42eedb25f88a27e1fabeb
+SHA256sum: 83e6fbb172abf86d14f79b45b76fa8847a9591d88ad95df06cc6c0b0cce50a1f
+Description: Kernel module(s) xfrm4_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xfs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xfs_6.6.83-1_aarch64_generic.ipk
+Size: 375223
+MD5Sum: 4eef5bfa1544bb422034601d9aebcd16
+SHA256sum: 157a271837b36b70bbf50685b02891194b570682d42aeea17dc1ff6cedff2fe1
+Description: Kernel module(s) xfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xor
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xor-neon
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xor_6.6.83-1_aarch64_generic.ipk
+Size: 3437
+MD5Sum: 2ddd98f83725dbeaf8994096968f59a2
+SHA256sum: 6c48b164537c89b540aeb47fc5af1504f67ba45c8dcc0534356e2466ee6d2a80
+Description: Kernel module(s) xor for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xor-neon
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xor-neon_6.6.83-1_aarch64_generic.ipk
+Size: 2431
+MD5Sum: ded4ffbaebd73864c3f6eed868b98acb
+SHA256sum: 7bd39d309b9b5998ea316a222bba83fca612f17df6396257776dca24d98be2ca
+Description: Kernel module(s) xor-neon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-addrtype
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-addrtype_6.6.83-1_aarch64_generic.ipk
+Size: 3148
+MD5Sum: 14c919f362c19619d911bf81cccbedc3
+SHA256sum: d01935c375e0e3127c2dc168f372132a68de45379448c04f3ace329d9ff8de7e
+Description: Kernel module(s) xt_addrtype for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-cgroup
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-cgroup_6.6.83-1_aarch64_generic.ipk
+Size: 2883
+MD5Sum: ee340ebd99ef44f04e3b07fcb3cf34fe
+SHA256sum: f903124e5ea7d71e9947664974e2b4bf7f898e523d7cd8c90f567159bd0758ea
+Description: Kernel module(s) xt_cgroup for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-classify
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-classify_6.6.83-1_aarch64_generic.ipk
+Size: 1779
+MD5Sum: ea2a6875d99596407247d0b5b8324967
+SHA256sum: e1e6dc2d421b9908074a0fbf0e4909bea904ed5f2d46c0c6ecc3f7be249470ac
+Description: Kernel module(s) xt_CLASSIFY for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-comment
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-comment_6.6.83-1_aarch64_generic.ipk
+Size: 1691
+MD5Sum: c5fe7332494473332986c3cc3351732c
+SHA256sum: 4cab468c6f8b12b11127436d975ed22c4ad594b2a6b54371bbd2e91b3a441422
+Description: Kernel module(s) xt_comment for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-connbytes
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-connbytes_6.6.83-1_aarch64_generic.ipk
+Size: 2507
+MD5Sum: 6956a5a31cf283e917724a5b2a2b7a7b
+SHA256sum: e168dac05aa0544e1e4d1774f6e962b34e701c17d246de10b514c5fd39a247f3
+Description: Kernel module(s) xt_connbytes for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-connlimit
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conncount, kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-connlimit_6.6.83-1_aarch64_generic.ipk
+Size: 2339
+MD5Sum: 983fc72b1f6d95523ff278abf2109639
+SHA256sum: 4872301f298891396520622a3375fb1f8ecea0856e84896134ead8c3335c3b29
+Description: Kernel module(s) xt_connlimit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-connmark
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-connmark_6.6.83-1_aarch64_generic.ipk
+Size: 2709
+MD5Sum: 614e51d8a949a5f2ca806622a4af7fb8
+SHA256sum: 1e159f995beeb999bf001136033e73bdb417db212d3712dbcde141cf9e1b0091
+Description: Kernel module(s) xt_connmark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-conntrack
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-conntrack_6.6.83-1_aarch64_generic.ipk
+Size: 3068
+MD5Sum: a46f828ba91318fb071df18cd1dc7f5a
+SHA256sum: c53e539274791f45d98336a09bc2e36ce91a02eb53449bd189108a1cf9ccb728
+Description: Kernel module(s) xt_conntrack for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-dscp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-dscp_6.6.83-1_aarch64_generic.ipk
+Size: 2927
+MD5Sum: 59f7bf1db2ae313482febb52dc55c7d1
+SHA256sum: 14b058cee61debfbb5f60a07465c1b44039c9f5c51193cb90f5637cb76a0f873
+Description: Kernel module(s) xt_DSCP, xt_dscp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-ecn
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-ecn_6.6.83-1_aarch64_generic.ipk
+Size: 2384
+MD5Sum: e4a77a12be6d4940f5623f06f94784f1
+SHA256sum: 7d359c8c3e4e9622626cdf83086dc7dfd82fdf04ffed5f236beb7d9ad2cc4b05
+Description: Kernel module(s) xt_ecn for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-helper
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-helper_6.6.83-1_aarch64_generic.ipk
+Size: 2271
+MD5Sum: 59cbfd4a15f65f6902ad573598a6ba34
+SHA256sum: 2259613a151b8f9b7f0cf803a4d33b6c0a35a904a23a1997b312432d3e06139d
+Description: Kernel module(s) xt_helper for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-hl
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-hl_6.6.83-1_aarch64_generic.ipk
+Size: 2780
+MD5Sum: fd71f06396748ce16f2c96b3f17ba45d
+SHA256sum: fc5c06465834fa29d44875383c1ca5cbdeefc74b44b00651d7ab1ae60719b83a
+Description: Kernel module(s) xt_HL, xt_hl for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-ipvs
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-ipvs_6.6.83-1_aarch64_generic.ipk
+Size: 2883
+MD5Sum: 0f5f617009f41e67fe88d1651867e154
+SHA256sum: 12359b1d9f2c8dff9d8e309069773dddbb479ce8fc3994bc1de4710e64dca93e
+Description: Kernel module(s) xt_ipvs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-length
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-length_6.6.83-1_aarch64_generic.ipk
+Size: 1898
+MD5Sum: 4afc943d7c566745b81caf64ca4d9efe
+SHA256sum: ef6a538607b4c6fcb1498177d13a0554a072d56fa0dccb515d9e49ac0e608acc
+Description: Kernel module(s) xt_length for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-limit
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-limit_6.6.83-1_aarch64_generic.ipk
+Size: 2448
+MD5Sum: b68b4aa2c1f83a17c9c0a3a607e8e3bb
+SHA256sum: a8dc229398716358ebcea85d3ea4431433a6af38d99922431d3dbbc51f9f5f9b
+Description: Kernel module(s) xt_limit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-log
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-log_6.6.83-1_aarch64_generic.ipk
+Size: 2149
+MD5Sum: ee0160813bcc595c344772633c58e39f
+SHA256sum: cbd3a6442a19662d2722ee15549fc241e441f1245d3e6af3d36bf097d9f3cd6f
+Description: Kernel module(s) xt_LOG for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-mac
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-mac_6.6.83-1_aarch64_generic.ipk
+Size: 1825
+MD5Sum: eb3c2e54728e2fef351d34f2b384f5e5
+SHA256sum: ec22dccd175b11f93aeb083c5a43c6d330a19bcaed7a4ed6e17dbb007d8eb1c5
+Description: Kernel module(s) xt_mac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-mark
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-mark_6.6.83-1_aarch64_generic.ipk
+Size: 1941
+MD5Sum: 5d3b6a498217ee964924737cdf3cb6fa
+SHA256sum: 36ac1c3e3ec979c76d5795f2aa2ed3686bf956c2b0eb80f8f68748049c809244
+Description: Kernel module(s) xt_mark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-masquerade
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-masquerade_6.6.83-1_aarch64_generic.ipk
+Size: 2262
+MD5Sum: 8445d0cfe3ad0f0f6e819b92f18adcdc
+SHA256sum: 7a5218244bd1a74573562be46431c93bc43ca9d304bc3728006ade410db38fee
+Description: Kernel module(s) xt_MASQUERADE for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-multiport
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-multiport_6.6.83-1_aarch64_generic.ipk
+Size: 2281
+MD5Sum: 89b3d81bf72925dd11d6cac75cc4db09
+SHA256sum: 553c90fd3dec4e0021b2e972946d0184c47fea4d94a587717ab4363e734f20e6
+Description: Kernel module(s) xt_multiport for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-nat
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-nat_6.6.83-1_aarch64_generic.ipk
+Size: 2786
+MD5Sum: 6c103c2bd7c2cd4510e2f739b76eb7bd
+SHA256sum: 0d5df01eef3d68b152d4b8426de2e6cc769b56d620283640dbcd7bac7cd51693
+Description: Kernel module(s) xt_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-owner
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-owner_6.6.83-1_aarch64_generic.ipk
+Size: 2355
+MD5Sum: d737442fe1d2de78bdac67d4c1df3e42
+SHA256sum: 6f4cf3f96577742822e4437338f9c8090ade34eaf0514cabcbe82175be9bf3ea
+Description: Kernel module(s) xt_owner for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-physdev
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-physdev_6.6.83-1_aarch64_generic.ipk
+Size: 2488
+MD5Sum: 79b2072ca7e40793fa79dd77a74c882a
+SHA256sum: 04e7aaed9e3884b9474d01cfa1d041f6aff2d4662e2d7e71748a6fac796be0ed
+Description: Kernel module(s) xt_physdev for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-pkttype
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-pkttype_6.6.83-1_aarch64_generic.ipk
+Size: 1806
+MD5Sum: 42250a5d5b66e6b7e8c0dccfe651eda9
+SHA256sum: d02564679870c997c3bac628377405fce47f6a97dec80e4304d2618fba14e6d2
+Description: Kernel module(s) xt_pkttype for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-quota
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-quota_6.6.83-1_aarch64_generic.ipk
+Size: 1997
+MD5Sum: c2b4bd584bcb5caa7408222d9f35ed00
+SHA256sum: 674b5dbb24dece369e80b614c01abdaef5b1c32cddce0b6256b36de42d1f8a5c
+Description: Kernel module(s) xt_quota for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-recent
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-recent_6.6.83-1_aarch64_generic.ipk
+Size: 7905
+MD5Sum: 174c4875cc042a1111412994f3d5eb1d
+SHA256sum: 8938303e55a1839e9b7b630c17074f5b9764823a1c782d94ee91eed76c256a66
+Description: Kernel module(s) xt_recent for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-redirect
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-redirect_6.6.83-1_aarch64_generic.ipk
+Size: 2182
+MD5Sum: af29b49e662b6092af831432a685217d
+SHA256sum: e678738505ffebd53b8b39cfafa7dc08d409aafaf1572bb71f6beaf2340be514
+Description: Kernel module(s) xt_REDIRECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-state
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-state_6.6.83-1_aarch64_generic.ipk
+Size: 2139
+MD5Sum: 0ec0f2bd2bfbf430dfa3487e60d540d6
+SHA256sum: b1286fb24b9077198f524e0a0002e411d5e6cea447d13db3c0be5db17c17f244
+Description: Kernel module(s) xt_state for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-statistic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-statistic_6.6.83-1_aarch64_generic.ipk
+Size: 2077
+MD5Sum: 7b4cc89583854f6bc0913fa3035933c3
+SHA256sum: b5a93f875f9e4a65c77fb32298e0162a2da7199944573403d32d981e272294c1
+Description: Kernel module(s) xt_statistic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-string
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-string_6.6.83-1_aarch64_generic.ipk
+Size: 1970
+MD5Sum: c00b1c572a90b398185f51a41b8423dc
+SHA256sum: 9d89090bb1032c1273bba7d8bc114b50017c0927f877dccc8130b25103ffebcb
+Description: Kernel module(s) xt_string for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-tcpmss
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-tcpmss_6.6.83-1_aarch64_generic.ipk
+Size: 4648
+MD5Sum: a8f7a3125e05c05f1d4c6fd666c6a0b0
+SHA256sum: 98c72f9eeae757fcf767dc8ba58d65c65bc6f3fd2dad720b29fad5e8f7b703a3
+Description: Kernel module(s) xt_TCPMSS, xt_tcpmss for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-tcpudp
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-tcpudp_6.6.83-1_aarch64_generic.ipk
+Size: 2700
+MD5Sum: 356cb313f9b349746bcc3e7235cd025a
+SHA256sum: 4e75d7dd2d63fcd595f0349a434bc4efe31eb937450632c21fb60c786ee175c0
+Description: Kernel module(s) xt_tcpudp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-time
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-time_6.6.83-1_aarch64_generic.ipk
+Size: 2971
+MD5Sum: ee6fdc1b7b2fc4793ce0b00dfe705e2e
+SHA256sum: 6352c473e75b7a0b70f11126960bfd1da60aae3606b9ecaccd44eca4b6af9074
+Description: Kernel module(s) xt_time for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xt-tproxy
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tproxy-ipv6, kmod-nf-tproxy-ipv4, kmod-x-tables, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xt-tproxy_6.6.83-1_aarch64_generic.ipk
+Size: 3421
+MD5Sum: 5fd92bd9ad0d4e3134e673a3b41a7499
+SHA256sum: ce0fea65d88d625a0811019a86f350cc10a7e403498bc02c259bbe38a3bdbffc
+Description: Kernel module(s) xt_TPROXY for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-xxhash-generic
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-xxhash-generic_6.6.83-1_aarch64_generic.ipk
+Size: 1929
+MD5Sum: df3cb856e16ca8f2e34b6cd1055017a5
+SHA256sum: fb4bf23c171ed8eac3f0ee7da54e8ef06020ce562fd9d8e50f6461505e4af8ae
+Description: Kernel module(s) xxhash_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-zlib-deflate
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-zlib-deflate_6.6.83-1_aarch64_generic.ipk
+Size: 11975
+MD5Sum: 938b7b692d4f6842cb8dfd1165827f82
+SHA256sum: 6f880e43629321757217a8b42a71f27b726ddcf147e95fbb31c6bac138c72648
+Description: Kernel module(s) zlib_deflate for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+
+Package: kmod-zram
+Version: 6.6.83-1
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
+Section: kernel
+Architecture: aarch64_generic
+Maintainer: Ongkur self-hosted feed
+Filename: kmod-zram_6.6.83-1_aarch64_generic.ipk
+Size: 615
+MD5Sum: 1fa778e0797150a2546c0e19aef43a2b
+SHA256sum: f704f760b2e1e232c6a3fabf76883047505d57aee7b6d327e35df2507b22bfca
+Description: Built-in stub for kmod-zram: zram (CONFIG_ZRAM=y) is compiled into the stock Linux 6.6.83 kernel, so there is no module to ship; this empty package only satisfies opkg dependency resolution
