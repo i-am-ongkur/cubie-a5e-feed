@@ -1,14 +1,14 @@
 Package: kmod-act-connmark
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-act-connmark_6.6.83-1_aarch64_generic.ipk
-Size: 4325
-MD5Sum: 794f2535bd7313fe418a68d6373f672b
-SHA256sum: 8fc0e4635f486fc12a15112c4d26ea14f054a5cf893c4be28f1fe0e4fc6bac52
-Description: Kernel module(s) act_connmark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 5f3198f6e7a83f357df3d775b425580b
+SHA256sum: 30a269d0e124a0ce5ecd35b2a4619816f403404bdfa41e067e64b4f165630b4f
+Description: Image-bundled stub for kmod-act-connmark: the stock image already ships this module inside kmod-sched-connmark, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-act-gact
 Version: 6.6.83-1
@@ -17,10 +17,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-act-gact_6.6.83-1_aarch64_generic.ipk
-Size: 4444
-MD5Sum: 55d1165e797e57b4ecee9999e897de8e
-SHA256sum: 42248b982c8af83e4acf9e265d8bc1402e4d513a12f79745fa756291454fb0e8
-Description: Kernel module(s) act_gact for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: f1ca3a1b49bab63a8c7f0ab2b8f1c8e5
+SHA256sum: d89feae0b407510e1521ba48a53e1e89f3834531339e42e4c061ebfc8912925f
+Description: Image-bundled stub for kmod-act-gact: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-act-mirred
 Version: 6.6.83-1
@@ -29,10 +29,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-act-mirred_6.6.83-1_aarch64_generic.ipk
-Size: 6561
-MD5Sum: 5828e074f51c14bb4e547b2d2c642837
-SHA256sum: 0f9bad5c1a83ff8d4cc6c0491234b442e4a0cbe9582e6e447c0e578f539f58e2
-Description: Kernel module(s) act_mirred for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 4f68165e0502b6079748f654a58835ef
+SHA256sum: a911803d1237a5eb9523b324b8b89673de529767b5696f5ba373f284ffd49fdd
+Description: Image-bundled stub for kmod-act-mirred: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-act-skbedit
 Version: 6.6.83-1
@@ -41,10 +41,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-act-skbedit_6.6.83-1_aarch64_generic.ipk
-Size: 5651
-MD5Sum: 9c872bee88fd8145af2644ee22fdc0b1
-SHA256sum: 37b6b040ef687b7498ff7701a304764a2ddf04999eacc5f7050165d05f6878cb
-Description: Kernel module(s) act_skbedit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: adf797b0aaa2963dc2a282e6d408bba6
+SHA256sum: 3143054a5f2ed6f901d40065109ec7643dd56ca8b24d09b63daf25cd73cc7e70
+Description: Image-bundled stub for kmod-act-skbedit: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-af-alg
 Version: 6.6.83-1
@@ -53,10 +53,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-af-alg_6.6.83-1_aarch64_generic.ipk
-Size: 9460
-MD5Sum: e4008dbf7d1f3049fa47e28f6bfa87a8
-SHA256sum: 2f5e6a9a3a7c47568baeec01ebcdfee86b12b11363c937b4d60977b22afa05c1
-Description: Kernel module(s) af_alg for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 028f4e3b0c8baf9939655241b5acd32c
+SHA256sum: ef0ca8d6f0a191dff2f27d0226fbe0bbed762bb93d89974ca534c64db35bbb11
+Description: Image-bundled stub for kmod-af-alg: the stock image already ships this module inside kmod-crypto-user, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-af-key
 Version: 6.6.83-1
@@ -84,63 +84,63 @@ Description: Kernel module(s) af9013 for Linux 6.6.83 (Cubie A5E, rebuilt from t
 
 Package: kmod-algif-aead
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-algif-aead_6.6.83-1_aarch64_generic.ipk
-Size: 4605
-MD5Sum: 9433a64d30890005f8d4b90a10366c56
-SHA256sum: 9d23388457fd322cee207df6f3249d5eb394dda71082e83202bdea08a6b1db59
-Description: Kernel module(s) algif_aead for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 7074db67ae47c2531b990a4e67ededa8
+SHA256sum: dfb06324da31f085a89287160ef68c0200cb709db23695768b6e0cc2a2c566f5
+Description: Image-bundled stub for kmod-algif-aead: the stock image already ships this module inside kmod-crypto-user, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-algif-hash
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-algif-hash_6.6.83-1_aarch64_generic.ipk
-Size: 4407
-MD5Sum: 3095d37d13c6cdf819668031174338a6
-SHA256sum: cb2db91e2fbb190332499d92d0ce56856f818dddfe15b4825cd4ef92c64a3206
-Description: Kernel module(s) algif_hash for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 2d49ab2adffcd7baf81871be5c5012f7
+SHA256sum: 79b43cd3c2c28b76733464da4fdc5ad1c10e2e5355342ef2a0d2a262d4dc5858
+Description: Image-bundled stub for kmod-algif-hash: the stock image already ships this module inside kmod-crypto-user, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-algif-rng
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-algif-rng_6.6.83-1_aarch64_generic.ipk
-Size: 2774
-MD5Sum: 3c737eb4830fe831a2f6de73eff0ae80
-SHA256sum: b1b781ba77251484a22f578979ee0b1ac4079828dffe66097347bed850e743f7
-Description: Kernel module(s) algif_rng for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: c2ba06e4dcfa4da3d32f01ba936044c5
+SHA256sum: e1eb0df08b4c4c4339dfcde46fb19d24db7f85960f16040a1dedfc5f9a2db610
+Description: Image-bundled stub for kmod-algif-rng: the stock image already ships this module inside kmod-crypto-user, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-algif-skcipher
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-af-alg
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-algif-skcipher_6.6.83-1_aarch64_generic.ipk
-Size: 3757
-MD5Sum: 2034096e3c36d86024b910e5aa5539f3
-SHA256sum: 2fd9b5f91537f3727a0b31ab712afe6d589c5bb4df1e4ebce9d98c5b6ec4455c
-Description: Kernel module(s) algif_skcipher for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 613
+MD5Sum: 296f7e00ddfb7d4a456af6f58a711383
+SHA256sum: 631b1e1acf9290ad59eb0a7019e22c599a7b91fd099f0b350e943302b103a87c
+Description: Image-bundled stub for kmod-algif-skcipher: the stock image already ships this module inside kmod-crypto-user, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-arc4
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libarc4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-arc4_6.6.83-1_aarch64_generic.ipk
-Size: 2062
-MD5Sum: 2bef5501616b8dff9ae9685a6e437d63
-SHA256sum: f30a49206ce012243230a6ed0d1669908ca5c19c76aa849dec3ee9f76ff8aab0
-Description: Kernel module(s) arc4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 223e97555f5967f7246cedce31e3edea
+SHA256sum: 11a7778f643ac9193865bbe37e3fbd7b13a49cd1668d57c86347e91b649bd34d
+Description: Image-bundled stub for kmod-arc4: the stock image already ships this module inside kmod-crypto-arc4, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-auth-rpcgss
 Version: 6.6.83-1
@@ -161,22 +161,22 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-authenc_6.6.83-1_aarch64_generic.ipk
-Size: 3938
-MD5Sum: d680486a887090792658ed65b9664f6e
-SHA256sum: 43fc8704ae3ab5e8b49492866694df4b07e77d6d70efe55a6ed892f491455fa5
-Description: Kernel module(s) authenc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 5a128fcc9054164824b1f36d4f6df510
+SHA256sum: e45069092813f8ad5fbbd673670a0caecd71cc38f66d8394645c5b21a2104af5
+Description: Image-bundled stub for kmod-authenc: the stock image already ships this module inside kmod-crypto-authenc, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-authencesn
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-authenc
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-authencesn_6.6.83-1_aarch64_generic.ipk
-Size: 4243
-MD5Sum: 89830a56140853c018c8c1dc122c2f89
-SHA256sum: df012f89fde55ebef60c1a1b3aedd9e3df21946646c945bd65b74444f3471e11
-Description: Kernel module(s) authencesn for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 83164e9a106993f2348ac60937cbcf24
+SHA256sum: 1f4aef36cb9931f6ffcaf8977bd6dfb373af50cdfe33fd7cb12a2a53e7118fa1
+Description: Image-bundled stub for kmod-authencesn: the stock image already ships this module inside kmod-crypto-authenc, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-autofs4
 Version: 6.6.83-1
@@ -185,10 +185,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-autofs4_6.6.83-1_aarch64_generic.ipk
-Size: 15713
-MD5Sum: 4a9efca7b61318f5014e086c482ecd1d
-SHA256sum: 5af10a97a797b675397fa3c7734ebbb0057c99d6ca3d84cd69e2d0a1d2ea469e
-Description: Kernel module(s) autofs4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 7d2bddf5d1f648680c6b4fc32848c911
+SHA256sum: 73ff82b3c15b45db68267ef71faadb2c8fa5ab129c947f35fd75cf5a3e769ee7
+Description: Image-bundled stub for kmod-autofs4: the stock image already ships this module inside kmod-fs-autofs4, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-blake2b-generic
 Version: 6.6.83-1
@@ -197,10 +197,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-blake2b-generic_6.6.83-1_aarch64_generic.ipk
-Size: 5162
-MD5Sum: 712d41c19c8e14bad632a4241e08c5f7
-SHA256sum: 58b03039373d1f158f4da9984b2f25f775656e43a1fbfd117e40076bc83cd173
-Description: Kernel module(s) blake2b_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: 26b6bf00ff509e453525a2780c1294ff
+SHA256sum: 00e5c55fc9251c5a326d9ed8c93a740f4209b14fb7511b96938573cad481a70d
+Description: Image-bundled stub for kmod-blake2b-generic: the stock image already ships this module inside kmod-crypto-blake2b, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-bluetooth
 Version: 6.6.83-1
@@ -228,15 +228,15 @@ Description: Kernel module(s) bonding for Linux 6.6.83 (Cubie A5E, rebuilt from 
 
 Package: kmod-btrfs
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xor, kmod-xor-neon, kmod-zlib-deflate, kmod-raid6-pq
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-btrfs_6.6.83-1_aarch64_generic.ipk
-Size: 560888
-MD5Sum: 378e09d1192afd75266befcd5c6cc481
-SHA256sum: f1b71387b2f002d0b2b376617dfaa2dc91786d1c02d4346bc8fffe7015272770
-Description: Kernel module(s) btrfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 599
+MD5Sum: 906ab412c2f17d4ae0b878441d994ad7
+SHA256sum: 14ab3befd1a9f1ede6b36a8144e154d8ba4059d3bf86f5e74cf8fe579e944237
+Description: Image-bundled stub for kmod-btrfs: the stock image already ships this module inside kmod-fs-btrfs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-chacha-neon
 Version: 6.6.83-1
@@ -257,10 +257,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cifs-arc4_6.6.83-1_aarch64_generic.ipk
-Size: 1713
-MD5Sum: 0894a7d718380d9b4d26012522b3742d
-SHA256sum: b74f87a117d07b0743adcc476447a80c75910d684eb308e819ab9e283f1687b6
-Description: Kernel module(s) cifs_arc4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 615
+MD5Sum: 45fa215d400557c89ac295000d313781
+SHA256sum: 14d5b84d56aa91af778d0527aa63e69e2b99b9b80c95f356c0498ea93ea2a4ce
+Description: Image-bundled stub for kmod-cifs-arc4: the stock image already ships this module inside kmod-fs-smbfs-common, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cifs-md4
 Version: 6.6.83-1
@@ -269,10 +269,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cifs-md4_6.6.83-1_aarch64_generic.ipk
-Size: 3197
-MD5Sum: 6dab36df7430835b89878c27fd94f078
-SHA256sum: f5b1ef43798c0fdfb2c84d0e6b0ae1f36359f6d1eb7fade295cfd6249b9d1d5c
-Description: Kernel module(s) cifs_md4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 614
+MD5Sum: 47019bae1e42aa48ae3187db51099fce
+SHA256sum: 3f100fef12b5601f3ab5f02be7b98f607502d9862f80977753a7afbda8f92619
+Description: Image-bundled stub for kmod-cifs-md4: the stock image already ships this module inside kmod-fs-smbfs-common, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-basic
 Version: 6.6.83-1
@@ -281,10 +281,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-basic_6.6.83-1_aarch64_generic.ipk
-Size: 4890
-MD5Sum: 920e4676755c1740ae0d03e98d815feb
-SHA256sum: 6c516fec75531c890d6c6a63dc9f49190a2c45bc94b7323fd4eda0c6d4e86289
-Description: Kernel module(s) cls_basic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 0a5250f1b38f69d55c543afbd41a8985
+SHA256sum: cac87dc3f538f3fd489667637c5e84b83069bfb318dd15d3f58d72d1aa63e4f0
+Description: Image-bundled stub for kmod-cls-basic: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-flow
 Version: 6.6.83-1
@@ -293,10 +293,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-flow_6.6.83-1_aarch64_generic.ipk
-Size: 6675
-MD5Sum: 3c9065bf9231566c8439cf0e546509a4
-SHA256sum: 11afc6674b6f7e92123841e593019d90de0a721e7e06007d4e5c34c563240855
-Description: Kernel module(s) cls_flow for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: dcd6ca0d3e10ffc5b05786da5618b8b5
+SHA256sum: 89dfa91424f49b40b4b1c9f61cc4f2919ad52aa7bb9b871bc970eb2ac99f5d5c
+Description: Image-bundled stub for kmod-cls-flow: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-fw
 Version: 6.6.83-1
@@ -305,10 +305,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-fw_6.6.83-1_aarch64_generic.ipk
-Size: 4987
-MD5Sum: 72a98fb168c885af32f9fd841860b0e6
-SHA256sum: 02b8e4737b7ab8f00728081026d613870ae0361a6bb8bb318cf6e3de1b82cdf3
-Description: Kernel module(s) cls_fw for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 8d470220671cb8f7e93e3e5d8783abf2
+SHA256sum: 44be218379bbbab65e8516f5efffe8d317c12cb976abd1f666a03bf29100cfcf
+Description: Image-bundled stub for kmod-cls-fw: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-matchall
 Version: 6.6.83-1
@@ -317,10 +317,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-matchall_6.6.83-1_aarch64_generic.ipk
-Size: 5120
-MD5Sum: 055703afb8cb80ac7329884a0c29a0b4
-SHA256sum: 86a37df1e96cc2ba95c2a3739cc3175b0a878e3e3c77092b28bea7bc45b6ccfc
-Description: Kernel module(s) cls_matchall for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 549167cf9484b86183cfcd3752a59006
+SHA256sum: 846a49e9c0b965e7a5f89fc95234353428e4a894f2a017c2487f642df440a0c1
+Description: Image-bundled stub for kmod-cls-matchall: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-route
 Version: 6.6.83-1
@@ -329,10 +329,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-route_6.6.83-1_aarch64_generic.ipk
-Size: 5730
-MD5Sum: 2c1f0503dea861db21fd56e5648cf1e1
-SHA256sum: d048a3de7e14215d4796212be04ecbae600381173ffc36c6fb2fa9e580fdd9cd
-Description: Kernel module(s) cls_route for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: da2d7afde8ade87816dc51c0344564d9
+SHA256sum: 803e8b17c89b6b993fcdaab3a9a04ce9f354c152062f8dfdd4d608d7e20e666a
+Description: Image-bundled stub for kmod-cls-route: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-cls-u32
 Version: 6.6.83-1
@@ -341,10 +341,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-cls-u32_6.6.83-1_aarch64_generic.ipk
-Size: 10232
-MD5Sum: 3f752b454667395a2cd36e2b4474f1e1
-SHA256sum: 56f334967b6bcfc82d46ef749b3638d1a96d7404fe83ea6bf5610bce75d143a0
-Description: Kernel module(s) cls_u32 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 8dac8bb29f44e26fc213d8f8c2b2ec8d
+SHA256sum: 140dd51b3e0b6f76a224ff1b9e92c123aec217be50dfbcb3de087f9a2e23250f
+Description: Image-bundled stub for kmod-cls-u32: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-crc-ccitt
 Version: 6.6.83-1
@@ -353,10 +353,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-crc-ccitt_6.6.83-1_aarch64_generic.ipk
-Size: 2841
-MD5Sum: e394cbb1c1337e985e7a8609045d83a9
-SHA256sum: 1c37d02012de6b50dd918ce206fc62605384b839d6ce6c566ebc9549679d50c7
-Description: Kernel module(s) crc-ccitt for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: e319df206858bd39c9b07874e14c56ed
+SHA256sum: 16edcf7192fceb6f394b2a114ba7aeded820124f9af8d8106680544f00060f46
+Description: Image-bundled stub for kmod-crc-ccitt: the stock image already ships this module inside kmod-lib-crc-ccitt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-crypto-cbc
 Version: 6.6.83-1
@@ -420,15 +420,15 @@ Description: Kernel module(s) deflate for Linux 6.6.83 (Cubie A5E, rebuilt from 
 
 Package: kmod-des-generic
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-libdes
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-des-generic_6.6.83-1_aarch64_generic.ipk
-Size: 2028
-MD5Sum: 48426a1b863f11c158690b42c98868fc
-SHA256sum: ef661247aacc575ba21bf5f1db4096b76449b33fd0936d19c7f31d77d64c52fb
-Description: Kernel module(s) des_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 0240e13fd4e2d9358d437f18cfc593b2
+SHA256sum: 7776d420ee7d4e27624f0b8e12bc39a2788102a25f61908e106943373ccdecca
+Description: Image-bundled stub for kmod-des-generic: the stock image already ships this module inside kmod-crypto-des, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-dns-resolver
 Version: 6.6.83-1
@@ -485,10 +485,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-em-u32_6.6.83-1_aarch64_generic.ipk
-Size: 1727
-MD5Sum: 3a867ba10a7fbe905804f69108012e7f
-SHA256sum: f36a176fbdecc7761740cb8fe6b2da42f361cf0e70f9063c3eb4445f53bb07ea
-Description: Kernel module(s) em_u32 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: de3bff1f7e24bd6cfa939e618c27554a
+SHA256sum: b7d54a0cf83353d95faa9916322b3cc5eb31ae21e11b45bdff0ba432f7e382fb
+Description: Image-bundled stub for kmod-em-u32: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-fs-cifs
 Version: 6.6.83-1
@@ -533,10 +533,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-geniv_6.6.83-1_aarch64_generic.ipk
-Size: 2493
-MD5Sum: a226e750392073a0f7ee3cb7726d2246
-SHA256sum: 6442ab87c23c54516ffaa182aceb20cc7877563c98657422f2474cab2d0113d6
-Description: Kernel module(s) geniv for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 9e1078f8717699355aa046a256df258a
+SHA256sum: 8fcfa9d8896de48813bc0c126901bd1af5c7487da4be0275ca8bde05e7b780d4
+Description: Image-bundled stub for kmod-geniv: the stock image already ships this module inside kmod-crypto-geniv, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-gpio-pca953x
 Version: 6.6.83-1
@@ -569,10 +569,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-hwmon_6.6.83-1_aarch64_generic.ipk
-Size: 8301
-MD5Sum: a013c0e6775bf20c530b1113bb7bdf5b
-SHA256sum: 9c3f388fc774e06dc67c9d6074be96e7cce93e91b69d7c4d5e0364f83b7553ab
-Description: Kernel module(s) hwmon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 602
+MD5Sum: 831efeb60b7b47f2cf4d205640f64b72
+SHA256sum: 68c76c6a7abb22d364ffc5f06ae8beda6c15cc996175feaef3f586eae63def7e
+Description: Image-bundled stub for kmod-hwmon: the stock image already ships this module inside kmod-hwmon-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-i2c-mux
 Version: 6.6.83-1
@@ -828,15 +828,15 @@ Description: Kernel module(s) ip_set_list_set for Linux 6.6.83 (Cubie A5E, rebui
 
 Package: kmod-ip-tables
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-tables_6.6.83-1_aarch64_generic.ipk
-Size: 9302
-MD5Sum: 011ce0b9c0310ffa4b12dc68e4f300b4
-SHA256sum: 4f7723b2d83d8ef97883b1b6d92f4c538bcf6c4c343cc4338a5196b836d29619
-Description: Kernel module(s) ip_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: fa49109e969881e59ab72c2f52df0f6c
+SHA256sum: 7bc89d6ff0063c63c14beacda6804549733ebf7a178b0f172d8c4344dd98ac60
+Description: Image-bundled stub for kmod-ip-tables: the stock image already ships this module inside kmod-nf-ipt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-tunnel
 Version: 6.6.83-1
@@ -852,171 +852,171 @@ Description: Kernel module(s) ip_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt fro
 
 Package: kmod-ip-vs
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs_6.6.83-1_aarch64_generic.ipk
-Size: 76088
-MD5Sum: 5bbbbb5d1d1c0d272036f51316054f85
-SHA256sum: 4d489dc9d7542eb95e44de360ca02bc4d9026b983c108d320d7b355ddb16b862
-Description: Kernel module(s) ip_vs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 9f516330e46224a23f4b42bf6984ed66
+SHA256sum: 3e0f3b03d27998510354bc4f99f2336b1e479e78d024112b9a3de5772928964e
+Description: Image-bundled stub for kmod-ip-vs: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-dh
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-dh_6.6.83-1_aarch64_generic.ipk
-Size: 2371
-MD5Sum: a1626d6a166c9dc0408b70a91e8b8a93
-SHA256sum: f7544ac1e5e2ee38a09fd2eef2363e95f8f4a7fa6136eac9a2299761b6bcafc7
-Description: Kernel module(s) ip_vs_dh for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 11958f5cf3ae6fbdfbe4f751b48f504e
+SHA256sum: d1a52af3049072e021c1b2126084f51500ce2f3591a66e321771c21c5add218f
+Description: Image-bundled stub for kmod-ip-vs-dh: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-fo
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-fo_6.6.83-1_aarch64_generic.ipk
-Size: 1833
-MD5Sum: be5a79fecdd2cf71603e38a1f7fd33cd
-SHA256sum: 03b6e0db8bf85fe3bf6ad47551d3caabd037084ac4ff8935e6f6d5c7e4d87d06
-Description: Kernel module(s) ip_vs_fo for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 468a2767a73e592fbc13335f4b96bc7c
+SHA256sum: 082adb0ac092e3721c5d1296b27f0501f58d1db15606e858e790bf76165965d4
+Description: Image-bundled stub for kmod-ip-vs-fo: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-lblc
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-lblc_6.6.83-1_aarch64_generic.ipk
-Size: 4293
-MD5Sum: db9d8c9970320771ac6bcc22b93273ca
-SHA256sum: 8d68e5ae65668e1b99e033745bbf51216ce4566b9f07053f2e4bd09d18c26a7c
-Description: Kernel module(s) ip_vs_lblc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 295740b28d09c42d81874a18c9a081e0
+SHA256sum: a268444e3fcf83b611bea1df930f76a4a4da7d059edf384e0ba4f465db71ce03
+Description: Image-bundled stub for kmod-ip-vs-lblc: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-lblcr
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-lblcr_6.6.83-1_aarch64_generic.ipk
-Size: 5249
-MD5Sum: db5e7c0b2ecffd6adda666698182a074
-SHA256sum: c099877f1d44bf63bbe2ef5415d6f6d237a044be3c7528613f790e6b84e5c006
-Description: Kernel module(s) ip_vs_lblcr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: d435d8928ef0fc962edbe4d5b7d99776
+SHA256sum: 598688abea491769754a7a0b7e17c3124b12caafdee8d9b96e1c33cf25479c3d
+Description: Image-bundled stub for kmod-ip-vs-lblcr: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-lc
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-lc_6.6.83-1_aarch64_generic.ipk
-Size: 1871
-MD5Sum: 5bcd08a6660d4a876cc17a0babe2d912
-SHA256sum: ce8b511b86a2881ad1645498b85de97105e19e69cebc886882f56f623cedf8d7
-Description: Kernel module(s) ip_vs_lc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: fd3a8aeced8ff8646b6f26e4ebb62cd1
+SHA256sum: ce5d31f265cb51c67094caed406c3f78250c166ab19c3a2fc4dceda383330375
+Description: Image-bundled stub for kmod-ip-vs-lc: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-nq
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-nq_6.6.83-1_aarch64_generic.ipk
-Size: 1896
-MD5Sum: e7095e60461eb4b95cb4538797888bac
-SHA256sum: 1fd50f0d89435cfa1df452103331496c4138820ad4b1d152f5e6099b4ceb8832
-Description: Kernel module(s) ip_vs_nq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 134c8b192af681bad54ad084dbe49418
+SHA256sum: 9ce0e681dcd388caafe40dbf3588e6092a0057f8f554853205001a80d5a23f47
+Description: Image-bundled stub for kmod-ip-vs-nq: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-ovf
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-ovf_6.6.83-1_aarch64_generic.ipk
-Size: 1866
-MD5Sum: c12aaac23a2dcdb36c4bc86f3a51af68
-SHA256sum: 36cef17ffce65fb2809f89075b1716a16b5f23961e412d1033043c8c6538a8ae
-Description: Kernel module(s) ip_vs_ovf for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 46fc32dca5e03808d59a5323a9eff8ed
+SHA256sum: 3243cfeb449c4869cfbe8201cf0d302c1e4046c4818f4812ff6f8673b7efcbd6
+Description: Image-bundled stub for kmod-ip-vs-ovf: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-rr
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-rr_6.6.83-1_aarch64_generic.ipk
-Size: 2043
-MD5Sum: ae1ff436eb265e15d9d06bbc9c6dce68
-SHA256sum: da149d66ad06475bc1f99331d9300157bee982997a6dc8f84d7f7ed75e9103b7
-Description: Kernel module(s) ip_vs_rr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: 0ce0b6d13c614803b8f854acd2808f34
+SHA256sum: 6a907b3f41813c79f37cc71549212068ce70e6fe34fa33a02a263ae5984ef241
+Description: Image-bundled stub for kmod-ip-vs-rr: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-sed
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-sed_6.6.83-1_aarch64_generic.ipk
-Size: 1890
-MD5Sum: ae6965ac86bd55e48989725a6387a7cb
-SHA256sum: 57854e1f4015a32be1e8dca4a4cd5e5dba3777e1277b22b14084c6eb7e19fe88
-Description: Kernel module(s) ip_vs_sed for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 2ff9409f13cee0a6f62e8f7574f49dc6
+SHA256sum: 9cde4c6ec1c43888491d0ba12b40834cd0ad6742f54de85230854bdf69db6728
+Description: Image-bundled stub for kmod-ip-vs-sed: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-sh
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-sh_6.6.83-1_aarch64_generic.ipk
-Size: 2677
-MD5Sum: 04411a1f59321dfcbabac64519c1ffff
-SHA256sum: 7b8275c017295443bdac6258d14088b88ad477505362b6cd06950982cbaf36ec
-Description: Kernel module(s) ip_vs_sh for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 667b1a3cd120bdb2350335e249d95b1e
+SHA256sum: 0f1b9189a24bb1584cf76629ba445614a98272de94a4bea719d82ba18f2dac9e
+Description: Image-bundled stub for kmod-ip-vs-sh: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-wlc
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-wlc_6.6.83-1_aarch64_generic.ipk
-Size: 1913
-MD5Sum: 01b17f22d02c053f82e3fccf190ffe11
-SHA256sum: 4f3275f8bee09a66682a760064d9c904e51fccff432216a6069bab1e1b34f160
-Description: Kernel module(s) ip_vs_wlc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 09f78d1f59f29f1ecaf2f7ae7b5b6cfe
+SHA256sum: ee9f039a4758f8fc9d9346ce096d9ac455020f6494d1983137c79af5ac696e08
+Description: Image-bundled stub for kmod-ip-vs-wlc: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip-vs-wrr
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip-vs-wrr_6.6.83-1_aarch64_generic.ipk
-Size: 2571
-MD5Sum: c31ce5f181eaa798e865c5eb74bf4462
-SHA256sum: b6543fd150eda96573c533a1823eb638437e83dc27e049cba7e7f2b71e2fa1da
-Description: Kernel module(s) ip_vs_wrr for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 5a69789b680b0ca800662880f787956c
+SHA256sum: 04a2e748709d3ee07dcb3b07a29d1b87f14b7fc2e71420d96877fa81fdacb0b7
+Description: Image-bundled stub for kmod-ip-vs-wrr: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6-tables
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6-tables_6.6.83-1_aarch64_generic.ipk
-Size: 9342
-MD5Sum: c303a5bca55fa0ea05165c547cd479f2
-SHA256sum: 87308c5b09a3ca4ba9f8adea885c0cadbb8d72aff8a97cdb2d8d3c31e31b36d9
-Description: Kernel module(s) ip6_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 89eda76c1824dbe191c385e1ab39e4eb
+SHA256sum: fe0b99ba080b729c8f36890171ba6a496aaf18eb708ce35ab1b7cdfa4d79e8f3
+Description: Image-bundled stub for kmod-ip6-tables: the stock image already ships this module inside kmod-nf-ipt6, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6-udp-tunnel
 Version: 6.6.83-1
@@ -1032,63 +1032,63 @@ Description: Kernel module(s) ip6_udp_tunnel for Linux 6.6.83 (Cubie A5E, rebuil
 
 Package: kmod-ip6t-npt
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6t-npt_6.6.83-1_aarch64_generic.ipk
-Size: 2894
-MD5Sum: 03a3b62bd4e5636c21735f27c9ce4546
-SHA256sum: cbe0cb6cef2eb9cfad83a736c0a1a60ad1120bfb3ddc7eacf08413df69b25c3e
-Description: Kernel module(s) ip6t_NPT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 00c6b8d22666593d5bfa8f3c4e45260f
+SHA256sum: 1cb0f2cd90f28fbef4e558165c030ea6edaf55598fba3591ab2fb259fb0bca84
+Description: Image-bundled stub for kmod-ip6t-npt: the stock image already ships this module inside kmod-ipt-nat6, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6t-reject
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv6, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6t-reject_6.6.83-1_aarch64_generic.ipk
-Size: 2289
-MD5Sum: b76d056f6c32d6892ee1ccc1bcc0d6ff
-SHA256sum: ecdf8dad46b66a2c38d67050724e1b8974ee3716849d9924b5a307207cde9294
-Description: Kernel module(s) ip6t_REJECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: aed4cc4c4565951ddf28f71a15203b38
+SHA256sum: 1337c074e141d48366a8eee401019cf4cfc09ddd0fa08f53f976b94f056aa906
+Description: Image-bundled stub for kmod-ip6t-reject: the stock image already ships this module inside kmod-ip6tables, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6table-filter
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6table-filter_6.6.83-1_aarch64_generic.ipk
-Size: 2374
-MD5Sum: afb0e6f3a3feced5240ae2d91f6f709c
-SHA256sum: abe4802ab3f4a5b077fd5464e9cda6f59b39237942283564fadba19350b71971
-Description: Kernel module(s) ip6table_filter for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 6468ad951ea3896ab096853b76b149d0
+SHA256sum: d0bcf7bd507f501a7c317d010b73540474055b613c948b6ce60fef521bdd1a26
+Description: Image-bundled stub for kmod-ip6table-filter: the stock image already ships this module inside kmod-ip6tables, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6table-mangle
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6table-mangle_6.6.83-1_aarch64_generic.ipk
-Size: 2494
-MD5Sum: 665a394e5b489778faeea1219de52f26
-SHA256sum: 3abd22b360efbe2c6ce56df0469cba2824beaa693f9d9a4f9d35c0feabad3b1a
-Description: Kernel module(s) ip6table_mangle for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: bb0382e57dac371dc618ba1fdec0a894
+SHA256sum: f8f83d0d1199892c6e9620de72a09e8ddf663c7de31bde9a0977a16f39299013
+Description: Image-bundled stub for kmod-ip6table-mangle: the stock image already ships this module inside kmod-ip6tables, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ip6table-nat
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip6-tables, kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ip6table-nat_6.6.83-1_aarch64_generic.ipk
-Size: 2623
-MD5Sum: b053ebc4f4c067cd72f29f388522a137
-SHA256sum: 75eb1f2d96ff6ffc4d6c9ce0b82b55eef58aa190e3020e7b1ce15deca171b3fc
-Description: Kernel module(s) ip6table_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 09282fa4a60268a4bf9255238ec77ca0
+SHA256sum: fff4c5acb0a18a28afdc0f80d20f469734fd9d2de00a5f60c6eb3978bf3a5496
+Description: Image-bundled stub for kmod-ip6table-nat: the stock image already ships this module inside kmod-ipt-nat6, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ipcomp
 Version: 6.6.83-1
@@ -1116,15 +1116,15 @@ Description: Kernel module(s) ipip for Linux 6.6.83 (Cubie A5E, rebuilt from the
 
 Package: kmod-ipt-ecn
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ipt-ecn_6.6.83-1_aarch64_generic.ipk
-Size: 2513
-MD5Sum: 4e282d79990c312190a9d82258e697a0
-SHA256sum: 818978baf32b51972cc51207875a899b9bb3f243d3535fa6754df4179be460d3
-Description: Kernel module(s) ipt_ECN for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 53cdcf28dcc69a9b92b342a06540d982
+SHA256sum: 70762e07cb49c163f9c320e6b59fd6d7cdc2eb3c52bd5886dad555c91318cf65
+Description: Image-bundled stub for kmod-ipt-ecn: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ipt-ipset
 Version: 6.6.83-1
@@ -1140,51 +1140,51 @@ Description: Kernel module(s) xt_set for Linux 6.6.83 (Cubie A5E, rebuilt from t
 
 Package: kmod-ipt-reject
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ipt-reject_6.6.83-1_aarch64_generic.ipk
-Size: 2258
-MD5Sum: 84f9247d8559049d9cb144d74f7fbba8
-SHA256sum: 52be7fcfe224efe50b6fca86bf6a7477460e8dcf122a3de43b518cb3b4874b94
-Description: Kernel module(s) ipt_REJECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 11376b13bbf77c09963f395eae7a4899
+SHA256sum: 9288f3bfd2e333d72910cc66d3e8a913a2f79cf234a9b7fa870862a2e7ddd983
+Description: Image-bundled stub for kmod-ipt-reject: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-iptable-filter
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-iptable-filter_6.6.83-1_aarch64_generic.ipk
-Size: 2364
-MD5Sum: 3e4e85842c51c08dfac76772317b4b88
-SHA256sum: 96f5becc26e0c33c59ae6f5fdf1e9b12345b74631ca290cb88a8ad67e186891f
-Description: Kernel module(s) iptable_filter for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: a031ccba69f1dea8f5fb62288e734b3d
+SHA256sum: 80f6505fe362f70468b6ab8db1a92266afd692f35298c6e2ccaacd98e27ef207
+Description: Image-bundled stub for kmod-iptable-filter: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-iptable-mangle
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-iptable-mangle_6.6.83-1_aarch64_generic.ipk
-Size: 2453
-MD5Sum: ec3f94818c35031ac7025d2221fc2410
-SHA256sum: 45e297dc38a32fb6ab9b05a35e6a4dc317d702c731da9a223537dc43baeff320
-Description: Kernel module(s) iptable_mangle for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 1c20373134a944ac7895d6f32b05737a
+SHA256sum: 3abc6dc70f5a86a5bed534f97b40c9892a01d71c4d4620a7f968aa0ef901b70d
+Description: Image-bundled stub for kmod-iptable-mangle: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-iptable-nat
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-tables, kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-iptable-nat_6.6.83-1_aarch64_generic.ipk
-Size: 2624
-MD5Sum: 498ea3ec3756c5ee56aa4342db11fe2f
-SHA256sum: 5c44953dd8d9dd302270819b97e94c3141590a074ec281d5531b71d91f769ab1
-Description: Kernel module(s) iptable_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 660617b81948f0bb8e6d3cdc615ddce5
+SHA256sum: 495eb694de55581df11dad255e1a914b65fa9999b7fa3edb5ea52278345d436b
+Description: Image-bundled stub for kmod-iptable-nat: the stock image already ships this module inside kmod-ipt-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-iptunnel6
 Version: 6.6.83-1
@@ -1200,15 +1200,15 @@ Description: Kernel module(s) ip6_tunnel for Linux 6.6.83 (Cubie A5E, rebuilt fr
 
 Package: kmod-ksmbd
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-cifs-arc4, kmod-nls-ucs2-utils
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ksmbd_6.6.83-1_aarch64_generic.ipk
-Size: 115383
-MD5Sum: ff34628a495340719e2d8075dfe71c46
-SHA256sum: c87db9210ae99be65758b5546ae72f6b8e9f4134cb902f24d154c750eea027e9
-Description: Kernel module(s) ksmbd for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 599
+MD5Sum: 63569a71449fd0fa71f6f84d63f97568
+SHA256sum: e58a96bc21f6045793d8168975a73c497b19a600056522fc89cc9510f490310a
+Description: Image-bundled stub for kmod-ksmbd: the stock image already ships this module inside kmod-fs-ksmbd, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-leds-gpio
 Version: 6.6.83-1
@@ -1301,10 +1301,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-libdes_6.6.83-1_aarch64_generic.ipk
-Size: 8830
-MD5Sum: 6d1fde2303926577ac55cda194bc25ef
-SHA256sum: e2640487323eac4837231f5bb2f2596811c59e490a4f4ac8d404022c04531ddf
-Description: Kernel module(s) libdes for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 9c4e7ae5208a3133fc4b73aa1a329764
+SHA256sum: 649661633bf46922f713dff08d568272da7d161482e58291faf2c63b0425a98f
+Description: Image-bundled stub for kmod-libdes: the stock image already ships this module inside kmod-crypto-des, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-lockd
 Version: 6.6.83-1
@@ -1409,10 +1409,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-md5_6.6.83-1_aarch64_generic.ipk
-Size: 4325
-MD5Sum: bd2bd1ef50ba9859444036c3868fd0d8
-SHA256sum: 0875959369742909d83a1db66515d3df7d9cc9f31c4908274904a395ede3cf05
-Description: Kernel module(s) md5 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 6c7126d08ee195a6cad010f288db97b5
+SHA256sum: 683c59546191c5d6646b3c74b8b0f060ff2cc4a58b97b4aa1f0f1a38835a1342
+Description: Image-bundled stub for kmod-md5: the stock image already ships this module inside kmod-crypto-md5, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-mdio-bitbang
 Version: 6.6.83-1
@@ -1697,10 +1697,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-defrag-ipv4_6.6.83-1_aarch64_generic.ipk
-Size: 2581
-MD5Sum: ae969c19bf98621f2c9e60bad6f65323
-SHA256sum: bf2d2f780ab8235181336fcee30485ad02bbd704c9d4c7e33bb328abfbf02ef5
-Description: Kernel module(s) nf_defrag_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 613
+MD5Sum: be50c9f058a43f717e5897b8228d4f30
+SHA256sum: 5133c27c501f84c066c269c454cfa9f7e578ce72b6ae9ae6d3b6a60c31754079
+Description: Image-bundled stub for kmod-nf-defrag-ipv4: the stock image already ships this module inside kmod-nf-conntrack, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-defrag-ipv6
 Version: 6.6.83-1
@@ -1709,34 +1709,34 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-defrag-ipv6_6.6.83-1_aarch64_generic.ipk
-Size: 6405
-MD5Sum: f0e6ce690b97b5a888f741e9c4855a4e
-SHA256sum: eb3b28658b8c8740bf325648fde62fa4442aabb613e3d727077db984f96cfeec
-Description: Kernel module(s) nf_defrag_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 613
+MD5Sum: 276179cb56f6f75955f5185b2236b7ae
+SHA256sum: 50b4dcc35309f8b945772fee5476b51d224fb66597eefb18efa7692e607036db
+Description: Image-bundled stub for kmod-nf-defrag-ipv6: the stock image already ships this module inside kmod-nf-conntrack, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-flow-table
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-flow-table_6.6.83-1_aarch64_generic.ipk
-Size: 16669
-MD5Sum: c21b38b99fcc33c10a4b9e5a6db559f3
-SHA256sum: d24da94180becbe82b4965c3119cd9b2af4406b4e257277516100f4a5ef12671
-Description: Kernel module(s) nf_flow_table for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 66b51e7d5e10c0f376b9a1ef0c0f126a
+SHA256sum: 517ef7f845e6d72dbec2e84fe07a47bbf21a231ffaec92158f53c2eb022aff90
+Description: Image-bundled stub for kmod-nf-flow-table: the stock image already ships this module inside kmod-nf-flow, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-flow-table-inet
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-flow-table, kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-flow-table-inet_6.6.83-1_aarch64_generic.ipk
-Size: 2327
-MD5Sum: 82b02b6aef7204e9e07228c8ba24a3d9
-SHA256sum: 4ee19d60996efeec59eeb99c1f9f1188eaeae328780d48351919671029d1696a
-Description: Kernel module(s) nf_flow_table_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 614
+MD5Sum: 4a5e45b6bed8c791e113e66ca5638508
+SHA256sum: 7c10a0f6c217bb83247853d1903ea3fa7f10b16cfb88a7331d1c3c7716dbebfa
+Description: Image-bundled stub for kmod-nf-flow-table-inet: the stock image already ships this module inside kmod-nft-offload, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-log-syslog
 Version: 6.6.83-1
@@ -1745,10 +1745,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-log-syslog_6.6.83-1_aarch64_generic.ipk
-Size: 8386
-MD5Sum: e51ef737f4781f5580b69390f193e3b4
-SHA256sum: 3358b48e92cc240e1575371ea664bf702d71c98d364a72921ae040c42b47de85
-Description: Kernel module(s) nf_log_syslog for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: b33e0e75039b6f177ae2aa0683035c2c
+SHA256sum: 1d33e795cd6ee31a8b90f9f17ed3e9bd65cdbf59347f4e6754331cf7f559a1f5
+Description: Image-bundled stub for kmod-nf-log-syslog: the stock image already ships this module inside kmod-nf-log, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-nat
 Version: 6.6.83-1
@@ -1865,10 +1865,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-reject-ipv4_6.6.83-1_aarch64_generic.ipk
-Size: 4417
-MD5Sum: 3a62e8a6075889a1a1cbc7bc111fb617
-SHA256sum: fa65cb4303ff6f917d39f8ac0c27c74657c28f428fe3dfc88ebd4ca40cfe5b25
-Description: Kernel module(s) nf_reject_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 1cf8b1f027cd67d85af764842c4c144f
+SHA256sum: 1121a4cb99afbb992ff4aad13e323ed6ecd20cee35e8aae2bb7993ea9b1fd977
+Description: Image-bundled stub for kmod-nf-reject-ipv4: the stock image already ships this module inside kmod-nf-reject, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-reject-ipv6
 Version: 6.6.83-1
@@ -1877,10 +1877,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-reject-ipv6_6.6.83-1_aarch64_generic.ipk
-Size: 4779
-MD5Sum: a48ad7c2992e3ff06b0801d2fbf9c0d6
-SHA256sum: 49072892942f7a0c1ef6339f75f4d1c5ded750338f27535cf92253f0b51f9ab6
-Description: Kernel module(s) nf_reject_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 5ca235ee6701099133e6808e5fa6ceb1
+SHA256sum: 1cde23615b3ef316f9427d0c020c537f6b9a577af2dca0a17aee6797d192f9be
+Description: Image-bundled stub for kmod-nf-reject-ipv6: the stock image already ships this module inside kmod-nf-reject6, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-socket-ipv4
 Version: 6.6.83-1
@@ -1913,10 +1913,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-tables_6.6.83-1_aarch64_generic.ipk
-Size: 112051
-MD5Sum: beefafde8527cde19a799f07838601a6
-SHA256sum: bba38a5701956c5fc2c935d7928c76c0a8ab40f00af9274af33b92c79fc2246f
-Description: Kernel module(s) nf_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 6e4bd60e108f1c9d8568740de6ce445c
+SHA256sum: d56be4fe86ad666c0d82fe673663a317fc240699559cb396d7094bad7bd10ad0
+Description: Image-bundled stub for kmod-nf-tables: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-tproxy-ipv4
 Version: 6.6.83-1
@@ -1925,10 +1925,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-tproxy-ipv4_6.6.83-1_aarch64_generic.ipk
-Size: 2761
-MD5Sum: 556d2f710e4ef40a64bacef4c625f910
-SHA256sum: 907e9eb6026280636717535c4688080cd5667533d525d8fa53d21d93b8683d98
-Description: Kernel module(s) nf_tproxy_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: c53a3a9047705f76d90d8a9f5017695a
+SHA256sum: 3d705479626ec2d9df26d2c3fc189c51c3ba22a269cc161aecf1fc7b7ea65768
+Description: Image-bundled stub for kmod-nf-tproxy-ipv4: the stock image already ships this module inside kmod-nf-tproxy, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nf-tproxy-ipv6
 Version: 6.6.83-1
@@ -1937,10 +1937,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nf-tproxy-ipv6_6.6.83-1_aarch64_generic.ipk
-Size: 2998
-MD5Sum: 292a44f8c50d97e39f83a3a23d7e09c5
-SHA256sum: f87a8c24d221c597d4b13111385c6af0937377df0e7e7ff78349ff1891e1f040
-Description: Kernel module(s) nf_tproxy_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 5e275f8d80932499f0500d4f0baeb1b1
+SHA256sum: 59771a247f2392f7a83d3adb7357c082b582f9a995fed29feb3cc2808e1e09df
+Description: Image-bundled stub for kmod-nf-tproxy-ipv6: the stock image already ships this module inside kmod-nf-tproxy, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nfsv2
 Version: 6.6.83-1
@@ -1980,15 +1980,15 @@ Description: Kernel module bundle kmod-nft-bridge for Linux 6.6.83 (meta-package
 
 Package: kmod-nft-chain-nat
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-chain-nat_6.6.83-1_aarch64_generic.ipk
-Size: 2167
-MD5Sum: 208adb0ecbfe270f96f4f750cc5fba90
-SHA256sum: c9b7bfed72dd13bbc7be3f9616e34deaaa1652dbb484d87e3874e97c570c1c08
-Description: Kernel module(s) nft_chain_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: e44f449178ad06b09102c219716d8705
+SHA256sum: 92a122f20e00c0af657939607d8c0ebc52905c9d5a640c2fab995cf20edc2f42
+Description: Image-bundled stub for kmod-nft-chain-nat: the stock image already ships this module inside kmod-nft-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-compat
 Version: 6.6.83-1
@@ -2004,15 +2004,15 @@ Description: Kernel module(s) nft_compat for Linux 6.6.83 (Cubie A5E, rebuilt fr
 
 Package: kmod-nft-ct
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-ct_6.6.83-1_aarch64_generic.ipk
-Size: 7630
-MD5Sum: 26a85fc6061d66a0989743bf3e698701
-SHA256sum: 18df64b7f4228d87e38875052cd3e3024a1bd72d0aefc5c0e75e964d4bdf9632
-Description: Kernel module(s) nft_ct for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: 6d9076554be26bfc5ab7acd7b073ff9d
+SHA256sum: 66c038d6bff5d02f09a0a39eb37b3aad2f3d6db327c045c03472bca0373929d6
+Description: Image-bundled stub for kmod-nft-ct: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-fib
 Version: 6.6.83-1
@@ -2028,99 +2028,99 @@ Description: Kernel module(s) nft_fib for Linux 6.6.83 (Cubie A5E, rebuilt from 
 
 Package: kmod-nft-fib-inet
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib-ipv4, kmod-nft-fib-ipv6, kmod-nft-fib, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-fib-inet_6.6.83-1_aarch64_generic.ipk
-Size: 2028
-MD5Sum: 0c448a7faa09e1c6be10ec87bcfb256c
-SHA256sum: 34e37141f43e6e09c0d5d057a3488e52a222bdf2893089310bfb971147dff83f
-Description: Kernel module(s) nft_fib_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: aef47338d58588bfbc4d42a816013e8d
+SHA256sum: 611e516f986b682fd216bca0adce7d102dde7e53fd9f39f0de17c24f743733f3
+Description: Image-bundled stub for kmod-nft-fib-inet: the stock image already ships this module inside kmod-nft-fib, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-fib-ipv4
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-fib-ipv4_6.6.83-1_aarch64_generic.ipk
-Size: 3104
-MD5Sum: 8cba319c7aebcff9d9fb4f2775c0629d
-SHA256sum: bbacd0eea3bc353452018c21b79dd2ebd09554654218f1d42c13166fccda3ab5
-Description: Kernel module(s) nft_fib_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 4439968f924bcd92dd2f7f4a99636ad9
+SHA256sum: 73777697fa9b4fd5d4ffd9e014a7e2a5a1daae759eeeee17f33a5d08d421e44f
+Description: Image-bundled stub for kmod-nft-fib-ipv4: the stock image already ships this module inside kmod-nft-fib, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-fib-ipv6
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nft-fib, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-fib-ipv6_6.6.83-1_aarch64_generic.ipk
-Size: 3590
-MD5Sum: 56ee769747bf638af6b3749b995c9713
-SHA256sum: 0b583fd5cc3607d01c3e528d995e4c643ad1b1b087ef33b050fabeba494566c6
-Description: Kernel module(s) nft_fib_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 0a36bd9fbdab3444a87e5e5e3e5e02a9
+SHA256sum: 40bf5c3edcae8b897e4c39f23a6a50c784c24fba644dc498ebc7f25ddd493040
+Description: Image-bundled stub for kmod-nft-fib-ipv6: the stock image already ships this module inside kmod-nft-fib, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-flow-offload
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-flow-table, kmod-nf-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-flow-offload_6.6.83-1_aarch64_generic.ipk
-Size: 4761
-MD5Sum: 97afe9bba92f42b4aa816f2963d9f191
-SHA256sum: db896d757ba4b6f8bf5253082575804615ac62bd3e47aeb7190cb41d24bd0a0b
-Description: Kernel module(s) nft_flow_offload for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: 46fd594821df312ab444c14eae213aa1
+SHA256sum: 23a9304df4356c6222469320b35203ccfa9040307d9788f3a6b6830289a2da4a
+Description: Image-bundled stub for kmod-nft-flow-offload: the stock image already ships this module inside kmod-nft-offload, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-hash
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-hash_6.6.83-1_aarch64_generic.ipk
-Size: 3166
-MD5Sum: 855ad978e2a19927d150fcf1bf40075e
-SHA256sum: 6e4e2d39e4b90ecfed57a59a8597401ef5ceed834517eb710c7ea20cb9324238
-Description: Kernel module(s) nft_hash for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 65baf5f62913b9eb4a1fdf5626b2482c
+SHA256sum: 6f0053107eeae4030a7f8220c01c15dc7fa375dd362bcb54a3b50d4f0c7ddc45
+Description: Image-bundled stub for kmod-nft-hash: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-limit
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-limit_6.6.83-1_aarch64_generic.ipk
-Size: 3359
-MD5Sum: ae9d4810cff8da54a07a43d97b102631
-SHA256sum: d7cb958b0596dc88ef55897ead11cee936d371ef085b5e796f655efd6e032370
-Description: Kernel module(s) nft_limit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 49648c7c7010c77a6274c089115025b9
+SHA256sum: 71fd0a1ddc596a7d0bd0e0e081dcc52c593a6f85ce56b563f9b8d2f3be160a98
+Description: Image-bundled stub for kmod-nft-limit: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-log
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-log_6.6.83-1_aarch64_generic.ipk
-Size: 2792
-MD5Sum: aca6506d3b5f58f6c9a4f6be7d95ccb3
-SHA256sum: da149e8d4a62d117e2560fbcedbb86ac67a974689d53323cf59e7f9ad7c8a42e
-Description: Kernel module(s) nft_log for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 99484a746443fd597a9ed3de9f121311
+SHA256sum: 968ed368bc635cb27229d5f8a911d7fef858a8c010555ac320f71af1b694578b
+Description: Image-bundled stub for kmod-nft-log: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-masq
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-masq_6.6.83-1_aarch64_generic.ipk
-Size: 2852
-MD5Sum: 3c85384e74d65b5ace2eff138f924e98
-SHA256sum: b5bcce3deaeda8ad00819bb5db929dc8f46e1cc2e635f72fcfed8b1feb4b202e
-Description: Kernel module(s) nft_masq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: d8c51626f8f916a5455bf7b07f53ffc3
+SHA256sum: ff3e00fd7e9efe270bddb09b65ea40a13d74c0d8f7719f212be64a413c1a3752
+Description: Image-bundled stub for kmod-nft-masq: the stock image already ships this module inside kmod-nft-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-meta-bridge
 Version: 6.6.83-1
@@ -2160,51 +2160,51 @@ Description: Built-in stub for kmod-nft-netdev: nftables netdev family (CONFIG_N
 
 Package: kmod-nft-numgen
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-numgen_6.6.83-1_aarch64_generic.ipk
-Size: 2651
-MD5Sum: c18842ce0e71d8b057ba415ef002f37b
-SHA256sum: 234e36e8d1e11235b6aa9d50a8c762f02bc30d26b56801b7499641a3daf6615f
-Description: Kernel module(s) nft_numgen for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 7c1e04cd42a802ca07d380618b064256
+SHA256sum: fb883ba8e8967c76884aab715ade39b7c1f0889c46dde47c8ade0651732a8d93
+Description: Image-bundled stub for kmod-nft-numgen: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-quota
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-quota_6.6.83-1_aarch64_generic.ipk
-Size: 2856
-MD5Sum: 611036688e7c9d4d1320bee131c4ffe2
-SHA256sum: 7141ffc9758c350f7f6c54ce137d354f0128b08e2f7a5be4f70bfb8fb2e88efc
-Description: Kernel module(s) nft_quota for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 91cc26e3a511f505977ba5f3a7710d87
+SHA256sum: df93eb1eac07dc0cbf46400c3b12bf774674ffefa2b5b2fca078112b76fb5b6d
+Description: Image-bundled stub for kmod-nft-quota: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-redir
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-redir_6.6.83-1_aarch64_generic.ipk
-Size: 2816
-MD5Sum: 542ca3305f13e73794469d9a3b440c94
-SHA256sum: 4b3c74f82ad36edd458886331bc0c6240274f7f039ae1305b95dfdc011b9e910
-Description: Kernel module(s) nft_redir for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 139688c94270b7bf64aa423b7d0b0f09
+SHA256sum: 3f150b558d5d04640769d2efa9a75e2c7c1b77752efda810d266bcd69a5d7d3d
+Description: Image-bundled stub for kmod-nft-redir: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-reject
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-reject_6.6.83-1_aarch64_generic.ipk
-Size: 2274
-MD5Sum: fa8852171ada487911b17e902656a8e6
-SHA256sum: 8cec3f506a3f0b7ae1468f148ab4fb0ab7a9aa0a5a9159f68cc27e495b52234b
-Description: Kernel module(s) nft_reject for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: 15aebd36cec70a4b3eb499912d10d34c
+SHA256sum: 89332ad1cd7dd7fe266402da3c6b8c7ff3a4510138e1f56e63febbd6f28857b4
+Description: Image-bundled stub for kmod-nft-reject: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-reject-bridge
 Version: 6.6.83-1
@@ -2220,39 +2220,39 @@ Description: Kernel module(s) nft_reject_bridge for Linux 6.6.83 (Cubie A5E, reb
 
 Package: kmod-nft-reject-inet
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-nf-reject-ipv6, kmod-nft-reject, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-reject-inet_6.6.83-1_aarch64_generic.ipk
-Size: 2243
-MD5Sum: 73158dafffc8e270b7a59587d748b106
-SHA256sum: 840ef0d7c6c4befd0b063331c5c5b5a3b467d2006258ec427a1fc95c83cc9509
-Description: Kernel module(s) nft_reject_inet for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 4062c850508a160b9e59bca657821f3e
+SHA256sum: a89bcacce23fc50141bc2daafdedd9d1bfb7ab0eae810809da9f08a2852a50fe
+Description: Image-bundled stub for kmod-nft-reject-inet: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-reject-ipv4
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv4, kmod-nft-reject, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-reject-ipv4_6.6.83-1_aarch64_generic.ipk
-Size: 2001
-MD5Sum: cf8f81917b164f075056ef673a9aa563
-SHA256sum: f6b13c2ceff21b9f2dfa9d75c5129c52824ad03adcd4e75dbb5d9c47f23367f2
-Description: Kernel module(s) nft_reject_ipv4 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 53d79fa3c12b20fafe4a7884c7e61246
+SHA256sum: 09b0d29e46afdd1e580d7b06ef7c5a4b3b9b242bf5524b6f90470e5453b161f6
+Description: Image-bundled stub for kmod-nft-reject-ipv4: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-reject-ipv6
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-reject-ipv6, kmod-nft-reject, kmod-nf-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nft-reject-ipv6_6.6.83-1_aarch64_generic.ipk
-Size: 1999
-MD5Sum: 1faefa3c4bd4706aa116173e49ce8f30
-SHA256sum: a506b1f19286514980062654ec74e6f7225e6935ff43a72761ff8d691ca30f10
-Description: Kernel module(s) nft_reject_ipv6 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: a9cc33277360ebad4a88c03ca26829a0
+SHA256sum: 9debc7415434dec4070364b848e0f2cd173e50838a55c47bf9d9369ac8740c65
+Description: Image-bundled stub for kmod-nft-reject-ipv6: the stock image already ships this module inside kmod-nft-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-nft-socket
 Version: 6.6.83-1
@@ -2304,15 +2304,15 @@ Description: Kernel module(s) nvme for Linux 6.6.83 (Cubie A5E, rebuilt from the
 
 Package: kmod-nvme-core
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-hwmon
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-nvme-core_6.6.83-1_aarch64_generic.ipk
-Size: 40127
-MD5Sum: dcc331bcbc9f9fb7d82c58ac010add0e
-SHA256sum: e760652183d24bc722cb7eef690233e41ac9ff481f01cd840a32fa12eb1bc55e
-Description: Kernel module(s) nvme-core for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 602
+MD5Sum: 6efae16905bcc5799b0d1eef5d9dd56a
+SHA256sum: e02f42593057b0b44111df00ab22fd581a40ce274ff142bcec7245683eb84c08
+Description: Image-bundled stub for kmod-nvme-core: the stock image already ships this module inside kmod-nvme, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-pcs-xpcs
 Version: 6.6.83-1
@@ -2352,39 +2352,39 @@ Description: Kernel module(s) poly1305-neon for Linux 6.6.83 (Cubie A5E, rebuilt
 
 Package: kmod-ppp-async
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-crc-ccitt, kmod-ppp-generic, kmod-slhc
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ppp-async_6.6.83-1_aarch64_generic.ipk
-Size: 7095
-MD5Sum: c46e6c6d8d31f5982318c62e6a8beedf
-SHA256sum: e9249ee1f6582c0b436814c7219466f77abed1e225b54c1be0d238dd79cbddc0
-Description: Kernel module(s) ppp_async for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 603
+MD5Sum: 7b6f9b89c3ef2c45ab1c635387e2f4b0
+SHA256sum: 7cf1cf2dfe0e3ef46d436471a0b935b00957eccbe0e9090779554c269291e0dd
+Description: Image-bundled stub for kmod-ppp-async: the stock image already ships this module inside kmod-ppp, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ppp-generic
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-slhc
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ppp-generic_6.6.83-1_aarch64_generic.ipk
-Size: 20700
-MD5Sum: aa09adb5184775738ce3d3498f13f590
-SHA256sum: 50286cbf40991c34a1089a4599d70bd3b746709145aeaf2dacf105583ec094cf
-Description: Kernel module(s) ppp_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 600
+MD5Sum: 5cd6d2c245e359106c61ad8bbe5a784c
+SHA256sum: 32f371e3a44a639040fa4c4367275dd321a8675219a111ff222072983cc358bb
+Description: Image-bundled stub for kmod-ppp-generic: the stock image already ships this module inside kmod-ppp, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-ppp-mppe
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ppp-generic, kmod-slhc, kmod-libarc4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-ppp-mppe_6.6.83-1_aarch64_generic.ipk
-Size: 4515
-MD5Sum: 950b0c11967c602fc85466af280240c4
-SHA256sum: d1116a2509b9f8b0cbe64ce2ead537eea4b9717ed1478ca34839229598ba6748
-Description: Kernel module(s) ppp_mppe for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 603
+MD5Sum: 210e042e153b412b5147a7a47dec8019
+SHA256sum: fe61fe66747bb329f3410a1ef176c52c621d7dce2b118286fdef3e7fc4156c52
+Description: Image-bundled stub for kmod-ppp-mppe: the stock image already ships this module inside kmod-mppe, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-pppoe
 Version: 6.6.83-1
@@ -2465,22 +2465,22 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-raid6-pq_6.6.83-1_aarch64_generic.ipk
-Size: 80650
-MD5Sum: 6932fe45913eaf991192bb17edab2467
-SHA256sum: dd9185c1f27338b1ca85615fd401e4e4791b353600d520ca84a8e62c0e6f8ebe
-Description: Kernel module(s) raid6_pq for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 13b0eae05adbc7bb738aa9464163c578
+SHA256sum: 184e25a10f43e6522be41235153eb8403494d0c9b207c3fc7b53e1fd68b59a59
+Description: Image-bundled stub for kmod-raid6-pq: the stock image already ships this module inside kmod-lib-raid6, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-raw-diag
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-raw-diag_6.6.83-1_aarch64_generic.ipk
-Size: 2812
-MD5Sum: abf08405a39548ae478b3b183412ac5a
-SHA256sum: fee11b703558e2242cc59c9f722fdc7c3995e36d94b637b7fdbb5ebab1c45d67
-Description: Kernel module(s) raw_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: cb6f579909607894ffe1ed93c8ba6fe3
+SHA256sum: 3498f204617a7f81de5f2aa46d4e253039b642f32c4e71ef7b9e6a3bf7a7ad70
+Description: Image-bundled stub for kmod-raw-diag: the stock image already ships this module inside kmod-inet-diag, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-realtek
 Version: 6.6.83-1
@@ -2549,10 +2549,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sch-hfsc_6.6.83-1_aarch64_generic.ipk
-Size: 10400
-MD5Sum: 710bc9fef731f517fd77da245ed8d5ed
-SHA256sum: 0dd52178b146ef85c816e61c329470c4172de5bc3b70ea6f67077baf2dad1c45
-Description: Kernel module(s) sch_hfsc for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 0688017cdea4601bf45c1d644dc12b2b
+SHA256sum: 6e24b806159c036c31b150c2caf5552c27455edc8ff19550bf3aeb0a74fa6e0a
+Description: Image-bundled stub for kmod-sch-hfsc: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sch-htb
 Version: 6.6.83-1
@@ -2561,10 +2561,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sch-htb_6.6.83-1_aarch64_generic.ipk
-Size: 14906
-MD5Sum: 0b4dc9d7e06e80177f03fe8a8a5f538a
-SHA256sum: c8007fdb65293b51e787d4bb5bb5990d5ce0f5c7b87d5713db3073f82f0daff1
-Description: Kernel module(s) sch_htb for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: ccbc66edc0e018bc09a9af705a7a3543
+SHA256sum: 41c2ada928d148ddecc2cd1bea0c8093a8078ebe03598ec2afafa0520d7ff3a4
+Description: Image-bundled stub for kmod-sch-htb: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sch-ingress
 Version: 6.6.83-1
@@ -2573,10 +2573,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sch-ingress_6.6.83-1_aarch64_generic.ipk
-Size: 4691
-MD5Sum: 4804e2ce830082418993856985e3672d
-SHA256sum: 809ddead0abd4e3f4373858829e272aad69418541493f90f1c188d2cbca942b3
-Description: Kernel module(s) sch_ingress for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 106e1dd238243a3e3fc92ad25eecefd8
+SHA256sum: eae0f5b0cc97480a03e3e5f5dfadc7ae384f42d6332b0a484244b55690cd5442
+Description: Image-bundled stub for kmod-sch-ingress: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sch-tbf
 Version: 6.6.83-1
@@ -2585,10 +2585,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sch-tbf_6.6.83-1_aarch64_generic.ipk
-Size: 6140
-MD5Sum: 83703a0e7f17e6d7ccbf84310794c278
-SHA256sum: e37093b0ced4fc8e99e8299d7db6ff729d2727988fb68c08947b0d749b705af7
-Description: Kernel module(s) sch_tbf for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 0627bcbb4c5f77312013c98770f8dc80
+SHA256sum: 4d89967be5424b1910d204b19d34bd8543d6683a4a8f78e2e36d1dff86c87764
+Description: Image-bundled stub for kmod-sch-tbf: the stock image already ships this module inside kmod-sched-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sched-cake
 Version: 6.6.83-1
@@ -2604,15 +2604,15 @@ Description: Kernel module(s) sch_cake for Linux 6.6.83 (Cubie A5E, rebuilt from
 
 Package: kmod-seqiv
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-geniv
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-seqiv_6.6.83-1_aarch64_generic.ipk
-Size: 2645
-MD5Sum: 8750af0da700e07752f22421632ab70a
-SHA256sum: 9b4c9150b0c8977901a7bc3ad39a6f1ea865c1b25dde7dfdd9e5febc1500fb48
-Description: Kernel module(s) seqiv for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: dfa069b1b98377a520921597cf68ce85
+SHA256sum: 2c531edc61d86221a1d5d5b67d23e09f276b06539fe0db476c41dab92206b1a6
+Description: Image-bundled stub for kmod-seqiv: the stock image already ships this module inside kmod-crypto-seqiv, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sfp
 Version: 6.6.83-1
@@ -2657,10 +2657,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sha256-arm64_6.6.83-1_aarch64_generic.ipk
-Size: 7693
-MD5Sum: 6f7c9ec5c757feb4d4689e8a587e7843
-SHA256sum: a11902471620c809bf04b178bd08e057646b84fb1652fa711b39160845116a98
-Description: Kernel module(s) sha256-arm64 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 4be7306459e4b29d8648122eb43d1ab7
+SHA256sum: c9d8fbfdda17671e30cf64e8a142879116356e87898dc8d496c1f9f993142cb8
+Description: Image-bundled stub for kmod-sha256-arm64: the stock image already ships this module inside kmod-crypto-sha256, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-sha512-arm64
 Version: 6.6.83-1
@@ -2669,10 +2669,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-sha512-arm64_6.6.83-1_aarch64_generic.ipk
-Size: 5801
-MD5Sum: 2d9172fbad514682cf79dbd1c8c230c4
-SHA256sum: c504676de53294397e8419eca7a939a857a71d925695985d1cd0fd24f1b38404
-Description: Kernel module(s) sha512-arm64 for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: a420eef2a50fff444d3ac70d3745c020
+SHA256sum: c81b99eb25e1bd3e6658e22338c635675827c6fc26b204c1f661d6e1b457fd02
+Description: Image-bundled stub for kmod-sha512-arm64: the stock image already ships this module inside kmod-crypto-sha512, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-si2168
 Version: 6.6.83-1
@@ -2784,15 +2784,15 @@ Description: Kernel module(s) tcp_bbr for Linux 6.6.83 (Cubie A5E, rebuilt from 
 
 Package: kmod-tcp-diag
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-tcp-diag_6.6.83-1_aarch64_generic.ipk
-Size: 2309
-MD5Sum: 758ec576c1d0eb7a412eccde29c41c60
-SHA256sum: 5323a07d9ebe0b7dc91918748ff1910bf0e6ecefa2cd71aeb090126c2fd5a637
-Description: Kernel module(s) tcp_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: 4b2566e7828e567930e010174ea4445a
+SHA256sum: eeef0c75a8a16b90a181b684b0dc6f3ff3dcfb1fff6caa2dc70bd5139af7476e
+Description: Image-bundled stub for kmod-tcp-diag: the stock image already ships this module inside kmod-inet-diag, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-tls
 Version: 6.6.83-1
@@ -2880,15 +2880,15 @@ Description: Kernel module(s) tunnel6 for Linux 6.6.83 (Cubie A5E, rebuilt from 
 
 Package: kmod-udp-diag
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-inet-diag
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-udp-diag_6.6.83-1_aarch64_generic.ipk
-Size: 3068
-MD5Sum: 9a13ad11f621f59242a5af097bd8f271
-SHA256sum: 9a92f10c6f63b122d06384010ffd2d0126abd804e92e8ff7e2f8612d2debbaf1
-Description: Kernel module(s) udp_diag for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: 9c5e31ec4e7ef43d6fbde20072eac6ab
+SHA256sum: 92bc25810cdadf870f1bd8da691c84066305881e75e876966c706c165073f4b9
+Description: Image-bundled stub for kmod-udp-diag: the stock image already ships this module inside kmod-inet-diag, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-udp-tunnel
 Version: 6.6.83-1
@@ -2981,10 +2981,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-x-tables_6.6.83-1_aarch64_generic.ipk
-Size: 13113
-MD5Sum: e1954d207a42592f1cc4a7c761ce381b
-SHA256sum: bbb6c751e7592ed3aabb57276ceaa129afc00a3c9b2f88d8d3ac28f89a580082
-Description: Kernel module(s) x_tables for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: a3cf52ee5db3e66425eb3736f18c0969
+SHA256sum: 7a76d8551a52df66966de24e3405fec4edbe39110949b188d54babad5134ae4a
+Description: Image-bundled stub for kmod-x-tables: the stock image already ships this module inside kmod-nf-ipt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xfrm-algo
 Version: 6.6.83-1
@@ -3053,22 +3053,22 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xfs_6.6.83-1_aarch64_generic.ipk
-Size: 375223
-MD5Sum: 4eef5bfa1544bb422034601d9aebcd16
-SHA256sum: 157a271837b36b70bbf50685b02891194b570682d42aeea17dc1ff6cedff2fe1
-Description: Kernel module(s) xfs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 600
+MD5Sum: 13dea56f6ac6b341f58ff96ce7977bba
+SHA256sum: 7bcc04b1c863b932179faf8509f79be80419561cbc9d6d0cd8d24d811a25c40f
+Description: Image-bundled stub for kmod-xfs: the stock image already ships this module inside kmod-fs-xfs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xor
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-xor-neon
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xor_6.6.83-1_aarch64_generic.ipk
-Size: 3437
-MD5Sum: 2ddd98f83725dbeaf8994096968f59a2
-SHA256sum: 6c48b164537c89b540aeb47fc5af1504f67ba45c8dcc0534356e2466ee6d2a80
-Description: Kernel module(s) xor for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: b270a10ccc709531d2fce813277607e7
+SHA256sum: 2ae58ce3a8df519947df418c75b012779ead3e31e009258114afef08534eb880
+Description: Image-bundled stub for kmod-xor: the stock image already ships this module inside kmod-lib-xor, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xor-neon
 Version: 6.6.83-1
@@ -3077,358 +3077,358 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xor-neon_6.6.83-1_aarch64_generic.ipk
-Size: 2431
-MD5Sum: ded4ffbaebd73864c3f6eed868b98acb
-SHA256sum: 7bd39d309b9b5998ea316a222bba83fca612f17df6396257776dca24d98be2ca
-Description: Kernel module(s) xor-neon for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: d747df873e4b4303a48ca21ce9658dd0
+SHA256sum: af1611a97e10cdb0c9b61be0706267b455becf23d7f86d2a2060e6221fe4341d
+Description: Image-bundled stub for kmod-xor-neon: the stock image already ships this module inside kmod-lib-xor, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-addrtype
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-addrtype_6.6.83-1_aarch64_generic.ipk
-Size: 3148
-MD5Sum: 14c919f362c19619d911bf81cccbedc3
-SHA256sum: d01935c375e0e3127c2dc168f372132a68de45379448c04f3ace329d9ff8de7e
-Description: Kernel module(s) xt_addrtype for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 8ec85795bb4525f67bc3c33a13d05f83
+SHA256sum: 5cdeb69dac8f722d4896f4b4cd4dcb68b1a62357cd54db8e318006d84a717cc3
+Description: Image-bundled stub for kmod-xt-addrtype: the stock image already ships this module inside kmod-ipt-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-cgroup
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-cgroup_6.6.83-1_aarch64_generic.ipk
-Size: 2883
-MD5Sum: ee340ebd99ef44f04e3b07fcb3cf34fe
-SHA256sum: f903124e5ea7d71e9947664974e2b4bf7f898e523d7cd8c90f567159bd0758ea
-Description: Kernel module(s) xt_cgroup for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 11633e4891d4e0285c11cab8834b90c6
+SHA256sum: 7e5c60fa2cfb47c42b66d0ab0ac39d3904a6706ea46d9cc7090ad41b68869572
+Description: Image-bundled stub for kmod-xt-cgroup: the stock image already ships this module inside kmod-ipt-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-classify
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-classify_6.6.83-1_aarch64_generic.ipk
-Size: 1779
-MD5Sum: ea2a6875d99596407247d0b5b8324967
-SHA256sum: e1e6dc2d421b9908074a0fbf0e4909bea904ed5f2d46c0c6ecc3f7be249470ac
-Description: Kernel module(s) xt_CLASSIFY for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: f6dd234b4606ada8ba139bf6fa735f02
+SHA256sum: 4bbb0bc7c1105c2e21bc8b4121dd65e8c1cdfa2dca0bdc6d6abe6e947b323d5a
+Description: Image-bundled stub for kmod-xt-classify: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-comment
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-comment_6.6.83-1_aarch64_generic.ipk
-Size: 1691
-MD5Sum: c5fe7332494473332986c3cc3351732c
-SHA256sum: 4cab468c6f8b12b11127436d975ed22c4ad594b2a6b54371bbd2e91b3a441422
-Description: Kernel module(s) xt_comment for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: deccec8deca146d4e2f6540dc9475a3a
+SHA256sum: c0956c5b5f4989f838a3f55b98500b5068fc3d1394c87fa78f045ccf2befa82c
+Description: Image-bundled stub for kmod-xt-comment: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-connbytes
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-connbytes_6.6.83-1_aarch64_generic.ipk
-Size: 2507
-MD5Sum: 6956a5a31cf283e917724a5b2a2b7a7b
-SHA256sum: e168dac05aa0544e1e4d1774f6e962b34e701c17d246de10b514c5fd39a247f3
-Description: Kernel module(s) xt_connbytes for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 619
+MD5Sum: 98e0ae7dc48896236a52323b1ae90302
+SHA256sum: 285a2be601c9cde7d1bc98c48ef79b050ebac8b62a58aa7a00159ed482e7efd4
+Description: Image-bundled stub for kmod-xt-connbytes: the stock image already ships this module inside kmod-ipt-conntrack-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-connlimit
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-nf-conncount, kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-connlimit_6.6.83-1_aarch64_generic.ipk
-Size: 2339
-MD5Sum: 983fc72b1f6d95523ff278abf2109639
-SHA256sum: 4872301f298891396520622a3375fb1f8ecea0856e84896134ead8c3335c3b29
-Description: Kernel module(s) xt_connlimit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 620
+MD5Sum: 5b1a44e5daf4ccbc2ba80db0beb66d03
+SHA256sum: ae6e3f749f6114654e4c91608cd1bbd9c1b7d96c04a8f00526ade4446af81ce9
+Description: Image-bundled stub for kmod-xt-connlimit: the stock image already ships this module inside kmod-ipt-conntrack-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-connmark
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-connmark_6.6.83-1_aarch64_generic.ipk
-Size: 2709
-MD5Sum: 614e51d8a949a5f2ca806622a4af7fb8
-SHA256sum: 1e159f995beeb999bf001136033e73bdb417db212d3712dbcde141cf9e1b0091
-Description: Kernel module(s) xt_connmark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 617
+MD5Sum: 24c9ce30be56f967909a027b13dd4349
+SHA256sum: 44ef6dc710c98ccef491b0582749c1fd401588ccbb5031c0b20bbbc8dc88b33b
+Description: Image-bundled stub for kmod-xt-connmark: the stock image already ships this module inside kmod-ipt-conntrack-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-conntrack
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-conntrack_6.6.83-1_aarch64_generic.ipk
-Size: 3068
-MD5Sum: a46f828ba91318fb071df18cd1dc7f5a
-SHA256sum: c53e539274791f45d98336a09bc2e36ce91a02eb53449bd189108a1cf9ccb728
-Description: Kernel module(s) xt_conntrack for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 00c6d8edc2822d13651570b2b2fc0f21
+SHA256sum: 928d12a9e556c5db17df65c6e07783e55cd24661e8aa5f260023b3c40945ecfa
+Description: Image-bundled stub for kmod-xt-conntrack: the stock image already ships this module inside kmod-ipt-conntrack, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-dscp
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-dscp_6.6.83-1_aarch64_generic.ipk
-Size: 2927
-MD5Sum: 59f7bf1db2ae313482febb52dc55c7d1
-SHA256sum: 14b058cee61debfbb5f60a07465c1b44039c9f5c51193cb90f5637cb76a0f873
-Description: Kernel module(s) xt_DSCP, xt_dscp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: bad8f534611b8607c6cf89e45d0bd42d
+SHA256sum: fd8c5f5e22c04bec634d9c9d92b027c340b6b757fd5276fe98bcb4a6920cccdc
+Description: Image-bundled stub for kmod-xt-dscp: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-ecn
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-ecn_6.6.83-1_aarch64_generic.ipk
-Size: 2384
-MD5Sum: e4a77a12be6d4940f5623f06f94784f1
-SHA256sum: 7d359c8c3e4e9622626cdf83086dc7dfd82fdf04ffed5f236beb7d9ad2cc4b05
-Description: Kernel module(s) xt_ecn for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: 66b797f8235ff04e0debb76cafb242ee
+SHA256sum: 901ed9702345483416e194723f65db44df9c54e46933b539e2c6707e9909ce26
+Description: Image-bundled stub for kmod-xt-ecn: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-helper
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-helper_6.6.83-1_aarch64_generic.ipk
-Size: 2271
-MD5Sum: 59cbfd4a15f65f6902ad573598a6ba34
-SHA256sum: 2259613a151b8f9b7f0cf803a4d33b6c0a35a904a23a1997b312432d3e06139d
-Description: Kernel module(s) xt_helper for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 618
+MD5Sum: 56bf42636827f8000d115c44d5401c26
+SHA256sum: 034b74a566bfe71d917d3b2c4a6e281d245357e24c2345e8fc4040d8fe799b98
+Description: Image-bundled stub for kmod-xt-helper: the stock image already ships this module inside kmod-ipt-conntrack-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-hl
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-hl_6.6.83-1_aarch64_generic.ipk
-Size: 2780
-MD5Sum: fd71f06396748ce16f2c96b3f17ba45d
-SHA256sum: fc5c06465834fa29d44875383c1ca5cbdeefc74b44b00651d7ab1ae60719b83a
-Description: Kernel module(s) xt_HL, xt_hl for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 2cc00adb5e27d190dc0338fb089fb51d
+SHA256sum: 4df71381a282dd9f91e505e9b983064bf85b2ca2df0ce39ce646f3b75b1a0491
+Description: Image-bundled stub for kmod-xt-hl: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-ipvs
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-ip-vs, kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-ipvs_6.6.83-1_aarch64_generic.ipk
-Size: 2883
-MD5Sum: 0f5f617009f41e67fe88d1651867e154
-SHA256sum: 12359b1d9f2c8dff9d8e309069773dddbb479ce8fc3994bc1de4710e64dca93e
-Description: Kernel module(s) xt_ipvs for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: ba6096fa49089e56fd4f637ebe49140f
+SHA256sum: 6d6d57cb2b16d65a43c3255820ab0ca4a9f098d00be7502a4925fb99d752767d
+Description: Image-bundled stub for kmod-xt-ipvs: the stock image already ships this module inside kmod-nf-ipvs, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-length
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-length_6.6.83-1_aarch64_generic.ipk
-Size: 1898
-MD5Sum: 4afc943d7c566745b81caf64ca4d9efe
-SHA256sum: ef6a538607b4c6fcb1498177d13a0554a072d56fa0dccb515d9e49ac0e608acc
-Description: Kernel module(s) xt_length for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: aa7a9f75e05f4b12da047f9c6f78198a
+SHA256sum: 4f8d4dd2ff7d8feb00edb8fe31eb52340d76227b476040cda02492a29dbdb0bb
+Description: Image-bundled stub for kmod-xt-length: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-limit
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-limit_6.6.83-1_aarch64_generic.ipk
-Size: 2448
-MD5Sum: b68b4aa2c1f83a17c9c0a3a607e8e3bb
-SHA256sum: a8dc229398716358ebcea85d3ea4431433a6af38d99922431d3dbbc51f9f5f9b
-Description: Kernel module(s) xt_limit for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: ca9e3f786d48046ad1b47c68d100c441
+SHA256sum: 78407bf6bde198024588ba0ebb4bcdb5fe6b02951044dfc188b4766f561506da
+Description: Image-bundled stub for kmod-xt-limit: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-log
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-log_6.6.83-1_aarch64_generic.ipk
-Size: 2149
-MD5Sum: ee0160813bcc595c344772633c58e39f
-SHA256sum: cbd3a6442a19662d2722ee15549fc241e441f1245d3e6af3d36bf097d9f3cd6f
-Description: Kernel module(s) xt_LOG for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: 7b720a623aca0971372f65b0783d32dc
+SHA256sum: 58af93e8a56d4a929140944e55759d32fdfbd0083c97b17300fc0a72585b6582
+Description: Image-bundled stub for kmod-xt-log: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-mac
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-mac_6.6.83-1_aarch64_generic.ipk
-Size: 1825
-MD5Sum: eb3c2e54728e2fef351d34f2b384f5e5
-SHA256sum: ec22dccd175b11f93aeb083c5a43c6d330a19bcaed7a4ed6e17dbb007d8eb1c5
-Description: Kernel module(s) xt_mac for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 604
+MD5Sum: c533023889c74a23e188ae958f860809
+SHA256sum: 155a014fefc781f45862549dfe3395490bd9435d8f18566b07a56cc9871b8ded
+Description: Image-bundled stub for kmod-xt-mac: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-mark
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-mark_6.6.83-1_aarch64_generic.ipk
-Size: 1941
-MD5Sum: 5d3b6a498217ee964924737cdf3cb6fa
-SHA256sum: 36ac1c3e3ec979c76d5795f2aa2ed3686bf956c2b0eb80f8f68748049c809244
-Description: Kernel module(s) xt_mark for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 605
+MD5Sum: b9e75fef60cbbcac0a6415526809a715
+SHA256sum: 89ab995504a93c4372aeae0db4f1fc329597d158c32b6790707c497f1797690d
+Description: Image-bundled stub for kmod-xt-mark: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-masquerade
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-masquerade_6.6.83-1_aarch64_generic.ipk
-Size: 2262
-MD5Sum: 8445d0cfe3ad0f0f6e819b92f18adcdc
-SHA256sum: 7a5218244bd1a74573562be46431c93bc43ca9d304bc3728006ade410db38fee
-Description: Kernel module(s) xt_MASQUERADE for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 613
+MD5Sum: 23d8a98bc2bca1ff9604f8d54fd7832b
+SHA256sum: 571e6d45cb86ac909aef3746aae50e763ff950abbcd8045ab5ffad530a363a31
+Description: Image-bundled stub for kmod-xt-masquerade: the stock image already ships this module inside kmod-ipt-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-multiport
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-multiport_6.6.83-1_aarch64_generic.ipk
-Size: 2281
-MD5Sum: 89b3d81bf72925dd11d6cac75cc4db09
-SHA256sum: 553c90fd3dec4e0021b2e972946d0184c47fea4d94a587717ab4363e734f20e6
-Description: Kernel module(s) xt_multiport for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 612
+MD5Sum: 5bc31fa3eac7bb918a2ff18badd94103
+SHA256sum: 9cb2fb53f10c4c45c74375a94de1f04cbadec1a1b9cc0c4fcd04c1c5a238829c
+Description: Image-bundled stub for kmod-xt-multiport: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-nat
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-nat_6.6.83-1_aarch64_generic.ipk
-Size: 2786
-MD5Sum: 6c103c2bd7c2cd4510e2f739b76eb7bd
-SHA256sum: 0d5df01eef3d68b152d4b8426de2e6cc769b56d620283640dbcd7bac7cd51693
-Description: Kernel module(s) xt_nat for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 607
+MD5Sum: ff3c808528bc257d7e3c52b7c5b91c8a
+SHA256sum: be4885dbb85f97e7477106c4ecb7209140eac1fc2064fe0efd761d1df2452477
+Description: Image-bundled stub for kmod-xt-nat: the stock image already ships this module inside kmod-ipt-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-owner
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-owner_6.6.83-1_aarch64_generic.ipk
-Size: 2355
-MD5Sum: d737442fe1d2de78bdac67d4c1df3e42
-SHA256sum: 6f4cf3f96577742822e4437338f9c8090ade34eaf0514cabcbe82175be9bf3ea
-Description: Kernel module(s) xt_owner for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: 58a661e93a5a5d04b63ef9aaa19732e5
+SHA256sum: 13a6234cc9de75f1b16b24e30e6ba815ba17c1cef1b654133dee79fb0e81c455
+Description: Image-bundled stub for kmod-xt-owner: the stock image already ships this module inside kmod-ipt-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-physdev
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-physdev_6.6.83-1_aarch64_generic.ipk
-Size: 2488
-MD5Sum: 79b2072ca7e40793fa79dd77a74c882a
-SHA256sum: 04e7aaed9e3884b9474d01cfa1d041f6aff2d4662e2d7e71748a6fac796be0ed
-Description: Kernel module(s) xt_physdev for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 609
+MD5Sum: 45fe6911ebd1e4230c2fddb478e0f0db
+SHA256sum: 08db039a580ff9c7cab85144c10076fbd1c0c4ba68325564d2682346edcac6c8
+Description: Image-bundled stub for kmod-xt-physdev: the stock image already ships this module inside kmod-ipt-physdev, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-pkttype
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-pkttype_6.6.83-1_aarch64_generic.ipk
-Size: 1806
-MD5Sum: 42250a5d5b66e6b7e8c0dccfe651eda9
-SHA256sum: d02564679870c997c3bac628377405fce47f6a97dec80e4304d2618fba14e6d2
-Description: Kernel module(s) xt_pkttype for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: 1d34a03ad510e2e6243b1e7024645ea7
+SHA256sum: 3b769ece3c3dba62f569401c512de7a70f8ce9a59a8f1a1e10f57e9c9a535152
+Description: Image-bundled stub for kmod-xt-pkttype: the stock image already ships this module inside kmod-ipt-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-quota
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-quota_6.6.83-1_aarch64_generic.ipk
-Size: 1997
-MD5Sum: c2b4bd584bcb5caa7408222d9f35ed00
-SHA256sum: 674b5dbb24dece369e80b614c01abdaef5b1c32cddce0b6256b36de42d1f8a5c
-Description: Kernel module(s) xt_quota for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 610
+MD5Sum: aac4b6dba3f8589a4da0e8f0a2cf4c3b
+SHA256sum: 7a9373fa5e8c610594f272a88cb57a4342d5bdc6ca4b9954f07abf523c20415f
+Description: Image-bundled stub for kmod-xt-quota: the stock image already ships this module inside kmod-ipt-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-recent
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-recent_6.6.83-1_aarch64_generic.ipk
-Size: 7905
-MD5Sum: 174c4875cc042a1111412994f3d5eb1d
-SHA256sum: 8938303e55a1839e9b7b630c17074f5b9764823a1c782d94ee91eed76c256a66
-Description: Kernel module(s) xt_recent for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 618
+MD5Sum: 946d4bdcae6f14cb930373df4adf3d96
+SHA256sum: 14baea1614c5d186e7a83b046622bcbc404b516ccd9d4a885c8d63464b0a2733
+Description: Image-bundled stub for kmod-xt-recent: the stock image already ships this module inside kmod-ipt-conntrack-extra, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-redirect
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-nat, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-redirect_6.6.83-1_aarch64_generic.ipk
-Size: 2182
-MD5Sum: af29b49e662b6092af831432a685217d
-SHA256sum: e678738505ffebd53b8b39cfafa7dc08d409aafaf1572bb71f6beaf2340be514
-Description: Kernel module(s) xt_REDIRECT for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: a382db6a3ab813de76448377c3791185
+SHA256sum: fa721e30dadc22525e3945db8889c549cb6238fc31767fc823f925e755857d21
+Description: Image-bundled stub for kmod-xt-redirect: the stock image already ships this module inside kmod-ipt-nat, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-state
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables, kmod-nf-conntrack, kmod-nf-defrag-ipv6, kmod-nf-defrag-ipv4
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-state_6.6.83-1_aarch64_generic.ipk
-Size: 2139
-MD5Sum: 0ec0f2bd2bfbf430dfa3487e60d540d6
-SHA256sum: b1286fb24b9077198f524e0a0002e411d5e6cea447d13db3c0be5db17c17f244
-Description: Kernel module(s) xt_state for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 614
+MD5Sum: 0e7f74def00fc3acf425b86cd7e9136b
+SHA256sum: 62b4c46756ade50e79f0ef9f70a5bbdd8c627d59b7f0a13d71d0476803c2ddf2
+Description: Image-bundled stub for kmod-xt-state: the stock image already ships this module inside kmod-ipt-conntrack, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-statistic
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-statistic_6.6.83-1_aarch64_generic.ipk
-Size: 2077
-MD5Sum: 7b4cc89583854f6bc0913fa3035933c3
-SHA256sum: b5a93f875f9e4a65c77fb32298e0162a2da7199944573403d32d981e272294c1
-Description: Kernel module(s) xt_statistic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 613
+MD5Sum: 6d24ee2565013a70297006199e8a560f
+SHA256sum: f5ac424781a552ac00b325a7d1d9127a448cd08fd48c1952c62f4625b22702a8
+Description: Image-bundled stub for kmod-xt-statistic: the stock image already ships this module inside kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-string
 Version: 6.6.83-1
@@ -3444,39 +3444,39 @@ Description: Kernel module(s) xt_string for Linux 6.6.83 (Cubie A5E, rebuilt fro
 
 Package: kmod-xt-tcpmss
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-tcpmss_6.6.83-1_aarch64_generic.ipk
-Size: 4648
-MD5Sum: a8f7a3125e05c05f1d4c6fd666c6a0b0
-SHA256sum: 98c72f9eeae757fcf767dc8ba58d65c65bc6f3fd2dad720b29fad5e8f7b703a3
-Description: Kernel module(s) xt_TCPMSS, xt_tcpmss for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 614
+MD5Sum: 5fa349d6432dbc9fcae90081b16d81ac
+SHA256sum: 6f091beda3b90d7ae2b4885c4139a6426614e6dd5fdd8fdf46197d8035519f18
+Description: Image-bundled stub for kmod-xt-tcpmss: the stock image already ships this module inside kmod-ipt-core, kmod-ipt-ipopt, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-tcpudp
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-tcpudp_6.6.83-1_aarch64_generic.ipk
-Size: 2700
-MD5Sum: 356cb313f9b349746bcc3e7235cd025a
-SHA256sum: 4e75d7dd2d63fcd595f0349a434bc4efe31eb937450632c21fb60c786ee175c0
-Description: Kernel module(s) xt_tcpudp for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: a5ae4382f3e22bb74eb06668fb6a2934
+SHA256sum: cd8d5a410bad633133cc6befb053671efc709464d70549b05211816a2320d738
+Description: Image-bundled stub for kmod-xt-tcpudp: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-time
 Version: 6.6.83-1
-Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1), kmod-x-tables
+Depends: kernel (= 6.6.83~1ede0db87575ddad43f0930f80f4cf6c-r1)
 Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xt-time_6.6.83-1_aarch64_generic.ipk
-Size: 2971
-MD5Sum: ee6fdc1b7b2fc4793ce0b00dfe705e2e
-SHA256sum: 6352c473e75b7a0b70f11126960bfd1da60aae3606b9ecaccd44eca4b6af9074
-Description: Kernel module(s) xt_time for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 606
+MD5Sum: bf4a012bb81d19f4b6c3d35a84f54eb1
+SHA256sum: 37135038a261bdde6789accfc6601c3573890b72a1f8bcf162d2cd01de69171b
+Description: Image-bundled stub for kmod-xt-time: the stock image already ships this module inside kmod-ipt-core, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-xt-tproxy
 Version: 6.6.83-1
@@ -3497,10 +3497,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-xxhash-generic_6.6.83-1_aarch64_generic.ipk
-Size: 1929
-MD5Sum: df3cb856e16ca8f2e34b6cd1055017a5
-SHA256sum: fb4bf23c171ed8eac3f0ee7da54e8ef06020ce562fd9d8e50f6461505e4af8ae
-Description: Kernel module(s) xxhash_generic for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 611
+MD5Sum: b646b29d777e0d6c472c02d968f68157
+SHA256sum: fc01a9b84c59189d9e34db748517f06aa6067c5ab3b100b7fac18ce0c8161f21
+Description: Image-bundled stub for kmod-xxhash-generic: the stock image already ships this module inside kmod-crypto-xxhash, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-zlib-deflate
 Version: 6.6.83-1
@@ -3509,10 +3509,10 @@ Section: kernel
 Architecture: aarch64_generic
 Maintainer: Ongkur self-hosted feed
 Filename: kmod-zlib-deflate_6.6.83-1_aarch64_generic.ipk
-Size: 11975
-MD5Sum: 938b7b692d4f6842cb8dfd1165827f82
-SHA256sum: 6f880e43629321757217a8b42a71f27b726ddcf147e95fbb31c6bac138c72648
-Description: Kernel module(s) zlib_deflate for Linux 6.6.83 (Cubie A5E, rebuilt from the extracted stock kernel config)
+Size: 608
+MD5Sum: 63d46cec3b41efc1ee560b62552c71c9
+SHA256sum: b1cfe00c03269a55ea4e4f5da1507b7bf73ad2f7817a8ec7a6d925fcfdc6efdb
+Description: Image-bundled stub for kmod-zlib-deflate: the stock image already ships this module inside kmod-lib-zlib-deflate, so there is nothing to install; this empty package only satisfies opkg dependency resolution
 
 Package: kmod-zram
 Version: 6.6.83-1
