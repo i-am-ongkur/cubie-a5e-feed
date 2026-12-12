@@ -1,3 +1,33 @@
+Package: cpufreq
+Version: 1
+Depends: libc
+Source: feeds/base/package/emortal/cpufreq
+SourceName: cpufreq
+Section: opt
+SourceDateEpoch: 1795328582
+Architecture: all
+Installed-Size: 10240
+Filename: cpufreq_1_all.ipk
+Size: 2240
+SHA256sum: 5085a4aacacbbe1aa55dedc17b12631b0b13b054ad32c59a26679736faff8b67
+Description:  CPU Frequency Scaling adjustment tool
+
+Package: luci-app-cpufreq
+Version: 26.315.10333~cc142cd
+Depends: libc, cpufreq
+Source: feeds/luci/applications/luci-app-cpufreq
+SourceName: luci-app-cpufreq
+Section: luci
+SourceDateEpoch: 1794365533
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 20480
+Filename: luci-app-cpufreq_26.315.10333~cc142cd_all.ipk
+Size: 2473
+SHA256sum: 3b502c40191b8364dbc719c6bc30ae4c9fab118ad6c879308ec262758bedf8a3
+Description:  LuCI for CPU Freq Setting
+
 Package: luci-app-istorex
 Version: 0.6.6-r1
 Depends: luci-lib-taskd (>=1.0.15), libc, luci-app-quickstart, luci-app-store, luci-lib-taskd, luci-lua-runtime
